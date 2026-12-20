@@ -1,0 +1,140 @@
+// Screen 05 (v1.1 Anti-Hype & Literature Charter): 循证营养专题库 · Editorial Style A
+// Canvas: 375 × 812 (maps 1:2 to Taro 750rpx)
+import "../tokens.elyx" as Tokens
+
+export charterBanner = frame {
+  padding: 10px,
+  corner-radius: Tokens.radii.sm,
+  fill: Tokens.colors.bg-elevated,
+  border: { color: Tokens.colors.border-hairline, width: Tokens.spacing.hairline },
+  border-left: { color: Tokens.colors.accent-primary, width: 3px },
+  layout: { stack: { direction: .row, align: .start, justify: .space-between, item-gap: Tokens.spacing.space-2 } },
+  children: [
+    frame {
+      layout: { stack: { direction: .column, item-gap: 4px } },
+      children: [
+        frame {
+          layout: { stack: { direction: .row, item-gap: 6px } },
+          children: [
+            frame { padding-x: 5px, padding-y: 2px, corner-radius: Tokens.radii.xs, fill: Tokens.colors.accent-tint, children: [text { contents: "循证标准 v1.1.0", font: Tokens.typography.font-mono, size: 10px, weight: 600, color: Tokens.colors.accent-primary }] },
+            frame { padding-x: 5px, padding-y: 2px, corner-radius: Tokens.radii.xs, fill: Tokens.colors.bg-subtle, children: [text { contents: "6 原则 · 5 层金字塔", font: Tokens.typography.font-mono, size: 10px, color: Tokens.colors.ink-secondary }] }
+          ]
+        },
+        text { contents: "5层人类证据金字塔 · 拒绝噱头 · 概率区间起点", size: 11px, color: Tokens.colors.ink-secondary }
+      ]
+    },
+    frame {
+      padding-x: 6px,
+      padding-y: 3px,
+      corner-radius: Tokens.radii.xs,
+      fill: Tokens.colors.accent-tint,
+      children: [text { contents: "筛选标准 ⓘ", size: 11px, weight: 600, color: Tokens.colors.accent-primary }]
+    }
+  ]
+}
+
+export articleHeader = frame {
+  layout: { stack: { direction: .column, item-gap: Tokens.spacing.space-2 } },
+  children: [
+    frame {
+      layout: { stack: { direction: .row, align: .center, justify: .space-between } },
+      children: [
+        text { contents: "← 专题库", size: 14px, color: Tokens.colors.ink-secondary },
+        text { contents: "4 分钟阅读 · 4 篇文献", font: Tokens.typography.font-mono, size: 11px, color: Tokens.colors.ink-tertiary }
+      ]
+    },
+    frame {
+      padding-x: 6px,
+      padding-y: 2px,
+      corner-radius: Tokens.radii.xs,
+      fill: Tokens.colors.caution-bg,
+      border: { color: Tokens.colors.caution-border, width: Tokens.spacing.hairline },
+      children: [text { contents: "证据确定性：证据演进中（人体 RCT 样本量有限）", size: 11px, weight: 600, color: Tokens.colors.caution-ink }]
+    },
+    text { contents: "镁与锌：睡眠质量、神经放松与运动恢复的证据边界", size: Tokens.typography.h1-size, weight: 700, line-height: Tokens.typography.h1-line, color: Tokens.colors.ink-primary }
+  ]
+}
+
+export populationScopeStrip = frame {
+  padding: Tokens.spacing.space-3,
+  corner-radius: Tokens.radii.sm,
+  fill: Tokens.colors.bg-surface,
+  border: { color: Tokens.colors.border-hairline, width: Tokens.spacing.hairline },
+  layout: { stack: { direction: .column, item-gap: 4px } },
+  children: [
+    text { contents: "研究与适用人群边界", size: 11px, weight: 700, color: Tokens.colors.ink-secondary },
+    text { contents: "睡眠与体能 RCT 主要针对老年人；锌与睾酮综述含 30 篇动物研究，外推年轻健康人应克制。", size: 12px, line-height: 18px, color: Tokens.colors.ink-secondary }
+  ]
+}
+
+export limitationsCard = frame {
+  padding: Tokens.spacing.space-3,
+  corner-radius: Tokens.radii.sm,
+  fill: Tokens.colors.caution-bg,
+  border: { color: Tokens.colors.caution-border, width: Tokens.spacing.hairline },
+  border-left: { color: Tokens.colors.caution-ink, width: 3px },
+  layout: { stack: { direction: .column, item-gap: 4px } },
+  children: [
+    text { contents: "05 / 研究局限与适用边界", size: 12px, weight: 700, color: Tokens.colors.caution-ink },
+    text { contents: "• Te 等 (2023) 含 30 篇动物研究与仅 8 篇人体临床研究，剂量阈值需大型双盲 RCT 确认。", size: 12px, line-height: 18px, color: #6B4414 }
+  ]
+}
+
+export selfAdjustmentCard = frame {
+  padding: Tokens.spacing.space-3,
+  corner-radius: Tokens.radii.sm,
+  fill: Tokens.colors.accent-tint,
+  border: { color: #C8DDD2, width: Tokens.spacing.hairline },
+  border-left: { color: Tokens.colors.accent-primary, width: 3px },
+  layout: { stack: { direction: .column, item-gap: 4px } },
+  children: [
+    text { contents: "06 / 作为可靠起点：结合自身反馈微调", size: 12px, weight: 700, color: Tokens.colors.accent-primary },
+    text { contents: "先从原型食物补齐明显缺口 2–4 周，再结合睡眠质量、胃肠耐受与训练恢复进行个体化调整。", size: 12px, line-height: 18px, color: Tokens.colors.ink-primary }
+  ]
+}
+
+export referenceCardV11 = frame {
+  padding: Tokens.spacing.space-3,
+  corner-radius: Tokens.radii.sm,
+  fill: Tokens.colors.bg-surface,
+  border: { color: Tokens.colors.border-hairline, width: Tokens.spacing.hairline },
+  layout: { stack: { direction: .column, item-gap: Tokens.spacing.space-1 } },
+  children: [
+    frame {
+      layout: { stack: { direction: .row, align: .center, item-gap: Tokens.spacing.space-2 } },
+      children: [
+        frame { padding-x: 5px, padding-y: 1px, corner-radius: Tokens.radii.xs, fill: Tokens.colors.evidence-bg, children: [text { contents: "Systematic Review", font: Tokens.typography.font-mono, size: 10px, weight: 600, color: Tokens.colors.evidence-ink }] },
+        text { contents: "[1] Arab A, et al. (2023)", size: 12px, weight: 600, color: Tokens.colors.ink-primary }
+      ]
+    },
+    frame {
+      padding: Tokens.spacing.space-2,
+      corner-radius: Tokens.radii.xs,
+      fill: Tokens.colors.bg-elevated,
+      border: { color: Tokens.colors.border-hairline, width: Tokens.spacing.hairline },
+      layout: { stack: { direction: .column, item-gap: 4px } },
+      children: [
+        text { contents: "人群与样本：9 项研究汇总 · n=7,582 名成人", size: 11px, color: Tokens.colors.ink-secondary },
+        text { contents: "核心量化数据：观察性关联一致，但 RCT 样本量有限、证据质量偏低。", size: 11px, color: Tokens.colors.ink-secondary },
+        text { contents: "入选理由：诚实呈示证据等级，避免过度解读单篇小试验。", size: 11px, color: Tokens.colors.ink-secondary }
+      ]
+    },
+    text { contents: "https://doi.org/10.1007/s12011-022-03162-1", font: Tokens.typography.font-mono, size: 10px, color: Tokens.colors.ink-tertiary }
+  ]
+}
+
+export evidenceLibraryScreen = frame {
+  width: Tokens.spacing.screen-width,
+  height: Tokens.spacing.screen-height,
+  fill: Tokens.colors.bg-canvas,
+  padding: Tokens.spacing.page-margin,
+  layout: { stack: { direction: .column, item-gap: Tokens.spacing.space-3 } },
+  children: [
+    charterBanner,
+    articleHeader,
+    populationScopeStrip,
+    limitationsCard,
+    selfAdjustmentCard,
+    referenceCardV11
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "@wholefood/client",
+  "version": "0.1.0",
+  "private": true,
+  "description": "透食镜 (NutriScope) — Taro 4 (React 18 + TypeScript) WeChat Mini Program & H5/PWA offline client.",
+  "license": "MIT",
+  "scripts": {
+    "sync:data": "node scripts/sync-data.mjs",
+    "prebuild:h5": "node scripts/sync-data.mjs",
+    "prebuild:weapp": "node scripts/sync-data.mjs",
+    "predev:h5": "node scripts/sync-data.mjs",
+    "predev:weapp": "node scripts/sync-data.mjs",
+    "build:h5": "taro build --type h5",
+    "build:weapp": "taro build --type weapp",
+    "dev:h5": "taro build --type h5 --watch",
+    "dev:weapp": "taro build --type weapp --watch",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@tarojs/components": "4.3.3",
+    "@tarojs/helper": "4.3.3",
+    "@tarojs/plugin-framework-react": "4.3.3",
+    "@tarojs/plugin-platform-h5": "4.3.3",
+    "@tarojs/plugin-platform-weapp": "4.3.3",
+    "@tarojs/react": "4.3.3",
+    "@tarojs/runtime": "4.3.3",
+    "@tarojs/shared": "4.3.3",
+    "@tarojs/taro": "4.3.3",
+    "@wholefood/core": "*",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.26.0",
+    "@babel/preset-env": "^7.26.0",
+    "@babel/preset-react": "^7.26.0",
+    "@babel/preset-typescript": "^7.26.0",
+    "@pmmmwh/react-refresh-webpack-plugin": "^0.6.3",
+    "@tarojs/cli": "4.3.3",
+    "@tarojs/webpack5-runner": "4.3.3",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@types/webpack-env": "^1.18.5",
+    "babel-preset-taro": "4.3.3",
+    "react-refresh": "^0.14.2",
+    "sass": "^1.83.0",
+    "typescript": "^5.8.2"
+  }
+}

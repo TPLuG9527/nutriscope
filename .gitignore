@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+_site/
+*.tsbuildinfo
+apps/*/dist/
+.taro/
+.swc/
+.temp/
+__pycache__/
+*.pyc
+
+# Auto-generated client sync copies (rebuilt via prebuild:*/predev:* from canonical data/)
+# NOTE: Canonical committed assets under apps/client/src/assets/foods/*.png
+# and apps/client/src/assets/tabbar/*.png are intentionally NOT ignored.
+apps/client/src/data/
+
+# WeChat Mini Program upload keys & secrets
+*.key
+private.*.key
+
+# Logs & temp preview artifacts
+*.log
+npm-debug.log*
+coverage/
+.playwright-cli/
+*.pid
+tmp/
+.cache/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Raw downloadable datasets (reproducible via scripts/fetch_usda.py)
+data/raw/*.zip
+data/raw/*.csv
+data/raw/*.json
+!data/raw/README.md

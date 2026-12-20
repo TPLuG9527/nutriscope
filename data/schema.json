@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/wholefood-nutri/data/schema.json",
+  "title": "Whole-Food Nutrition Database Schema",
+  "description": "Schema contract for data/foods.json and data/foods.min.json sourced from USDA FoodData Central (CC0-1.0).",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "sources", "count", "foods"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "generated_at": { "type": "string" },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "release", "license"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "release": { "type": "string" },
+          "license": { "type": "string" }
+        }
+      }
+    },
+    "count": { "type": "integer", "minimum": 1 },
+    "foods": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/foodItem" }
+    }
+  },
+  "$defs": {
+    "nullableNonNegNumber": {
+      "type": ["number", "null"],
+      "minimum": 0
+    },
+    "foodItem": {
+      "type": "object",
+      "required": [
+        "id",
+        "fdc_id",
+        "source",
+        "name_zh",
+        "name_en",
+        "aliases_zh",
+        "pinyin",
+        "pinyin_initials",
+        "category",
+        "origin",
+        "state",
+        "edible_ratio",
+        "per_100g",
+        "derived",
+        "portions",
+        "tags",
+        "cautions"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+        "fdc_id": { "type": "integer", "minimum": 1 },
+        "source": { "enum": ["usda_foundation", "usda_sr_legacy"] },
+        "name_zh": { "type": "string", "minLength": 1 },
+        "name_en": { "type": "string", "minLength": 1 },
+        "aliases_zh": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "pinyin": { "type": "string", "minLength": 1 },
+        "pinyin_initials": { "type": "string", "minLength": 1 },
+        "category": {
+          "enum": [
+            "vegetables",
+            "fruits",
+            "grains",
+            "legumes",
+            "tubers",
+            "meat",
+            "poultry",
+            "seafood",
+            "eggs_dairy",
+            "nuts_seeds",
+            "oils_fats",
+            "fungi_algae",
+            "herbs_spices"
+          ]
+        },
+        "origin": { "enum": ["plant", "animal", "fungi", "mixed"] },
+        "state": { "enum": ["raw", "cooked", "dried"] },
+        "edible_ratio": { "type": "integer", "minimum": 1, "maximum": 100 },
+        "per_100g": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kcal", "kj", "protein_g", "fat_g", "carbs_g", "fiber_g", "net_carbs_g", "sugar_g", "water_g",
+            "saturated_fat_g", "monounsaturated_fat_g", "polyunsaturated_fat_g", "omega3_g", "omega6_g", "cholesterol_mg",
+            "vit_a_ug", "vit_b1_mg", "vit_b2_mg", "vit_b3_mg", "vit_b5_mg", "vit_b6_mg", "folate_ug", "vit_b12_ug", "vit_c_mg", "vit_d_ug", "vit_e_mg", "vit_k_ug",
+            "calcium_mg", "iron_mg", "zinc_mg", "magnesium_mg", "potassium_mg", "sodium_mg", "selenium_ug", "phosphorus_mg", "copper_mg", "manganese_mg"
+          ],
+          "properties": {
+            "kcal": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "kj": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "protein_g": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "fat_g": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "carbs_g": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "fiber_g": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "net_carbs_g": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "sugar_g": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "water_g": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "saturated_fat_g": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "monounsaturated_fat_g": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "polyunsaturated_fat_g": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "omega3_g": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "omega6_g": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "cholesterol_mg": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "vit_a_ug": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "vit_b1_mg": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "vit_b2_mg": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "vit_b3_mg": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "vit_b5_mg": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "vit_b6_mg": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "folate_ug": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "vit_b12_ug": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "vit_c_mg": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "vit_d_ug": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "vit_e_mg": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "vit_k_ug": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "calcium_mg": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "iron_mg": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "zinc_mg": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "magnesium_mg": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "potassium_mg": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "sodium_mg": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "selenium_ug": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "phosphorus_mg": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "copper_mg": { "$ref": "#/$defs/nullableNonNegNumber" },
+            "manganese_mg": { "$ref": "#/$defs/nullableNonNegNumber" }
+          }
+        },
+        "derived": {
+          "type": "object",
+          "required": ["protein_per_100kcal", "macro_energy_pct"],
+          "additionalProperties": false,
+          "properties": {
+            "protein_per_100kcal": { "type": ["number", "null"], "minimum": 0 },
+            "macro_energy_pct": {
+              "type": "object",
+              "required": ["carbs", "protein", "fat"],
+              "additionalProperties": false,
+              "properties": {
+                "carbs": { "type": "number", "minimum": 0, "maximum": 100 },
+                "protein": { "type": "number", "minimum": 0, "maximum": 100 },
+                "fat": { "type": "number", "minimum": 0, "maximum": 100 }
+              }
+            }
+          }
+        },
+        "portions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["label_zh", "label_en", "grams", "note_zh"],
+            "additionalProperties": false,
+            "properties": {
+              "label_zh": { "type": "string", "minLength": 1 },
+              "label_en": { "type": "string", "minLength": 1 },
+              "grams": { "type": "number", "exclusiveMinimum": 0 },
+              "note_zh": { "type": "string" }
+            }
+          }
+        },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "cautions": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

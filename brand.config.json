@@ -1,0 +1,21 @@
+{
+  "slug": "nutriscope",
+  "name_zh": "透食镜",
+  "name_en": "NutriScope",
+  "slogan_zh": "不打码、不锁表，做天然食物的微量元素「透食镜」",
+  "slogan_en": "Full-scope micronutrient clarity for natural whole foods.",
+  "miniprogram_subtitle_zh": "免费透视原型食物宏量与 37 项微量营养素",
+  "tagline_zh": "不打码、不锁表，做天然食物的微量元素「透食镜」",
+  "tagline_en": "Full-scope micronutrient clarity for natural whole foods.",
+  "logo_motif": "swiss-grid-optical-reticle",
+  "npm_scope": "@wholefood",
+  "core_package": "@wholefood/core",
+  "mcp_package": "@wholefood/mcp-server",
+  "mcp_server_name": "nutriscope-mcp",
+  "mcp_bin": "nutriscope-mcp",
+  "repo_url": "https://github.com/TPLuG9527/nutriscope",
+  "homepage_url": "https://tplug9527.github.io/nutriscope/",
+  "license": "MIT",
+  "data_license": "CC0-1.0",
+  "status": "approved"
+}

@@ -1,0 +1,141 @@
+{
+  "slug": "whole-foods-vs-supplements",
+  "title": "自然原型食物与膳食补剂：食物基质优先与靶向补充指征",
+  "subtitle": "依据 3 万人队列、USPSTF 84 项研究综述及孕产/素食指南，区分日常食补与精准补漏",
+  "target_audiences": ["longevity_pa", "fitness", "chronic_risk", "pregnancy_family", "plant_lowcarb"],
+  "related_nutrients": ["folate_ug", "vit_b12_ug", "vit_d_ug", "omega3_g", "fiber_g", "protein_g"],
+  "related_categories": ["vegetables", "fruits", "seafood", "eggs_dairy", "legumes", "grains", "nuts_seeds"],
+  "tldr": [
+    "美国 30,899 名成人队列（Ann Intern Med 2019）观察到：维 A、维 K、镁、锌和铜的充足摄入与较低死亡风险相关，但保护性关联仅出现在来自天然食物的摄入中，未出现在膳食补剂来源中。",
+    "USPSTF 2022 系统综述（84 项研究，n=739,803）显示：一般健康成年人缺乏足够证据支持靠复合维生素预防心血管病或癌症；维生素 E 无明显获益，β-胡萝卜素在吸烟或石棉暴露高危者中反而增加肺癌风险。",
+    "反对无指征堆砌补剂不代表排斥靶向干预：备孕/孕早期每日 400–800 μg 叶酸（USPSTF A 级推荐）、严格纯素食者的维生素 B12、确诊缺乏者的维 D 或铁，均属明确难靠常规三餐稳定达标的场景。",
+    "建议以多样原型食物覆盖绝大部分需求，将补剂严格限定为“有饮食缺口或临床指标支持的靶向补充工具”。"
+  ],
+  "read_minutes": 5,
+  "citation_count": 5,
+  "evidence_certainty": "high",
+  "evidence_certainty_label_zh": "高确定性共识（特殊人群须遵靶向临床指南）",
+  "population_scope_zh": "USPSTF 与 NHANES 队列主要针对社区居住、非妊娠、无明显临床营养缺乏的一般成人；叶酸 A 级推荐专指备孕或可能怀孕者；B12 建议重点覆盖严格素食、高龄胃酸减少或长期服二甲双胍/抑酸药人群。",
+  "mechanisms": [
+    {
+      "heading": "食品基质协同与单一高剂量补剂的区别",
+      "body": "自然原型食物并非单一分离分子的简单拼凑，而是宏量营养素、微量维生素矿物质、膳食纤维、植化多酚与物理细胞结构共存的“食品基质”。各成分在胃肠释放速度、菌群发酵与吸收效率上相互协调，且通常不会像高剂量胶囊那样轻易越过安全上限（UL）。Chen 等（2019，Ann Intern Med）基于 NHANES 30,899 名美国成年人数据发现：整体常规使用膳食补剂并未显著降低全因、CVD 或癌症死亡率；充足的维 A、维 K、镁、锌、铜仅在来自食物时与更低死亡风险相关，而过量补充钙剂（≥1000 mg/天）反而观察到与更高癌症死亡风险相关。"
+    },
+    {
+      "heading": "一般人群预防慢病：USPSTF 84 项研究的结论",
+      "body": "O'Connor 等（2022，JAMA）受美国预防服务工作组（USPSTF）委托汇总 84 项研究（n=739,803）评估维生素、矿物质及复合维生素的一级预防效果：对一般健康非妊娠成人，现有证据不足以支持复合维生素能降低心血管病或癌症发生；维生素 E 补剂未见显著获益；而 β-胡萝卜素在吸烟等高危人群中增加肺癌与心血管死亡风险。中国营养学会《中国居民膳食指南（2022）》亦将“食物多样、合理搭配”置于首位。"
+    },
+    {
+      "heading": "明确值得靶向补充的少数场景",
+      "body": "循证医学同样清晰列出了高确定性补充指征：① 备孕及可能怀孕者补充叶酸——USPSTF（2023，JAMA）给予最高 A 级推荐，每日额外补充 0.4–0.8 mg（400–800 μg）合成叶酸可显著降低神经管缺陷风险；② 严格纯素食者补充维生素 B12——NIH ODS（2025）指出天然活性 B12 主要存在于动物性食物中，长期零摄入易致巨幼红细胞贫血与神经系统损伤；③ 日照极少或经血检确认缺乏者的维生素 D；④ 确诊缺铁性贫血者或难以每周吃足深海鱼者的适量 EPA/DHA。"
+    }
+  ],
+  "practical_tips": [
+    {
+      "action": "先对照日常餐盘覆盖绝大多数基础需求",
+      "detail": "参照我国膳食指南建议自查日常结构：蔬菜 300–500 克（深色约占一半）、完整水果 200–350 克、奶及奶制品 300 克以上、全谷杂豆适量替代精米面、每周 2 次深海鱼、每日 1 个全蛋及适量瘦肉/豆制品。"
+    },
+    {
+      "action": "选购任何补剂前完成“三步自检”",
+      "detail": "① 近几周饮食是否确实存在明显长期缺口（可通过本库估餐查看 %DRIs）？② 是否有血液指标（如 25(OH)D、铁蛋白、B12、叶酸）或指南特殊人群身份支持？③ 与其他正在服用的产品相加是否会突破成人 UL？"
+    },
+    {
+      "action": "警惕多瓶叠加突破安全上限（UL）",
+      "detail": "同时服用复合维生素、护眼片、维 C 泡腾片、钙 D3 等产品时，维生素 A、B6、铁、锌或钙容易在不知不觉中叠加超出成人 UL。建议将所有成分表并排核对元素总剂量。"
+    },
+    {
+      "action": "重视剂型透明与独立第三方质检",
+      "detail": "多数膳食补剂上市前无需经过处方药级别的临床疗效验证。如确需购买，优先选择标注明确有效成分含量并具备可靠第三方质量检测（如 USP、NSF 等标准）的常规基础剂型。"
+    }
+  ],
+  "myths_busted": [
+    {
+      "myth": "只要每天服用综合维生素与多种保健品，即可抵消长期外卖与熬夜带来的代谢风险。",
+      "reality": "补剂不能替代完整原型食物提供的膳食纤维、饱腹感与复杂食品基质，也无法抵消高钠、过量饱和脂肪、高游离糖和睡眠不足的不良影响。"
+    },
+    {
+      "myth": "水溶性维生素可随尿液排出，因此长期超大剂量服用也毫无风险。",
+      "reality": "部分水溶性维生素长期过量同样带来风险：例如高剂量维 B6 可引起周围神经病变，超大剂量烟酸（B3）伴随潮红与肝功异常风险，过量维 C（>2000 mg/天）易致腹泻并增加部分人群草酸结石风险。"
+    },
+    {
+      "myth": "只要标注“纯天然提取”的高价网红复方草本补剂，安全性与效果就高于普通标准补剂。",
+      "reality": "“天然”标签并不自动代表有效或纯净，复杂草本复方反而可能存在有效剂量不明确、重金属残留或与处方药相互作用的风险。应以明确成分、剂量证据及独立质检作为判断依据。"
+    }
+  ],
+  "food_examples": [
+    { "name_zh": "西兰花", "why": "维生素 C、叶酸、维 K、膳食纤维与植物化学物自然共存。" },
+    { "name_zh": "三文鱼", "why": "天然提供优质蛋白、长链 Omega-3、维生素 D、B12 与硒。" },
+    { "name_zh": "鸡蛋", "why": "营养密度高、获取便捷，覆盖除维 C 外多数日常基础维生素与胆碱。" },
+    { "name_zh": "北豆腐", "why": "植物蛋白、钙、镁与大豆异黄酮协同的完整食物基质。" },
+    { "name_zh": "燕麦", "why": "慢消化碳水、可溶性 β-葡聚糖、镁与 B 族维生素天然结合。" }
+  ],
+  "limitations_zh": [
+    "Chen 等（2019）为观察性队列分析，虽然校正了诸多混杂因素，仍需防范“高剂量补剂使用者可能本身有潜在健康焦虑或疾病倾向（适应症混杂）”的可能。",
+    "USPSTF（2022）结论主要针对心血管与癌症一级预防终点，并不排除个别特定微量营养素在改善边缘缺乏症状、孕产保护、老年衰弱或特定临床疾病中的明确价值。",
+    "膳食补剂行业质控参差不齐，部分商业宣传产品缺乏独立第三方含量与污染物核验。"
+  ],
+  "self_adjustment_zh": "可将“原型食物占比”视为长期健康的主底盘：连续数周借助食物库与估餐功能检查自己的日常短板（常见为膳食纤维、钾、镁、钙、维 D 或 Omega-3）。凡能靠买菜换食材补齐的尽量先食补；确属难吃够的高确定性场景（备孕叶酸、纯素 B12、确诊低维 D 或缺铁），按临床推荐安全剂量精准补充并定期复查相应血液指标。",
+  "references": [
+    {
+      "id": "ref-1",
+      "authors": "Chen F, Du M, Blumberg JB, et al.",
+      "year": 2019,
+      "title": "Association Among Dietary Supplement Use, Nutrient Intake, and Mortality Among U.S. Adults: A Cohort Study",
+      "journal": "Annals of Internal Medicine",
+      "doi_or_url": "https://doi.org/10.7326/M18-2478",
+      "evidence_level": "Cohort",
+      "population_and_sample": "NHANES 1999–2010 前瞻性队列 · n=30,899 名 ≥20 岁美国成人",
+      "key_finding_quantified": "维 A、维 K、镁、锌、铜充足摄入与更低死亡率关联仅见于食物来源；钙补剂 ≥1000 mg/天 观察到与更高癌症死亡风险相关。",
+      "why_selected": "直接在同一大样本人群中拆解对比“食物来源”与“补剂来源”的长期死亡率关联。"
+    },
+    {
+      "id": "ref-2",
+      "authors": "O'Connor EA, Evans CV, Ivlev I, et al.",
+      "year": 2022,
+      "title": "Vitamin and Mineral Supplements for the Primary Prevention of Cardiovascular Disease and Cancer: Updated Evidence Report and Systematic Review for the US Preventive Services Task Force",
+      "journal": "JAMA",
+      "doi_or_url": "https://doi.org/10.1001/jama.2021.15650",
+      "evidence_level": "Systematic Review",
+      "population_and_sample": "USPSTF 系统综述 · 84 项研究（RCT + 队列）· n=739,803 名社区非妊娠成人",
+      "key_finding_quantified": "复合维生素防癌/护心证据不足；维生素 E 无显著获益；β-胡萝卜素显著增加高危人群肺癌与心血管死亡风险。",
+      "why_selected": "国家级预防医学权威工作组更新报告，样本规模极大、偏倚评估透明。"
+    },
+    {
+      "id": "ref-3",
+      "authors": "US Preventive Services Task Force; Barry MJ, Nicholson WK, Silverstein M, et al.",
+      "year": 2023,
+      "title": "Folic Acid Supplementation to Prevent Neural Tube Defects: US Preventive Services Task Force Reaffirmation Recommendation Statement",
+      "journal": "JAMA",
+      "doi_or_url": "https://doi.org/10.1001/jama.2023.12876",
+      "evidence_level": "Guideline",
+      "population_and_sample": "USPSTF 2023 A 级指南推荐 · 所有计划怀孕或可能怀孕人群",
+      "key_finding_quantified": "推荐每日额外补充 0.4–0.8 mg（400–800 μg）叶酸以预防胎儿神经管缺陷（高确定性显著净获益）。",
+      "why_selected": "展示“反对泛化补剂”同时仍坚守“高确定性靶向补充”的平衡循证立场。"
+    },
+    {
+      "id": "ref-4",
+      "authors": "National Institutes of Health, Office of Dietary Supplements",
+      "year": 2025,
+      "title": "Vitamin B12: Fact Sheet for Health Professionals",
+      "journal": "NIH Office of Dietary Supplements",
+      "doi_or_url": "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/",
+      "evidence_level": "Guideline",
+      "population_and_sample": "NIH 膳食补充剂办公室专业人员事实表（涵盖纯素、高龄及用药人群）",
+      "key_finding_quantified": "天然活性 B12 几乎仅存于动物性食物，严格纯素食者等高风险群体通常需依靠强化食品或补剂达标。",
+      "why_selected": "持续更新的权威官方技术档案，明确了 B12 缺乏的高危人群特征与监测方向。"
+    },
+    {
+      "id": "ref-5",
+      "authors": "中国营养学会",
+      "year": 2022,
+      "title": "中国居民膳食指南（2022）",
+      "journal": "中国营养学会",
+      "doi_or_url": "https://dg.cnsoc.org/article/04/22.html",
+      "evidence_level": "Guideline",
+      "population_and_sample": "面向中国一般健康居民（2 岁以上）的国家级平衡膳食指南",
+      "key_finding_quantified": "将“食物多样、合理搭配”作为核心准则，明确蔬菜 300–500 g、水果 200–350 g、奶及奶制品 ≥300 g 等日常食物基线。",
+      "why_selected": "最贴合中国饮食文化与居民食物结构的官方基础推荐。"
+    }
+  ],
+  "disclaimer_zh": "本专题库内容基于公开发表的营养学文献与权威膳食指南整理，仅供健康科普与饮食参考，不构成医疗诊断或处方。慢性病患者、孕产妇及特殊人群请遵从临床医生或注册营养师指导。"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "透食镜 · NutriScope",
+  "short_name": "透食镜",
+  "description": "不打码、不锁表，做天然食物的微量元素「透食镜」",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F7F6F2",
+  "theme_color": "#1E563B",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

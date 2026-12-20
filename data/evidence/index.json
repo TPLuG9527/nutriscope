@@ -1,0 +1,357 @@
+{
+  "schema_version": "1.1.0",
+  "updated_at": "2026-12-20T07:47:04Z",
+  "disclaimer_zh": "本专题库内容基于公开发表的营养学文献与权威膳食指南整理，仅供健康科普与饮食参考，不构成医疗诊断或处方。慢性病患者、孕产妇及特殊人群请遵从临床医生或注册营养师指导。",
+  "topics": [
+    {
+      "slug": "protein-intake-synthesis",
+      "title": "蛋白质摄入与肌肉合成：单餐剂量、全天总量与动植物来源",
+      "subtitle": "区分肠道消化吸收与短期合成速率，结合研究人群范围理解全天摄入区间与蛋白质来源选择",
+      "target_audiences": [
+        "fitness",
+        "longevity_pa",
+        "plant_lowcarb",
+        "pregnancy_family"
+      ],
+      "related_nutrients": [
+        "protein_g",
+        "kcal"
+      ],
+      "related_categories": [
+        "poultry",
+        "seafood",
+        "meat",
+        "eggs_dairy",
+        "legumes"
+      ],
+      "tldr": [
+        "现有证据显示，健康成年人小肠对蛋白质的消化吸收并无“单餐 30 克上限”；2023 年示踪试验在抗阻训练后的 12 小时窗口内观察到，100 克乳蛋白比 25 克带来更高且更持久的肌肉蛋白合成反应。",
+        "在规律抗阻训练前提下，全天总蛋白摄入是最核心的可控变量：49 项研究汇总显示约 1.62 g/kg/天 附近出现瘦体重收益拐点，实用推荐区间多在 1.4–2.0 g/kg/天（存在个体差异，而非悬崖阈值）。",
+        "把单餐蛋白安排在约 0.25–0.40 g/kg（常见 20–40 克）并分布在 3–4 餐，是兼顾胃肠舒适度、饱腹感与全天亮氨酸刺激的高概率可行方案，而非必须卡死的固定红线。",
+        "在总蛋白充足时，动物蛋白与优质植物蛋白（主要是大豆蛋白）对总体绝对瘦体重增长差异不大；但在 50 岁以下亚组中，动物蛋白在瘦体重百分比及增幅上仍呈小幅统计优势（约 +0.41 kg）。"
+      ],
+      "read_minutes": 5,
+      "citation_count": 4,
+      "evidence_certainty": "high",
+      "evidence_certainty_label_zh": "高确定性共识（单餐大剂量长期效应仍待验证）",
+      "population_scope_zh": "核心 Meta 分析与指南主要覆盖肾功能健康的成年人及抗阻训练人群（18–75 岁）；单餐 100 克示踪 RCT 仅基于 36 名健康年轻男性。慢性肾脏病（CKD）患者、孕产妇及儿童须另行遵循临床个体化建议。"
+    },
+    {
+      "slug": "carbs-glycemic-control",
+      "title": "碳水质量与餐后血糖管理：净碳水、膳食纤维、GI/GL 与进食顺序",
+      "subtitle": "从全谷物纤维剂量效应与餐后生理曲线出发，建立更平稳、可持续的主食搭配方案",
+      "target_audiences": [
+        "chronic_risk",
+        "fitness",
+        "plant_lowcarb",
+        "longevity_pa"
+      ],
+      "related_nutrients": [
+        "carbs_g",
+        "fiber_g",
+        "net_carbs_g",
+        "sugar_g",
+        "kcal"
+      ],
+      "related_categories": [
+        "grains",
+        "tubers",
+        "legumes",
+        "vegetables",
+        "fruits"
+      ],
+      "tldr": [
+        "碳水化合物的来源质量比“是否完全戒断”拥有更稳健的长期健康证据：每日膳食纤维在 25–29 克及以上时，全因及心血管死亡、2 型糖尿病与结直肠癌风险较最低组下降 15%–30%。",
+        "净碳水（总碳水 − 膳食纤维）有助于区分完整高纤食材与精制糖类，但评估实际餐后血糖压力仍需结合摄入份量（GL 血糖负荷）。",
+        "长期高 GI 与高 GL 饮食模式在队列汇总中均与 2 型糖尿病发病风险升高相关（每 +10 GI 单位 RR 1.27，每 +80 g/天 GL RR 1.26）。",
+        "在 2 型糖尿病患者的小样本交叉试验中，将进食顺序调整为“先蔬菜与蛋白质、后主食”可使餐后 30–120 分钟血糖降低约 17%–37%，属于零成本且易于在普通人中试行的策略。"
+      ],
+      "read_minutes": 5,
+      "citation_count": 4,
+      "evidence_certainty": "high",
+      "evidence_certainty_label_zh": "高确定性共识（进食顺序为小样本试点 RCT）",
+      "population_scope_zh": "膳食纤维与 WHO 指南证据面向全球一般健康成年人与慢性病预防人群；GI/GL 汇总主要来自健康成年人前瞻性队列；进食顺序试点试验（n=11）对象为 2 型糖尿病患者，外推至健康人时幅度可能更为温和。"
+    },
+    {
+      "slug": "fats-omega3-inflammation",
+      "title": "膳食脂肪、Omega-3/6 与日常烹饪油选择",
+      "subtitle": "依据 RCT 系统综述与 Cochrane 证据，理解脂肪酸替换效应、EPA/DHA 获益边界与用油原则",
+      "target_audiences": [
+        "chronic_risk",
+        "longevity_pa",
+        "fitness",
+        "plant_lowcarb"
+      ],
+      "related_nutrients": [
+        "fat_g",
+        "saturated_fat_g",
+        "monounsaturated_fat_g",
+        "polyunsaturated_fat_g",
+        "omega3_g",
+        "omega6_g"
+      ],
+      "related_categories": [
+        "oils_fats",
+        "seafood",
+        "nuts_seeds",
+        "meat"
+      ],
+      "tldr": [
+        "现有健康成人随机对照试验系统综述（15 项 RCT）并未发现增加膳食亚油酸（Omega-6）会显著升高 CRP、IL-6 等全身炎症标志物。",
+        "相较于担忧常规用量的植物烹饪油，多数日常饮食更明显的缺口来自长链 Omega-3（EPA/DHA）；Cochrane 汇总显示 EPA/DHA 可使甘油三酯下降约 15%（高确定性证据），但对总死亡率的额外降幅温和。",
+        "减少饱和脂肪（SFA）的心血管获益高度依赖“替换对象”：15 项 RCT（n=56,675）显示降低 SFA 可使心血管联合事件风险下降约 17%（RR 0.83），以多不饱和脂肪替代效果最明确，用精制碳水替代则获益有限。",
+        "日常烹饪更务实的起点是：控制总烹调油量、优先不饱和脂肪占比较高的天然植物油、避免高温冒烟与反复油炸，并尽量每周安排 2 次多脂深海鱼。"
+      ],
+      "read_minutes": 5,
+      "citation_count": 4,
+      "evidence_certainty": "high",
+      "evidence_certainty_label_zh": "高确定性共识（Omega-3 硬终点效益较温和）",
+      "population_scope_zh": "Cochrane 饱和脂肪与 Omega-3 汇总涵盖一般成人及心血管高危人群（合计十余万人）；亚油酸炎症系统综述仅针对健康非婴儿人群。极高甘油三酯血症等疾病治疗须遵专科医嘱。"
+    },
+    {
+      "slug": "eggs-cholesterol-myth",
+      "title": "鸡蛋、膳食胆固醇与血脂：个体差异与饮食搭配证据",
+      "subtitle": "客观解释美国与中国大型队列结果差异，帮不同血脂背景的人做出更合适且可复查的选择",
+      "target_audiences": [
+        "chronic_risk",
+        "fitness",
+        "pregnancy_family",
+        "longevity_pa"
+      ],
+      "related_nutrients": [
+        "cholesterol_mg",
+        "protein_g",
+        "saturated_fat_g",
+        "vit_d_ug",
+        "vit_b12_ug"
+      ],
+      "related_categories": [
+        "eggs_dairy",
+        "meat",
+        "seafood"
+      ],
+      "tldr": [
+        "人体血液胆固醇约 70%–80% 由肝脏内源合成并受负反馈调节，但人群中存在个体反应差异（部分高反应者摄入大量膳食胆固醇后 LDL-C 上升更明显）。",
+        "多项大型队列研究呈现地域差异：2020 年 BMJ Meta 分析（28 项队列）总体未见每天约 1 个蛋显著增加 CVD 风险，亚洲队列呈轻微负相关（RR 0.92，95% CI: 0.85–0.99），而 2019 年美国 JAMA 汇总队列（n=29,615）观察到每增加 300 mg/天膳食胆固醇与 CVD 风险升高相关（HR 1.17）。",
+        "AHA 2020 科学声明不再设定全人类统一的 300 mg 硬性数字，但建议将整体膳食胆固醇控制在合理水平，并把关注重点放在更能稳定推高 LDL-C 的饱和脂肪与整体饮食模式上。",
+        "健康成年人每天 1 个全蛋通常属于安全且高营养性价比的起点；血脂异常、糖尿病或高 CVD 风险人群建议结合自身血脂复查结果个体化调整。"
+      ],
+      "read_minutes": 4,
+      "citation_count": 4,
+      "evidence_certainty": "moderate",
+      "evidence_certainty_label_zh": "中等确定性 · 存在个体反应与饮食模式差异",
+      "population_scope_zh": "核心证据来自欧美与中国一般成人前瞻性队列（n=29,615 至 461,213，以及 28 项队列汇总）和 AHA 声明；证据类型以观察性研究为主，对家族性高胆固醇血症（FH）、已确诊冠心病或糖尿病患者须采取更审慎策略。"
+    },
+    {
+      "slug": "magnesium-zinc-recovery",
+      "title": "镁与锌：睡眠质量、神经放松与运动恢复的证据边界",
+      "subtitle": "清晰区分“纠偏缺口”与“超量增益”，并如实标注人体研究与动物研究的证据权重",
+      "target_audiences": [
+        "fitness",
+        "longevity_pa",
+        "plant_lowcarb"
+      ],
+      "related_nutrients": [
+        "magnesium_mg",
+        "zinc_mg",
+        "protein_g"
+      ],
+      "related_categories": [
+        "nuts_seeds",
+        "vegetables",
+        "legumes",
+        "seafood",
+        "meat"
+      ],
+      "tldr": [
+        "镁是 300 多种酶促反应与 ATP 能量代谢的基础辅因子；对于膳食镁偏低或存在原发性失眠困扰的人群，补充镁可能带来温和的睡眠改善，但整体人体 RCT 数量少、样本较小，证据确定性属中等偏弱。",
+        "在健康老年女性 RCT 中，每日补充 300 mg 镁可改善体能评分，且获益在基线摄入不足者中更清晰；日常优先靠深绿叶菜、坚果籽类与全谷豆类填补缺口。",
+        "现有系统综述支持血清锌与总睾酮正相关，但其中 38 篇文献里有 30 篇为动物研究、仅 8 篇为人体临床研究；对本不缺锌的健康人，额外大剂量补锌尚无可靠证据带来额外肌肉或激素增益。",
+        "长期超量补锌（超过成人 UL 40 mg/天）可能诱导肠细胞金属硫蛋白合成并干扰铜吸收，日常饮食适度搭配贝类、瘦肉与南瓜籽更安全稳妥。"
+      ],
+      "read_minutes": 4,
+      "citation_count": 4,
+      "evidence_certainty": "evolving",
+      "evidence_certainty_label_zh": "证据演进中（人体 RCT 样本量有限 · 纠偏受益为主）",
+      "population_scope_zh": "睡眠与体能改善 RCT 主要针对老年人（原发性失眠老人 n=46、健康老年女性 n=124 完成分析）；锌与睾酮系统综述以动物文献占多数（30/38 篇）。外推至饮食均衡的年轻健身人群时应保持克制。"
+    },
+    {
+      "slug": "sodium-potassium-balance",
+      "title": "钠钾平衡与血压管理：控钠、提钾与代用盐证据",
+      "subtitle": "结合 24 小时尿钠尿钾金标准队列与万人低钠盐 RCT，理解钠钾协同对血压及水钠平衡的作用",
+      "target_audiences": [
+        "chronic_risk",
+        "fitness",
+        "longevity_pa"
+      ],
+      "related_nutrients": [
+        "sodium_mg",
+        "potassium_mg",
+        "water_g"
+      ],
+      "related_categories": [
+        "vegetables",
+        "fruits",
+        "tubers",
+        "legumes",
+        "fungi_algae"
+      ],
+      "tldr": [
+        "管理血压与日常轻度水肿需同时兼顾“控钠”与“提钾”：多次 24 小时尿液排泄队列（n=10,709）显示，钠排泄每增加 1000 mg/天 心血管风险上升 18%（HR 1.18），而钾排泄每增加 1000 mg/天 风险下降 18%（HR 0.82）。",
+        "中国农村 20,995 人参与的 SSaSS 整群 RCT（NEJM 2021）证实：用低钠富钾代用盐（75% NaCl / 25% KCl）替代普通食盐，平均随访 4.74 年后卒中下降 14%（RR 0.86）、主要心血管事件下降 13%（RR 0.87）、全因死亡下降 12%（RR 0.88）。",
+        "剂型与剂量并非越多越好：32 项钾干预 RCT（n=1,764）提示钾与血压呈非线性曲线，在高血压或高钠饮食人群中获益更突出，日常仍优先从蔬菜、水果、薯类与豆类自然补钾。",
+        "低钠富钾代用盐获 WHO 2025 指南建议推广，但慢性肾脏病、高钾血症风险或服用保钾药物人群禁用，调整前应咨询医生。"
+      ],
+      "read_minutes": 4,
+      "citation_count": 5,
+      "evidence_certainty": "high",
+      "evidence_certainty_label_zh": "高确定性共识（肾病与保钾用药人群须排除）",
+      "population_scope_zh": "24 小时尿液队列与血压 Meta 分析涵盖一般成人及高血压人群；SSaSS 万人工预 RCT 对象为中国农村高危老年人（卒中史或 60 岁以上高血压患者），对年轻健康人则主要作为一级预防参考。慢性肾脏病患者不适用常规提钾或低钠富钾盐。"
+    },
+    {
+      "slug": "iron-calcium-bioavailability",
+      "title": "铁与钙的生物利用度：吸收形态、维 C 协同与钙铁同服剂量阈值",
+      "subtitle": "不只看每 100 克账面数值，结合人体同位素试验与 Meta 分析区分日常配餐与高剂量补剂",
+      "target_audiences": [
+        "pregnancy_family",
+        "chronic_risk",
+        "plant_lowcarb",
+        "fitness"
+      ],
+      "related_nutrients": [
+        "iron_mg",
+        "calcium_mg",
+        "vit_c_mg",
+        "vit_d_ug"
+      ],
+      "related_categories": [
+        "meat",
+        "eggs_dairy",
+        "legumes",
+        "vegetables",
+        "fruits"
+      ],
+      "tldr": [
+        "补铁的关键差异在于吸收形态：瘦红肉、动物血与肝脏中的血红素铁吸收率明显高于谷豆叶菜中的非血红素铁，后者更易受草酸、植酸与茶多酚干扰。",
+        "在成人缺铁性贫血 RCT（n=440，JAMA Netw Open 2020）中，口服铁剂单用 2 周后血红蛋白升高 +1.84 g/dL，与“铁剂 + 维 C”组（+2.00 g/dL）达到预设等效标准——说明日常植物餐配维 C 有助提升非血红素铁吸收，但临床铁剂治疗并非必须绑定维 C 补充剂。",
+        "人体同位素试验（n=54）显示，单次钙剂量低于 800 mg 时未显著抑制 5 mg 血红素或非血红素铁吸收；Dose-response Meta 分析（2021）发现钙铁同服仅造成温和的短期吸收下调（WMD −5.57%），而长期血红蛋白未受显著损害。",
+        "选择补钙原型食物需兼顾草酸与基质效应：牛奶、酸奶及北豆腐钙量与吸收率兼优，低草酸绿叶菜（油菜/小白菜/芥兰）也是好帮手；高草酸菠菜则宜焯水后再烹调。"
+      ],
+      "read_minutes": 5,
+      "citation_count": 3,
+      "evidence_certainty": "moderate",
+      "evidence_certainty_label_zh": "中等确定性（短期吸收效应 ≠ 长期贫血结局）",
+      "population_scope_zh": "同位素吸收试验对象为健康非妊娠女性（n=54）；铁剂 + 维 C RCT 对象为确诊缺铁性贫血成人（n=440）；钙铁 Meta 分析综合短期交叉研究与长期 RCT。孕妇与重度贫血患者须按产科/血液科方案执行。"
+    },
+    {
+      "slug": "vitamin-d-k2-deficiency",
+      "title": "维生素 D 与 K2：缺口评估、日照食物来源与 2024 临床指南",
+      "subtitle": "依据 2024 内分泌学会指南、VITAL 大型 RCT 与 K2 Meta 分析，区分纠偏缺乏与常规超量补充",
+      "target_audiences": [
+        "longevity_pa",
+        "chronic_risk",
+        "fitness",
+        "pregnancy_family"
+      ],
+      "related_nutrients": [
+        "vit_d_ug",
+        "vit_k_ug",
+        "calcium_mg"
+      ],
+      "related_categories": [
+        "seafood",
+        "eggs_dairy",
+        "fungi_algae",
+        "vegetables"
+      ],
+      "tldr": [
+        "天然食物中维生素 D 高含量来源较少，室内工作与防晒习惯使隐性缺口较为普遍（欧洲 55,844 人标准化分析中 13.0% <30 nmol/L，40.4% <50 nmol/L）。",
+        "在基线无明确缺乏的人群中，VITAL 大型 RCT（n=25,871，每日 2000 IU，中位 5.3 年）未见额外补充维 D₃ 显著降低侵袭性癌症（HR 0.96）或主要心血管事件（HR 0.97）。",
+        "2024 年美国内分泌学会更新指南对一般健康青壮年态度更加审慎：推荐儿童青少年、75 岁以上老人、孕妇及高危糖尿病前期人群适量经验性补充，不再鼓励全人群无差别普筛或超生理剂量补充。",
+        "Meta 分析显示维 K2 对已确诊骨质疏松的绝经后女性有助于维持腰椎骨密度与降低骨折风险，但对非骨松人群无显著效果，且目前尚无硬终点 RCT 证明日常常规剂量维 D 单用会引起血管钙化。"
+      ],
+      "read_minutes": 5,
+      "citation_count": 5,
+      "evidence_certainty": "moderate",
+      "evidence_certainty_label_zh": "中等确定性（骨骼基线获益明确 · K2 证据聚焦骨松人群）",
+      "population_scope_zh": "VITAL 试验纳入 50 岁以上男性与 55 岁以上女性；欧洲流行率调查覆盖儿童至老年多人群；维生素 K2 Meta 分析仅面向绝经后女性（且主要获益局限于已确诊骨质疏松患者）。"
+    },
+    {
+      "slug": "cooking-nutrient-retention",
+      "title": "烹饪方式对营养素保留率的影响：水煮、清蒸、快炒与空气炸锅",
+      "subtitle": "区分水溶流失与脂溶释放，结合 USDA 保留因子标准与高温加工研究优化家庭做法",
+      "target_audiences": [
+        "fitness",
+        "longevity_pa",
+        "chronic_risk",
+        "pregnancy_family"
+      ],
+      "related_nutrients": [
+        "vit_c_mg",
+        "folate_ug",
+        "vit_b1_mg",
+        "vit_e_mg",
+        "vit_a_ug",
+        "potassium_mg"
+      ],
+      "related_categories": [
+        "vegetables",
+        "tubers",
+        "poultry",
+        "seafood",
+        "fungi_algae"
+      ],
+      "tldr": [
+        "维生素 C、B 族、叶酸与钾等水溶性成分的主要损失途径通常是“大量沸水久煮后弃汤”造成的水相溶出；缩短加热时间且减少浸泡接触的清蒸与微波通常保留率更高。",
+        "β-胡萝卜素、番茄红素与维 E/K 等脂溶性成分耐热性相对较高，温和烹调软化细胞壁并搭配少量油脂，往往有助于提升实际吸收利用度。",
+        "频繁食用传统深油炸食物在 Meta 分析（n=562,445）中与更高主要心血管事件风险相关（最高 vs 最低 RR 1.28）；空气炸锅可大幅减少用油，但高淀粉食材超高温烤至焦黑仍会生成丙烯酰胺。",
+        "查表估餐时务必匹配“生重 vs 熟重”：肉类烹调失水会让每 100 克热量与蛋白质数值浓缩，混填生熟条目易造成明显计算偏差。"
+      ],
+      "read_minutes": 5,
+      "citation_count": 4,
+      "evidence_certainty": "moderate",
+      "evidence_certainty_label_zh": "中等确定性（烹饪流失多基于标准保留因子与实验测定）",
+      "population_scope_zh": "USDA 保留因子与食品化学实验面向通用家庭食材加工规律；油炸与丙烯酰胺流行病学 Meta 分析主要针对一般成人长期观察性摄入数据，因食材品种、切片厚度与实际火候差异，保留率仅提供方向与范围参考。"
+    },
+    {
+      "slug": "whole-foods-vs-supplements",
+      "title": "自然原型食物与膳食补剂：食物基质优先与靶向补充指征",
+      "subtitle": "依据 3 万人队列、USPSTF 84 项研究综述及孕产/素食指南，区分日常食补与精准补漏",
+      "target_audiences": [
+        "longevity_pa",
+        "fitness",
+        "chronic_risk",
+        "pregnancy_family",
+        "plant_lowcarb"
+      ],
+      "related_nutrients": [
+        "folate_ug",
+        "vit_b12_ug",
+        "vit_d_ug",
+        "omega3_g",
+        "fiber_g",
+        "protein_g"
+      ],
+      "related_categories": [
+        "vegetables",
+        "fruits",
+        "seafood",
+        "eggs_dairy",
+        "legumes",
+        "grains",
+        "nuts_seeds"
+      ],
+      "tldr": [
+        "美国 30,899 名成人队列（Ann Intern Med 2019）观察到：维 A、维 K、镁、锌和铜的充足摄入与较低死亡风险相关，但保护性关联仅出现在来自天然食物的摄入中，未出现在膳食补剂来源中。",
+        "USPSTF 2022 系统综述（84 项研究，n=739,803）显示：一般健康成年人缺乏足够证据支持靠复合维生素预防心血管病或癌症；维生素 E 无明显获益，β-胡萝卜素在吸烟或石棉暴露高危者中反而增加肺癌风险。",
+        "反对无指征堆砌补剂不代表排斥靶向干预：备孕/孕早期每日 400–800 μg 叶酸（USPSTF A 级推荐）、严格纯素食者的维生素 B12、确诊缺乏者的维 D 或铁，均属明确难靠常规三餐稳定达标的场景。",
+        "建议以多样原型食物覆盖绝大部分需求，将补剂严格限定为“有饮食缺口或临床指标支持的靶向补充工具”。"
+      ],
+      "read_minutes": 5,
+      "citation_count": 5,
+      "evidence_certainty": "high",
+      "evidence_certainty_label_zh": "高确定性共识（特殊人群须遵靶向临床指南）",
+      "population_scope_zh": "USPSTF 与 NHANES 队列主要针对社区居住、非妊娠、无明显临床营养缺乏的一般成人；叶酸 A 级推荐专指备孕或可能怀孕者；B12 建议重点覆盖严格素食、高龄胃酸减少或长期服二甲双胍/抑酸药人群。"
+    }
+  ]
+}

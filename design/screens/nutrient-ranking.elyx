@@ -1,0 +1,137 @@
+// Screen 04 (v2 Guizang Elevation): 反向营养素排行榜 + 权威溯源条
+// Canvas: 375 × 812 (maps 1:2 to Taro 750rpx)
+import "../tokens.elyx" as Tokens
+
+export rankingHeader = frame {
+  layout: { stack: { direction: .column, item-gap: 4px } },
+  children: [
+    text { contents: "NUTRISCOPE // 02 · REVERSE NUTRIENT LEADERBOARD", font: Tokens.typography.font-mono, size: 10px, weight: 600, color: Tokens.colors.accent-primary },
+    frame {
+      layout: { stack: { direction: .row, align: .center, justify: .space-between } },
+      children: [
+        text { contents: "营养素反向寻源榜", size: Tokens.typography.h1-size, weight: 700, color: Tokens.colors.ink-primary },
+        frame {
+          padding-x: 8px,
+          padding-y: 4px,
+          corner-radius: Tokens.radii.sm,
+          fill: Tokens.colors.bg-surface,
+          border: { color: Tokens.colors.border-strong, width: Tokens.spacing.hairline },
+          children: [
+            text { contents: "自选37项 ▾", size: 12px, weight: 600, color: Tokens.colors.accent-primary }
+          ]
+        }
+      ]
+    }
+  ]
+}
+
+export provenanceStrip = frame {
+  padding: 10px,
+  corner-radius: Tokens.radii.sm,
+  fill: Tokens.colors.bg-elevated,
+  border: { color: Tokens.colors.border-hairline, width: Tokens.spacing.hairline },
+  border-left: { color: Tokens.colors.accent-primary, width: 3px },
+  layout: { stack: { direction: .column, item-gap: 6px } },
+  children: [
+    frame {
+      layout: { stack: { direction: .row, item-gap: 6px } },
+      children: [
+        frame { padding-x: 5px, padding-y: 2px, corner-radius: Tokens.radii.xs, fill: Tokens.colors.bg-subtle, children: [text { contents: "数据源: USDA FDC CC0 (2026-10 & SR)", font: Tokens.typography.font-mono, size: 10px, color: Tokens.colors.ink-secondary }] },
+        frame { padding-x: 5px, padding-y: 2px, corner-radius: Tokens.radii.xs, fill: Tokens.colors.accent-tint, children: [text { contents: "基准: 中国 DRIs 2023", font: Tokens.typography.font-mono, size: 10px, color: Tokens.colors.accent-primary }] }
+      ]
+    },
+    frame {
+      layout: { stack: { direction: .row, align: .center, justify: .space-between } },
+      children: [
+        text { contents: "成人镁 RNI 330mg/天 · 按每 100g 可食部净重降序", size: 11px, color: Tokens.colors.ink-secondary },
+        text { contents: "口径说明 ⓘ", size: 11px, weight: 600, color: Tokens.colors.accent-primary }
+      ]
+    }
+  ]
+}
+
+export presetChipStrip = frame {
+  layout: { stack: { direction: .row, item-gap: Tokens.spacing.space-2 } },
+  children: [
+    frame { padding-x: 10px, padding-y: 5px, corner-radius: Tokens.radii.sm, fill: Tokens.colors.bg-subtle, children: [text { contents: "高蛋白低脂", size: 12px, color: Tokens.colors.ink-secondary }] },
+    frame { padding-x: 10px, padding-y: 5px, corner-radius: Tokens.radii.sm, fill: Tokens.colors.accent-primary, children: [text { contents: "高镁食物", size: 12px, weight: 600, color: Tokens.colors.ink-on-accent }] },
+    frame { padding-x: 10px, padding-y: 5px, corner-radius: Tokens.radii.sm, fill: Tokens.colors.bg-subtle, children: [text { contents: "低钠高钾", size: 12px, color: Tokens.colors.ink-secondary }] },
+    frame { padding-x: 10px, padding-y: 5px, corner-radius: Tokens.radii.sm, fill: Tokens.colors.bg-subtle, children: [text { contents: "自选37项 ▾", size: 12px, color: Tokens.colors.ink-secondary }] }
+  ]
+}
+
+export originSegmentedControl = frame {
+  padding: 3px,
+  corner-radius: Tokens.radii.sm,
+  fill: Tokens.colors.bg-subtle,
+  layout: { grid: { columns: 4, column-gap: 2px } },
+  children: [
+    frame { padding-y: 5px, corner-radius: Tokens.radii.xs, children: [text { contents: "全部", size: 12px, color: Tokens.colors.ink-secondary }] },
+    frame { padding-y: 5px, corner-radius: Tokens.radii.xs, fill: Tokens.colors.bg-surface, children: [text { contents: "植物性", size: 12px, weight: 600, color: Tokens.colors.accent-primary }] },
+    frame { padding-y: 5px, corner-radius: Tokens.radii.xs, children: [text { contents: "动物性", size: 12px, color: Tokens.colors.ink-secondary }] },
+    frame { padding-y: 5px, corner-radius: Tokens.radii.xs, children: [text { contents: "菌藻", size: 12px, color: Tokens.colors.ink-secondary }] }
+  ]
+}
+
+export rankItemCard = frame {
+  padding: Tokens.spacing.space-3,
+  corner-radius: Tokens.radii.md,
+  fill: Tokens.colors.bg-surface,
+  border: { color: Tokens.colors.border-hairline, width: Tokens.spacing.hairline },
+  layout: { stack: { direction: .column, item-gap: Tokens.spacing.space-2 } },
+  children: [
+    frame {
+      layout: { stack: { direction: .row, align: .center, justify: .space-between } },
+      children: [
+        frame {
+          layout: { stack: { direction: .row, align: .center, item-gap: Tokens.spacing.space-2 } },
+          children: [
+            text { contents: "#01", font: Tokens.typography.font-mono, size: 14px, weight: 700, color: Tokens.colors.accent-primary },
+            text { contents: "南瓜子仁（生）", size: 15px, weight: 600, color: Tokens.colors.ink-primary },
+            frame { padding-x: 5px, padding-y: 1px, corner-radius: Tokens.radii.xs, fill: Tokens.colors.bg-subtle, children: [text { contents: "干", size: 10px, color: Tokens.colors.ink-secondary }] }
+          ]
+        },
+        text { contents: "592 mg", size: 15px, weight: 700, color: Tokens.colors.ink-primary, font-feature: "tnum 1" }
+      ]
+    },
+    frame {
+      layout: { stack: { direction: .row, align: .center, item-gap: Tokens.spacing.space-2 } },
+      children: [
+        frame { width: 200px, height: 4px, corner-radius: Tokens.radii.pill, fill: Tokens.colors.dri-rich },
+        text { contents: "179.4% DRI", size: 11px, weight: 600, color: Tokens.colors.dri-rich, font-feature: "tnum 1" }
+      ]
+    },
+    frame {
+      layout: { stack: { direction: .row, align: .center, justify: .space-between } },
+      children: [
+        text { contents: "1小把 (28g) 约 165.8mg 镁 (50.2% DRI)", size: 12px, color: Tokens.colors.ink-tertiary, font-feature: "tnum 1" },
+        frame { width: 28px, height: 28px, corner-radius: Tokens.radii.sm, fill: Tokens.colors.accent-tint, children: [text { contents: "+", size: 16px, weight: 600, color: Tokens.colors.accent-primary }] }
+      ]
+    }
+  ]
+}
+
+export evidenceLinkBanner = frame {
+  padding: Tokens.spacing.space-3,
+  corner-radius: Tokens.radii.sm,
+  fill: Tokens.colors.evidence-bg,
+  children: [
+    text { contents: "循证延伸：植物性镁/铁吸收率与植酸处理 → 读专题", size: 12px, weight: 500, color: Tokens.colors.evidence-ink }
+  ]
+}
+
+export nutrientRankingScreen = frame {
+  width: Tokens.spacing.screen-width,
+  height: Tokens.spacing.screen-height,
+  fill: Tokens.colors.bg-canvas,
+  padding: Tokens.spacing.page-margin,
+  layout: { stack: { direction: .column, item-gap: Tokens.spacing.space-3 } },
+  children: [
+    rankingHeader,
+    provenanceStrip,
+    presetChipStrip,
+    originSegmentedControl,
+    evidenceLinkBanner,
+    rankItemCard
+  ]
+}

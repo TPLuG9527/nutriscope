@@ -1,0 +1,145 @@
+// 透食镜 (NutriScope) — Design Tokens
+// Swiss Botanical Clinical · 归藏审美工程体系
+// Brand Motif: Swiss Precision Optical Reticle (NEVER a camera shutter)
+// Source of truth synced with docs/aesthetic-prompt-system.md & apps/client/src/styles/tokens.scss
+
+export colors = tokens {
+  // Surfaces & Canvas (Archival Warm Paper — never pure #FFFFFF canvas)
+  bg-canvas: #F7F6F2,
+  bg-surface: #FFFFFF,
+  bg-subtle: #EFECE6,
+  bg-elevated: #FAF9F6,
+  bg-overlay: rgba(22, 24, 22, 0.32),
+
+  // Ink Hierarchy (WCAG AA/AAA Verified)
+  ink-primary: #161816,
+  ink-secondary: #4A504B,
+  ink-tertiary: #767C77,
+  ink-on-accent: #FAF9F5,
+
+  // Swiss Hairlines & Structural Borders
+  border-hairline: #E2DFD7,
+  border-strong: #C8C4BA,
+
+  // Single Botanical Brand Anchor (Herbarium Forest Green)
+  accent-primary: #1E563B,
+  accent-active: #153F2B,
+  accent-tint: #E7F0EB,
+
+  // Semantic Macronutrient Mineral Palette
+  macro-protein: #235A41,
+  macro-carbs: #B8732E,
+  macro-fiber: #D7B284,
+  macro-fat: #8C583A,
+
+  // Micronutrient % China DRIs 2023 Status Palette
+  dri-low: #CCC8BE,
+  dri-source: #4F8268,
+  dri-rich: #1E563B,
+  dri-unmeasured: #D8D5CD,
+
+  // Warm Clinical Caution (NO alarm red on whole foods)
+  caution-bg: #FBF3E4,
+  caution-border: #E6CCA0,
+  caution-ink: #8A5618,
+
+  // Tolerable Upper Intake Level (UL) Exceeded — Muted Terracotta
+  ul-alert-bg: #F9ECE8,
+  ul-alert-ink: #8E3B2E,
+
+  // Evidence Library Academic Badge
+  evidence-bg: #ECEFF2,
+  evidence-ink: #2C4257
+}
+
+export spacing = tokens {
+  screen-width: 375px,
+  screen-height: 812px,
+  desktop-max-width: 1040px,
+  page-margin: 16px,
+  card-padding: 16px,
+  space-1: 4px,
+  space-2: 8px,
+  space-3: 12px,
+  space-4: 16px,
+  space-5: 20px,
+  space-6: 24px,
+  space-8: 32px,
+  floating-pill-clearance: 80px,
+  hairline: 1px
+}
+
+export radii = tokens {
+  xs: 4px,
+  sm: 6px,
+  md: 10px,
+  lg: 16px,
+  pill: 9999px
+}
+
+export typography = tokens {
+  font-sans: "Inter, PingFang SC, HarmonyOS Sans SC, Noto Sans SC, sans-serif",
+  font-mono: "JetBrains Mono, SF Mono, Menlo, Consolas, monospace",
+  hero-num-size: 34px,
+  hero-num-line: 37px,
+  h1-size: 22px,
+  h1-line: 29px,
+  h2-size: 17px,
+  h2-line: 23px,
+  h3-size: 15px,
+  h3-line: 21px,
+  editorial-size: 15px,
+  editorial-line: 26px,
+  data-row-size: 14px,
+  data-row-line: 20px,
+  caption-size: 12px,
+  caption-line: 17px,
+  micro-size: 11px,
+  micro-line: 13px
+}
+
+// Reusable Text Components (Elyx uses extracted text components instead of text styles)
+export textHeroNumber = text {
+  font: typography.font-sans,
+  size: typography.hero-num-size,
+  weight: 700,
+  color: colors.ink-primary,
+  font-feature: "tnum 1, lnum 1"
+}
+
+export textPageTitle = text {
+  font: typography.font-sans,
+  size: typography.h1-size,
+  weight: 700,
+  color: colors.ink-primary
+}
+
+export textSectionTitle = text {
+  font: typography.font-sans,
+  size: typography.h2-size,
+  weight: 600,
+  color: colors.ink-primary
+}
+
+export textDataValue = text {
+  font: typography.font-sans,
+  size: typography.data-row-size,
+  weight: 500,
+  color: colors.ink-primary,
+  font-feature: "tnum 1, lnum 1"
+}
+
+export textMetaMono = text {
+  font: typography.font-mono,
+  size: typography.micro-size,
+  weight: 600,
+  color: colors.ink-tertiary
+}
+
+export textEditorialBody = text {
+  font: typography.font-sans,
+  size: typography.editorial-size,
+  weight: 400,
+  line-height: typography.editorial-line,
+  color: colors.ink-secondary
+}

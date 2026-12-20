@@ -1,0 +1,116 @@
+// Screen 03: 「+」餐盘营养快算抽屉 (Stateless Meal Plate Estimator Drawer)
+// Canvas: 375 × 812 (Bottom Sheet Drawer max-height: 84vh)
+import "../tokens.elyx" as Tokens
+
+export drawerHandle = frame {
+  width: 36px,
+  height: 4px,
+  corner-radius: Tokens.radii.pill,
+  fill: Tokens.colors.border-strong
+}
+
+export drawerHeader = frame {
+  layout: { stack: { direction: .row, align: .center, justify: .space-between } },
+  children: [
+    frame {
+      layout: { stack: { direction: .column, item-gap: 2px } },
+      children: [
+        text { contents: "本餐原型营养快算", size: Tokens.typography.h2-size, weight: 700, color: Tokens.colors.ink-primary },
+        text { contents: "无痕即时计算 · 不存每日打卡日记", size: Tokens.typography.micro-size, color: Tokens.colors.ink-tertiary }
+      ]
+    },
+    frame {
+      padding-x: 10px,
+      padding-y: 4px,
+      corner-radius: Tokens.radii.sm,
+      fill: Tokens.colors.bg-subtle,
+      children: [
+        text { contents: "清空餐盘", size: 12px, color: Tokens.colors.ink-secondary }
+      ]
+    }
+  ]
+}
+
+export plateItemRow = frame {
+  padding-y: Tokens.spacing.space-2,
+  border-bottom: { color: Tokens.colors.border-hairline, width: Tokens.spacing.hairline },
+  layout: { stack: { direction: .row, align: .center, justify: .space-between } },
+  children: [
+    frame {
+      layout: { stack: { direction: .column, item-gap: 2px } },
+      children: [
+        text { contents: "鸡胸肉（去皮，熟）", size: 14px, weight: 600, color: Tokens.colors.ink-primary },
+        text { contents: "1掌心熟肉 · 100g", size: 12px, color: Tokens.colors.ink-tertiary }
+      ]
+    },
+    frame {
+      layout: { stack: { direction: .row, align: .center, item-gap: Tokens.spacing.space-2 } },
+      children: [
+        frame { padding-x: 8px, padding-y: 3px, corner-radius: Tokens.radii.xs, fill: Tokens.colors.bg-subtle, children: [text { contents: "−  1  +", size: 12px, font-feature: "tnum 1" }] },
+        text { contents: "166 kcal", size: 13px, weight: 600, color: Tokens.colors.ink-primary, font-feature: "tnum 1" },
+        text { contents: "×", size: 16px, color: Tokens.colors.ink-tertiary }
+      ]
+    }
+  ]
+}
+
+export mealTotalsCard = frame {
+  padding: Tokens.spacing.card-padding,
+  corner-radius: Tokens.radii.md,
+  fill: Tokens.colors.bg-surface,
+  border: { color: Tokens.colors.border-hairline, width: Tokens.spacing.hairline },
+  layout: { stack: { direction: .column, item-gap: Tokens.spacing.space-2 } },
+  children: [
+    frame {
+      layout: { stack: { direction: .row, align: .baseline, justify: .space-between } },
+      children: [
+        text { contents: "407 kcal", size: Tokens.typography.hero-num-size, weight: 700, color: Tokens.colors.ink-primary, font-feature: "tnum 1" },
+        text { contents: "总重 324g · 3 项原型食材", size: 12px, color: Tokens.colors.ink-tertiary }
+      ]
+    },
+    text { contents: "蛋白 37.8g · 净碳 8.4g · 脂肪 20.1g · 纤维 7.9g", size: 13px, color: Tokens.colors.ink-secondary, font-feature: "tnum 1" },
+    frame {
+      height: 8px,
+      corner-radius: Tokens.radii.pill,
+      fill: Tokens.colors.bg-subtle,
+      layout: { stack: { direction: .row, item-gap: 1px } },
+      children: [
+        frame { width: 118px, height: 8px, fill: Tokens.colors.macro-protein },
+        frame { width: 42px, height: 8px, fill: Tokens.colors.macro-carbs },
+        frame { width: 148px, height: 8px, fill: Tokens.colors.macro-fat }
+      ]
+    }
+  ]
+}
+
+export partialDataFootnote = frame {
+  padding: Tokens.spacing.space-3,
+  corner-radius: Tokens.radii.sm,
+  fill: Tokens.colors.caution-bg,
+  border: { color: Tokens.colors.caution-border, width: Tokens.spacing.hairline },
+  children: [
+    text { contents: "† 数据诚实注记：标 † 项含未测食材，合计值仅反映已知实测食材下界（null 未计作 0）。", size: 12px, color: Tokens.colors.caution-ink }
+  ]
+}
+
+export drawerSheet = frame {
+  padding: Tokens.spacing.card-padding,
+  corner-radius: 16px,
+  fill: Tokens.colors.bg-elevated,
+  layout: { stack: { direction: .column, item-gap: Tokens.spacing.space-3 } },
+  children: [
+    drawerHandle,
+    drawerHeader,
+    plateItemRow,
+    mealTotalsCard,
+    partialDataFootnote
+  ]
+}
+
+export mealPlateDrawerScreen = frame {
+  width: Tokens.spacing.screen-width,
+  height: Tokens.spacing.screen-height,
+  fill: Tokens.colors.bg-overlay,
+  layout: { stack: { direction: .column, justify: .end } },
+  children: [drawerSheet]
+}

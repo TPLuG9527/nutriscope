@@ -1,0 +1,141 @@
+{
+  "slug": "sodium-potassium-balance",
+  "title": "钠钾平衡与血压管理：控钠、提钾与代用盐证据",
+  "subtitle": "结合 24 小时尿钠尿钾金标准队列与万人低钠盐 RCT，理解钠钾协同对血压及水钠平衡的作用",
+  "target_audiences": ["chronic_risk", "fitness", "longevity_pa"],
+  "related_nutrients": ["sodium_mg", "potassium_mg", "water_g"],
+  "related_categories": ["vegetables", "fruits", "tubers", "legumes", "fungi_algae"],
+  "tldr": [
+    "管理血压与日常轻度水肿需同时兼顾“控钠”与“提钾”：多次 24 小时尿液排泄队列（n=10,709）显示，钠排泄每增加 1000 mg/天 心血管风险上升 18%（HR 1.18），而钾排泄每增加 1000 mg/天 风险下降 18%（HR 0.82）。",
+    "中国农村 20,995 人参与的 SSaSS 整群 RCT（NEJM 2021）证实：用低钠富钾代用盐（75% NaCl / 25% KCl）替代普通食盐，平均随访 4.74 年后卒中下降 14%（RR 0.86）、主要心血管事件下降 13%（RR 0.87）、全因死亡下降 12%（RR 0.88）。",
+    "剂型与剂量并非越多越好：32 项钾干预 RCT（n=1,764）提示钾与血压呈非线性曲线，在高血压或高钠饮食人群中获益更突出，日常仍优先从蔬菜、水果、薯类与豆类自然补钾。",
+    "低钠富钾代用盐获 WHO 2025 指南建议推广，但慢性肾脏病、高钾血症风险或服用保钾药物人群禁用，调整前应咨询医生。"
+  ],
+  "read_minutes": 4,
+  "citation_count": 5,
+  "evidence_certainty": "high",
+  "evidence_certainty_label_zh": "高确定性共识（肾病与保钾用药人群须排除）",
+  "population_scope_zh": "24 小时尿液队列与血压 Meta 分析涵盖一般成人及高血压人群；SSaSS 万人工预 RCT 对象为中国农村高危老年人（卒中史或 60 岁以上高血压患者），对年轻健康人则主要作为一级预防参考。慢性肾脏病患者不适用常规提钾或低钠富钾盐。",
+  "mechanisms": [
+    {
+      "heading": "细胞内外液渗透压与肾脏“排钠开关”",
+      "body": "钠离子主要分布在细胞外液并影响血浆容量，钾离子主要位于细胞内液维持电生理静息电位，两者依赖细胞膜 Na⁺/K⁺-ATP 酶动态协同。高钠低钾饮食易促进肾脏水钠重吸收，引起血容量扩张及次日清晨面部或下肢轻度水钠潴留。充足的膳食钾可通过抑制肾脏远曲小管钠氯共转运体（NCC）磷酸化来增加尿钠排出，并支持血管内皮释放一氧化氮以辅助舒张血管。"
+    },
+    {
+      "heading": "24 小时尿钠尿钾证据：降低测量误差",
+      "body": "既往基于膳食回忆问卷的钠摄入估算易出现偏差。Ma 等（2022，NEJM）整合 6 项队列共 10,709 名健康成人，采用金标准多次 24 小时尿液收集测定排泄量：钠每增加 1000 mg/天 心血管事件风险上升 18%（HR 1.18，95% CI: 1.08–1.29），钾每增加 1000 mg/天 风险下降 18%（HR 0.82，95% CI: 0.72–0.94）。两者的镜像关系说明，长期只控盐而不补足蔬果薯豆中的钾，仍容易维持较高的钠钾比。"
+    },
+    {
+      "heading": "低钠富钾代用盐：临床硬终点 RCT 与 WHO 2025 指南",
+      "body": "Filippini 等（2020，JAHA）汇总 32 项 RCT（n=1,764）显示，适度增加钾摄入可降低收缩压和舒张压，但呈现非线性关系——在高血压或原本高钠摄入者中获益尤为明显。更具决定意义的是 Neal 等（2021，NEJM）在中国农村开展的 SSaSS 整群随机对照试验（n=20,995，平均随访 4.74 年）：使用含 25% 氯化钾的低钠盐替代普通盐后，中风（RR 0.86）、主要不良心血管事件（RR 0.87）和全因死亡（RR 0.88）均显著下降。基于这类高质量证据，WHO 于 2025 年发布了专门的低钠盐替代指南。"
+    }
+  ],
+  "practical_tips": [
+    {
+      "action": "先识别调味料与加工食品中的隐形钠",
+      "detail": "WHO（2012）建议健康成人每日钠 < 2000 mg（约 5 克食盐）。除了烹调盐，还需留意生抽、蚝油、豆瓣酱、汤面汤底、卤味、火腿及挂面中的钠含量。外卖面少喝汤、蘸酱碟轻蘸、选购原味坚果与纯肉，更容易显著下调全天钠。"
+    },
+    {
+      "action": "每餐搭配高钾低钠原型蔬菜、薯类与豆类",
+      "detail": "健康肾功能人群可多用蒸土豆、红薯、山药替代部分精白面食，搭配深绿叶菜（菠菜、空心菜、芥兰）及菌菇（香菇、口蘑），加餐配香蕉、橙子或小番茄，稳步增加天然钾摄入。"
+    },
+    {
+      "action": "适用家庭可将普通盐替换为合规低钠富钾盐",
+      "detail": "若家人均肾功能正常且未服用保钾利尿剂或特定处方药物（服用普利/沙坦类降压药前建议咨询医生），可将家庭炒菜盐替换为合格低钠富钾盐，同时维持适量取用，避免因低钠心理而翻倍加量。"
+    },
+    {
+      "action": "高温大汗运动人群区分静坐日与排汗日",
+      "detail": "长时间户外耐力训练或夏季大汗淋漓时，汗液主要流失水分和钠，此时过度盲目“零钠”可能诱发低钠不适；日常办公与外卖偏咸日则应重点控钠提钾。"
+    }
+  ],
+  "myths_busted": [
+    {
+      "myth": "只要炒菜少放盐且不吃咸菜，钠摄入就不会超过每日参考值。",
+      "reality": "一汤勺常见生抽（约 15 ml）即可能含 800–1000 mg 钠，一碗重口味面汤或卤味常轻松突破 2000 mg。仅凭味觉判断咸淡往往低估隐形钠，结合食品标签与营养库钠数值查看更准确。"
+    },
+    {
+      "myth": "早上轻度浮肿或体重上浮，说明前一天白开水喝多了，需要少喝水。",
+      "reality": "对于心肾功能健康者，充足饮水配合低钠高钾饮食反而有助于肾脏排出多余钠盐与滞留水分。前一晚高钠聚餐及碳水糖原储水往往才是次日体重波动的常见原因。"
+    },
+    {
+      "myth": "靠自行购买高剂量钾片可以抵消高盐外卖的风险。",
+      "reality": "一根普通香蕉约含 350–400 mg 钾，很难抵消一顿超标数千毫克钠的重口味餐食。自行口服高剂量氯化钾补剂存在刺激胃肠与引发高钾血症的风险，健康人补钾应以天然原型食物为主。"
+    }
+  ],
+  "food_examples": [
+    { "name_zh": "菠菜", "why": "钾钠比突出且能量密度低，短时焯水拌食即可补充丰富钾。" },
+    { "name_zh": "土豆", "why": "蒸煮原味土豆钾含量高、钠极低且饱腹感强，适合替代部分精白面。" },
+    { "name_zh": "毛豆", "why": "兼顾钾、镁与植物蛋白，建议选择原味水煮而非重盐卤煮。" },
+    { "name_zh": "口蘑", "why": "含钾丰富且天然钠极低，鲜味物质有助于烹饪中自然减少食盐用量。" },
+    { "name_zh": "牛油果", "why": "几乎不含钠、富含钾与单不饱和脂肪，适合外食控钠人群搭配早餐。" }
+  ],
+  "limitations_zh": [
+    "SSaSS 试验（NEJM 2021）参与者主要为中国农村高危老年人（卒中史或 ≥60 岁高血压），在年轻、肾功能正常且主要依赖外食/加工食品而非家庭烹饪的都市人群中，换用低钠盐的单独效应幅值可能不同。",
+    "Filippini 等（2020）钾与血压 Meta 分析提示呈非线性关系，高剂量补充并不意味着血压持续无限下降；观察性钠钾队列（Ma 等，2022）亦无法完全排除整体饮食结构差异。",
+    "任何主动增加钾摄入或改用低钠富钾盐的建议均以肾功能正常为前提，不适用于慢性肾病中晚期患者及部分心衰/保钾用药者。"
+  ],
+  "self_adjustment_zh": "健康成年人可先从“外卖少喝汤控钠 + 每日多加 1–2 份高钾蔬果薯豆”执行 4 周；有高血压倾向者建议搭配家庭早晚电子血压计记录（固定姿势、静坐 5 分钟测量）观察 4–8 周趋势。如使用低钠富钾盐且正在服降压药或合并慢性病，请先请医生核对肾功能（eGFR）和血钾水平。",
+  "references": [
+    {
+      "id": "ref-1",
+      "authors": "Ma Y, He FJ, Sun Q, et al.",
+      "year": 2022,
+      "title": "24-Hour Urinary Sodium and Potassium Excretion and Cardiovascular Risk",
+      "journal": "New England Journal of Medicine",
+      "doi_or_url": "https://doi.org/10.1056/NEJMoa2109794",
+      "evidence_level": "Cohort",
+      "population_and_sample": "6 项前瞻性队列合并 · n=10,709 名基线健康成人（多次 24 小时尿液收集）",
+      "key_finding_quantified": "尿钠每增加 1000 mg/天 心血管风险 HR=1.18（95% CI: 1.08–1.29）；尿钾每增加 1000 mg/天 HR=0.82（95% CI: 0.72–0.94）。",
+      "why_selected": "采用金标准多次 24 小时尿液排泄而非主观问卷，极大减少了饮食估算测量误差。"
+    },
+    {
+      "id": "ref-2",
+      "authors": "Neal B, Wu Y, Feng X, et al.",
+      "year": 2021,
+      "title": "Effect of Salt Substitution on Cardiovascular Events and Death",
+      "journal": "New England Journal of Medicine",
+      "doi_or_url": "https://doi.org/10.1056/NEJMoa2105675",
+      "evidence_level": "RCT",
+      "population_and_sample": "SSaSS 整群随机对照试验 · n=20,995 名中国农村高危成人（600 个村庄，均随访 4.74 年）",
+      "key_finding_quantified": "低钠富钾盐（75% NaCl / 25% KCl）较普通盐降低卒中 RR=0.86、主要心血管事件 RR=0.87、全因死亡 RR=0.88。",
+      "why_selected": "中国本土超大规模硬终点随机试验，直接验证了控钠提钾从替代指标到生存结局的因果效应。"
+    },
+    {
+      "id": "ref-3",
+      "authors": "Filippini T, Naska A, Kasdagli MI, et al.",
+      "year": 2020,
+      "title": "Potassium Intake and Blood Pressure: A Dose-Response Meta-Analysis of Randomized Controlled Trials",
+      "journal": "Journal of the American Heart Association",
+      "doi_or_url": "https://doi.org/10.1161/JAHA.119.015719",
+      "evidence_level": "Meta-analysis",
+      "population_and_sample": "32 项 RCT 合并 · n=1,764 名成人",
+      "key_finding_quantified": "钾摄入与血压呈非线性关系，适度增加钾摄入降低收缩压与舒张压（在高血压及高钠摄入者中更显著），过量补充并不线性增强。",
+      "why_selected": "量化了钾干预降压的剂量—反应曲线，帮助避免盲目高剂量补钾。"
+    },
+    {
+      "id": "ref-4",
+      "authors": "World Health Organization",
+      "year": 2012,
+      "title": "Guideline: Sodium intake for adults and children",
+      "journal": "World Health Organization",
+      "doi_or_url": "https://www.who.int/publications/i/item/9789241504837",
+      "evidence_level": "Guideline",
+      "population_and_sample": "全球成人及儿童公共卫生限钠指南",
+      "key_finding_quantified": "推荐成年人每日钠摄入 <2000 mg（约 <5 g 食盐），以降低血压及心血管风险。",
+      "why_selected": "国际长期通用的钠安全摄入基准，亦与我国营养数据库限值一致。"
+    },
+    {
+      "id": "ref-5",
+      "authors": "World Health Organization",
+      "year": 2025,
+      "title": "Use of lower-sodium salt substitutes: WHO guideline",
+      "journal": "World Health Organization",
+      "doi_or_url": "https://www.who.int/publications/i/item/9789240105591",
+      "evidence_level": "Guideline",
+      "population_and_sample": "WHO 2025 最新低钠富钾代用盐全球指南（明确排除肾病等高钾风险者）",
+      "key_finding_quantified": "综合 SSaSS 等多项临床证据，建议常规家庭使用含钾低钠盐替代普通食盐以辅助控血压，同时标明高钾血症禁忌人群。",
+      "why_selected": "最新权威政策指南，兼顾可行性与临床安全边界。"
+    }
+  ],
+  "disclaimer_zh": "本专题库内容基于公开发表的营养学文献与权威膳食指南整理，仅供健康科普与饮食参考，不构成医疗诊断或处方。慢性病患者、孕产妇及特殊人群请遵从临床医生或注册营养师指导。"
+}

@@ -1,0 +1,221 @@
+// Screen 01 (v2 Guizang Elevation): 首页检索 + Command Bento Console + Specimen FoodCard
+// Canvas: 375 × 812 (maps 1:2 to Taro 750rpx)
+import "../tokens.elyx" as Tokens
+
+export opticalReticleMark = frame {
+  width: 24px,
+  height: 24px,
+  corner-radius: Tokens.radii.xs,
+  fill: Tokens.colors.accent-tint,
+  border: { color: Tokens.colors.accent-primary, width: Tokens.spacing.hairline },
+  layout: { stack: { direction: .row, align: .center, justify: .center } },
+  children: [
+    // Swiss precision optical reticle (crosshair grid for data transparency, NOT camera shutter)
+    frame { width: 10px, height: 10px, corner-radius: Tokens.radii.pill, border: { color: Tokens.colors.accent-primary, width: 1.5px } }
+  ]
+}
+
+export brandHeader = frame {
+  layout: { stack: { direction: .row, align: .center, justify: .space-between } },
+  padding-bottom: Tokens.spacing.space-3,
+  children: [
+    frame {
+      layout: { stack: { direction: .row, align: .center, item-gap: Tokens.spacing.space-2 } },
+      children: [
+        opticalReticleMark,
+        text { contents: "透食镜 · NutriScope", size: Tokens.typography.h2-size, weight: 700, color: Tokens.colors.ink-primary }
+      ]
+    },
+    frame {
+      padding-x: Tokens.spacing.space-2,
+      padding-y: Tokens.spacing.space-1,
+      corner-radius: Tokens.radii.xs,
+      fill: Tokens.colors.bg-subtle,
+      children: [
+        text { contents: "USDA CC0 · DRIs 2023", font: Tokens.typography.font-mono, size: Tokens.typography.micro-size, weight: 600, color: Tokens.colors.ink-tertiary }
+      ]
+    }
+  ]
+}
+
+export searchInputBar = frame {
+  height: 44px,
+  padding-x: Tokens.spacing.space-3,
+  corner-radius: Tokens.radii.md,
+  fill: Tokens.colors.bg-surface,
+  border: { color: Tokens.colors.border-strong, width: Tokens.spacing.hairline },
+  layout: { stack: { direction: .row, align: .center, item-gap: Tokens.spacing.space-2 } },
+  children: [
+    text { contents: "⌕", size: 16px, color: Tokens.colors.ink-tertiary },
+    text { contents: "搜天然食材：鸡胸肉 / 西红柿 / jxr / salmon", size: Tokens.typography.data-row-size, color: Tokens.colors.ink-tertiary }
+  ]
+}
+
+export presetChipActive = frame {
+  padding-x: Tokens.spacing.space-3,
+  padding-y: 6px,
+  corner-radius: Tokens.radii.sm,
+  fill: Tokens.colors.accent-primary,
+  children: [
+    text { contents: "全部原型", size: Tokens.typography.caption-size, weight: 600, color: Tokens.colors.ink-on-accent }
+  ]
+}
+
+export presetChipIdle = frame {
+  padding-x: Tokens.spacing.space-3,
+  padding-y: 6px,
+  corner-radius: Tokens.radii.sm,
+  fill: Tokens.colors.accent-tint,
+  children: [
+    text { contents: "高蛋白低脂", size: Tokens.typography.caption-size, weight: 500, color: Tokens.colors.accent-primary }
+  ]
+}
+
+export audiencePresetStrip = frame {
+  layout: { stack: { direction: .row, item-gap: Tokens.spacing.space-2 } },
+  children: [
+    presetChipActive,
+    presetChipIdle,
+    frame { padding-x: Tokens.spacing.space-3, padding-y: 6px, corner-radius: Tokens.radii.sm, fill: Tokens.colors.bg-subtle, children: [text { contents: "控压低钠高钾", size: Tokens.typography.caption-size, color: Tokens.colors.ink-secondary }] },
+    frame { padding-x: Tokens.spacing.space-3, padding-y: 6px, corner-radius: Tokens.radii.sm, fill: Tokens.colors.bg-subtle, children: [text { contents: "高镁恢复", size: Tokens.typography.caption-size, color: Tokens.colors.ink-secondary }] },
+    frame { padding-x: Tokens.spacing.space-3, padding-y: 6px, corner-radius: Tokens.radii.sm, fill: Tokens.colors.bg-subtle, children: [text { contents: "富含Omega-3", size: Tokens.typography.caption-size, color: Tokens.colors.ink-secondary }] }
+  ]
+}
+
+export originFilterRow = frame {
+  padding-y: Tokens.spacing.space-2,
+  border-bottom: { color: Tokens.colors.border-hairline, width: Tokens.spacing.hairline },
+  layout: { stack: { direction: .row, align: .center, justify: .space-between } },
+  children: [
+    frame {
+      padding: 2px,
+      corner-radius: Tokens.radii.sm,
+      fill: Tokens.colors.bg-subtle,
+      layout: { stack: { direction: .row, item-gap: 2px } },
+      children: [
+        frame { padding-x: 10px, padding-y: 4px, corner-radius: Tokens.radii.xs, fill: Tokens.colors.bg-surface, children: [text { contents: "全部", size: 12px, weight: 600, color: Tokens.colors.ink-primary }] },
+        frame { padding-x: 10px, padding-y: 4px, corner-radius: Tokens.radii.xs, children: [text { contents: "植物", size: 12px, color: Tokens.colors.ink-secondary }] },
+        frame { padding-x: 10px, padding-y: 4px, corner-radius: Tokens.radii.xs, children: [text { contents: "动物", size: 12px, color: Tokens.colors.ink-secondary }] },
+        frame { padding-x: 10px, padding-y: 4px, corner-radius: Tokens.radii.xs, children: [text { contents: "菌藻", size: 12px, color: Tokens.colors.ink-secondary }] }
+      ]
+    },
+    frame {
+      layout: { stack: { direction: .row, item-gap: Tokens.spacing.space-1 } },
+      children: [
+        text { contents: "全部 · 生 · 熟 · 干", size: Tokens.typography.micro-size, color: Tokens.colors.ink-tertiary }
+      ]
+    }
+  ]
+}
+
+export foodCardSample = frame {
+  padding: Tokens.spacing.card-padding,
+  corner-radius: Tokens.radii.md,
+  fill: Tokens.colors.bg-surface,
+  border: { color: Tokens.colors.border-hairline, width: Tokens.spacing.hairline },
+  layout: { stack: { direction: .column, item-gap: Tokens.spacing.space-2 } },
+  children: [
+    frame {
+      layout: { stack: { direction: .row, align: .start, justify: .space-between, item-gap: Tokens.spacing.space-2 } },
+      children: [
+        frame {
+          layout: { stack: { direction: .column, item-gap: Tokens.spacing.space-1 } },
+          children: [
+            frame {
+              layout: { stack: { direction: .row, align: .center, item-gap: Tokens.spacing.space-2 } },
+              children: [
+                text { contents: "鸡胸肉（去皮，熟）", size: Tokens.typography.h3-size, weight: 600, color: Tokens.colors.ink-primary },
+                frame { padding-x: 6px, padding-y: 2px, corner-radius: Tokens.radii.xs, fill: Tokens.colors.bg-subtle, children: [text { contents: "熟", size: 11px, weight: 600, color: Tokens.colors.ink-secondary }] }
+              ]
+            },
+            text { contents: "1掌心熟肉 ≈ 100g · 动物性 · 禽肉", size: Tokens.typography.caption-size, color: Tokens.colors.ink-tertiary },
+            frame {
+              layout: { stack: { direction: .row, item-gap: Tokens.spacing.space-1 } },
+              children: [
+                frame { padding-x: 6px, padding-y: 2px, corner-radius: Tokens.radii.xs, fill: Tokens.colors.accent-tint, children: [text { contents: "优质蛋白低脂", size: 11px, weight: 600, color: Tokens.colors.accent-primary }] },
+                frame { padding-x: 6px, padding-y: 2px, corner-radius: Tokens.radii.xs, fill: Tokens.colors.accent-tint, children: [text { contents: "低钠", size: 11px, weight: 600, color: Tokens.colors.accent-primary }] }
+              ]
+            }
+          ]
+        },
+        frame {
+          layout: { stack: { direction: .row, align: .center, item-gap: Tokens.spacing.space-2 } },
+          children: [
+            // v2 Studio Botanical Specimen Pedestal (mix-blend-mode: multiply)
+            frame {
+              width: 56px,
+              height: 56px,
+              padding: 3px,
+              corner-radius: 8px,
+              fill: #FAF9F5,
+              border: { color: #EAE6DD, width: Tokens.spacing.hairline }
+            },
+            frame {
+              layout: { stack: { direction: .column, align: .end } },
+              children: [
+                text { contents: "166", size: 17px, weight: 700, color: Tokens.colors.ink-primary, font-feature: "tnum 1, lnum 1" },
+                text { contents: "kcal/100g", size: 10px, color: Tokens.colors.ink-tertiary }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    // v2 inline 3px 3-color macro-energy spectrum bar (Protein 81.7% / Fat 18.3%)
+    frame {
+      height: 3px,
+      corner-radius: Tokens.radii.pill,
+      fill: Tokens.colors.bg-subtle,
+      layout: { stack: { direction: .row, item-gap: 1px } },
+      children: [
+        frame { width: 256px, height: 3px, fill: Tokens.colors.macro-protein },
+        frame { width: 57px, height: 3px, fill: Tokens.colors.macro-fat }
+      ]
+    },
+    frame {
+      layout: { stack: { direction: .row, align: .center, justify: .space-between } },
+      children: [
+        text { contents: "● P 32.1g · ● 净碳 0.0g · ● F 3.2g  [密度 19.3]", size: Tokens.typography.caption-size, color: Tokens.colors.ink-secondary, font-feature: "tnum 1, lnum 1" },
+        frame {
+          width: 32px,
+          height: 32px,
+          corner-radius: Tokens.radii.sm,
+          fill: Tokens.colors.accent-tint,
+          border: { color: Tokens.colors.accent-primary, width: Tokens.spacing.hairline },
+          layout: { stack: { direction: .row, align: .center, justify: .center } },
+          children: [
+            text { contents: "+", size: 18px, weight: 600, color: Tokens.colors.accent-primary }
+          ]
+        }
+      ]
+    }
+  ]
+}
+
+export floatingPlatePill = frame {
+  height: 44px,
+  padding-x: Tokens.spacing.space-4,
+  corner-radius: Tokens.radii.pill,
+  fill: Tokens.colors.accent-primary,
+  layout: { stack: { direction: .row, align: .center, justify: .space-between } },
+  children: [
+    text { contents: "+ 餐盘快算 · 3 项", size: 13px, weight: 600, color: Tokens.colors.ink-on-accent },
+    text { contents: "407 kcal · 蛋白 37.8g ▲", size: 13px, weight: 600, color: Tokens.colors.ink-on-accent, font-feature: "tnum 1, lnum 1" }
+  ]
+}
+
+export homeSearchScreen = frame {
+  width: Tokens.spacing.screen-width,
+  height: Tokens.spacing.screen-height,
+  fill: Tokens.colors.bg-canvas,
+  padding: Tokens.spacing.page-margin,
+  layout: { stack: { direction: .column, item-gap: Tokens.spacing.space-3 } },
+  children: [
+    brandHeader,
+    searchInputBar,
+    audiencePresetStrip,
+    originFilterRow,
+    foodCardSample,
+    floatingPlatePill
+  ]
+}

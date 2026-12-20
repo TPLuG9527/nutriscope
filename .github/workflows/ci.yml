@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    name: Build, Typecheck, Test & Size Gate
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build TypeScript packages (@wholefood/core & @wholefood/mcp-server)
+        run: npm run build
+
+      - name: Typecheck all workspaces
+        run: npm run typecheck
+
+      - name: Run unit & stdio MCP integration tests
+        run: npm test
+
+      - name: Build Taro H5 client
+        run: npm run build:h5 --workspace=@wholefood/client
+
+      - name: Build Taro WeChat Mini Program client
+        run: npm run build:weapp --workspace=@wholefood/client
+
+      - name: Enforce WeChat Mini Program 2 MB main-package limit
+        shell: bash
+        run: |
+          TOTAL_BYTES=$(du -sb apps/client/dist/weapp | awk '{print $1}')
+          LIMIT_BYTES=$((2 * 1024 * 1024))
+          TOTAL_KB=$(awk "BEGIN { printf \"%.1f\", $TOTAL_BYTES / 1024 }")
+          TOTAL_MB=$(awk "BEGIN { printf \"%.2f\", $TOTAL_BYTES / 1048576 }")
+          echo "WeApp bundle size: ${TOTAL_KB} KB (${TOTAL_MB} MB) / Limit: 2048.0 KB (2.00 MB)"
+          if [ "$TOTAL_BYTES" -gt "$LIMIT_BYTES" ]; then
+            echo "::error::WeApp bundle (${TOTAL_MB} MB) exceeds WeChat's 2.00 MB main-package limit!"
+            exit 1
+          fi

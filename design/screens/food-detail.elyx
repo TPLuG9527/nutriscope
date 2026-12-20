@@ -1,0 +1,165 @@
+// Screen 02: 食物全营养详情页 (Food Detail — Zero Paywall, 37 Nutrients)
+// Canvas: 375 × 812 (maps 1:2 to Taro 750rpx)
+import "../tokens.elyx" as Tokens
+
+export foodHeroHeader = frame {
+  layout: { stack: { direction: .column, item-gap: Tokens.spacing.space-1 } },
+  children: [
+    frame {
+      layout: { stack: { direction: .row, align: .center, justify: .space-between } },
+      children: [
+        text { contents: "← 返回", size: 14px, color: Tokens.colors.ink-secondary },
+        text { contents: "USDA #171077 · CC0", font: Tokens.typography.font-mono, size: 11px, color: Tokens.colors.ink-tertiary }
+      ]
+    },
+    text { contents: "鸡胸肉（去皮，熟）", size: Tokens.typography.h1-size, weight: 700, color: Tokens.colors.ink-primary },
+    text { contents: "Chicken, broilers or fryers, breast, cooked", size: Tokens.typography.caption-size, color: Tokens.colors.ink-tertiary },
+    frame {
+      layout: { stack: { direction: .row, item-gap: Tokens.spacing.space-2 } },
+      children: [
+        frame { padding-x: 6px, padding-y: 2px, corner-radius: Tokens.radii.xs, fill: Tokens.colors.bg-subtle, children: [text { contents: "动物性 · 禽肉", size: 11px, weight: 600, color: Tokens.colors.ink-secondary }] },
+        frame { padding-x: 6px, padding-y: 2px, corner-radius: Tokens.radii.xs, fill: Tokens.colors.bg-subtle, children: [text { contents: "熟制 Cooked", size: 11px, weight: 600, color: Tokens.colors.ink-secondary }] },
+        frame { padding-x: 6px, padding-y: 2px, corner-radius: Tokens.radii.xs, fill: Tokens.colors.accent-tint, children: [text { contents: "可食部 100%", size: 11px, weight: 600, color: Tokens.colors.accent-primary }] }
+      ]
+    }
+  ]
+}
+
+export portionToggleCard = frame {
+  padding: Tokens.spacing.space-3,
+  corner-radius: Tokens.radii.md,
+  fill: Tokens.colors.bg-surface,
+  border: { color: Tokens.colors.border-hairline, width: Tokens.spacing.hairline },
+  layout: { stack: { direction: .column, item-gap: Tokens.spacing.space-2 } },
+  children: [
+    frame {
+      padding: 2px,
+      corner-radius: Tokens.radii.sm,
+      fill: Tokens.colors.bg-subtle,
+      layout: { stack: { direction: .row, item-gap: 2px } },
+      children: [
+        frame { padding-y: 6px, corner-radius: Tokens.radii.xs, children: [text { contents: "每 100g 标准值", size: 13px, color: Tokens.colors.ink-secondary }] },
+        frame { padding-y: 6px, corner-radius: Tokens.radii.xs, fill: Tokens.colors.bg-surface, children: [text { contents: "家常份量估算", size: 13px, weight: 600, color: Tokens.colors.ink-primary }] }
+      ]
+    },
+    frame {
+      layout: { stack: { direction: .row, item-gap: Tokens.spacing.space-2 } },
+      children: [
+        frame { padding-x: 10px, padding-y: 5px, corner-radius: Tokens.radii.sm, fill: Tokens.colors.accent-primary, children: [text { contents: "1掌心熟肉 100g", size: 12px, weight: 600, color: Tokens.colors.ink-on-accent }] },
+        frame { padding-x: 10px, padding-y: 5px, corner-radius: Tokens.radii.sm, fill: Tokens.colors.bg-subtle, children: [text { contents: "1块 174g", size: 12px, color: Tokens.colors.ink-secondary }] },
+        frame { padding-x: 10px, padding-y: 5px, corner-radius: Tokens.radii.sm, fill: Tokens.colors.bg-subtle, children: [text { contents: "自定义克数", size: 12px, color: Tokens.colors.ink-secondary }] }
+      ]
+    }
+  ]
+}
+
+export macroSummaryCard = frame {
+  padding: Tokens.spacing.card-padding,
+  corner-radius: Tokens.radii.md,
+  fill: Tokens.colors.bg-surface,
+  border: { color: Tokens.colors.border-hairline, width: Tokens.spacing.hairline },
+  layout: { stack: { direction: .column, item-gap: Tokens.spacing.space-3 } },
+  children: [
+    frame {
+      layout: { stack: { direction: .row, align: .center, justify: .space-between } },
+      children: [
+        frame {
+          layout: { stack: { direction: .column } },
+          children: [
+            text { contents: "166 kcal", size: Tokens.typography.hero-num-size, weight: 700, color: Tokens.colors.ink-primary, font-feature: "tnum 1, lnum 1" },
+            text { contents: "695 kJ · 当前 100g", size: Tokens.typography.caption-size, color: Tokens.colors.ink-tertiary }
+          ]
+        },
+        frame {
+          padding-x: Tokens.spacing.space-4,
+          padding-y: 10px,
+          corner-radius: Tokens.radii.sm,
+          fill: Tokens.colors.accent-primary,
+          children: [
+            text { contents: "+ 加入估算餐盘", size: 13px, weight: 600, color: Tokens.colors.ink-on-accent }
+          ]
+        }
+      ]
+    },
+    // Macro energy ratio bar (Protein 80% / Carbs 0% / Fat 20%)
+    frame {
+      height: 8px,
+      corner-radius: Tokens.radii.pill,
+      fill: Tokens.colors.bg-subtle,
+      layout: { stack: { direction: .row, item-gap: 1px } },
+      children: [
+        frame { width: 248px, height: 8px, fill: Tokens.colors.macro-protein },
+        frame { width: 62px, height: 8px, fill: Tokens.colors.macro-fat }
+      ]
+    },
+    // Swiss 3-column KPI grid separated by 1px vertical hairlines
+    frame {
+      layout: { grid: { columns: 3, column-gap: Tokens.spacing.space-3 } },
+      children: [
+        frame { layout: { stack: { direction: .column } }, children: [text { contents: "蛋白密度", size: 11px, color: Tokens.colors.ink-tertiary }, text { contents: "19.3 g/100kcal", size: 14px, weight: 700, color: Tokens.colors.macro-protein, font-feature: "tnum 1" }] },
+        frame { layout: { stack: { direction: .column } }, children: [text { contents: "净碳水", size: 11px, color: Tokens.colors.ink-tertiary }, text { contents: "0.0 g", size: 14px, weight: 700, color: Tokens.colors.macro-carbs, font-feature: "tnum 1" }] },
+        frame { layout: { stack: { direction: .column } }, children: [text { contents: "总脂肪 / 饱和", size: 11px, color: Tokens.colors.ink-tertiary }, text { contents: "3.6 / 1.0 g", size: 14px, weight: 700, color: Tokens.colors.macro-fat, font-feature: "tnum 1" }] }
+      ]
+    }
+  ]
+}
+
+export nutrientRowRich = frame {
+  padding-y: Tokens.spacing.space-2,
+  border-bottom: { color: Tokens.colors.border-hairline, width: Tokens.spacing.hairline },
+  layout: { stack: { direction: .row, align: .center, justify: .space-between } },
+  children: [
+    text { contents: "硒 [RNI]", size: 13px, color: Tokens.colors.ink-primary },
+    frame { width: 84px, height: 4px, corner-radius: Tokens.radii.pill, fill: Tokens.colors.bg-subtle, children: [frame { width: 43px, height: 4px, corner-radius: Tokens.radii.pill, fill: Tokens.colors.dri-rich }] },
+    text { contents: "30.7 μg", size: 13px, weight: 600, color: Tokens.colors.ink-primary, font-feature: "tnum 1" },
+    text { contents: "51.2%", size: 12px, weight: 700, color: Tokens.colors.dri-rich, font-feature: "tnum 1" }
+  ]
+}
+
+export nutrientRowUnmeasured = frame {
+  padding-y: Tokens.spacing.space-2,
+  fill: Tokens.colors.bg-subtle,
+  border-bottom: { color: Tokens.colors.border-hairline, width: Tokens.spacing.hairline },
+  layout: { stack: { direction: .row, align: .center, justify: .space-between } },
+  children: [
+    text { contents: "维生素 K [AI]", size: 13px, color: Tokens.colors.ink-secondary },
+    frame { width: 84px, height: 1px, border: { color: Tokens.colors.dri-unmeasured, width: 1px, style: .dashed } },
+    text { contents: "—", size: 13px, color: Tokens.colors.ink-tertiary },
+    frame { padding-x: 4px, padding-y: 1px, corner-radius: Tokens.radii.xs, fill: Tokens.colors.bg-canvas, children: [text { contents: "未测", size: 10px, color: Tokens.colors.ink-tertiary }] }
+  ]
+}
+
+export fullNutrientsSection = frame {
+  padding: Tokens.spacing.card-padding,
+  corner-radius: Tokens.radii.md,
+  fill: Tokens.colors.bg-surface,
+  border: { color: Tokens.colors.border-hairline, width: Tokens.spacing.hairline },
+  layout: { stack: { direction: .column, item-gap: Tokens.spacing.space-2 } },
+  children: [
+    frame {
+      padding-bottom: Tokens.spacing.space-2,
+      border-bottom: { color: Tokens.colors.border-strong, width: Tokens.spacing.hairline },
+      layout: { stack: { direction: .row, align: .center, justify: .space-between } },
+      children: [
+        text { contents: "全量 37 项营养素 · 100% 免费开源", size: Tokens.typography.h3-size, weight: 600, color: Tokens.colors.ink-primary },
+        text { contents: "中国 DRIs 2023", size: 11px, color: Tokens.colors.ink-tertiary }
+      ]
+    },
+    nutrientRowRich,
+    nutrientRowUnmeasured
+  ]
+}
+
+export foodDetailScreen = frame {
+  width: Tokens.spacing.screen-width,
+  height: Tokens.spacing.screen-height,
+  fill: Tokens.colors.bg-canvas,
+  padding: Tokens.spacing.page-margin,
+  layout: { stack: { direction: .column, item-gap: Tokens.spacing.space-3 } },
+  children: [
+    foodHeroHeader,
+    portionToggleCard,
+    macroSummaryCard,
+    fullNutrientsSection
+  ]
+}

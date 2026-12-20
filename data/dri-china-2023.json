@@ -1,0 +1,372 @@
+{
+  "kcal": {
+    "name_zh": "热量",
+    "name_en": "Energy (kcal)",
+    "unit": "kcal",
+    "group": "macro",
+    "adult_ref": 2000,
+    "ref_type": "AMDR",
+    "ul": null,
+    "direction": "neutral"
+  },
+  "kj": {
+    "name_zh": "能量（千焦）",
+    "name_en": "Energy (kJ)",
+    "unit": "kJ",
+    "group": "macro",
+    "adult_ref": 8368,
+    "ref_type": "AMDR",
+    "ul": null,
+    "direction": "neutral"
+  },
+  "protein_g": {
+    "name_zh": "蛋白质",
+    "name_en": "Protein",
+    "unit": "g",
+    "group": "macro",
+    "adult_ref": 65,
+    "ref_type": "RNI",
+    "ul": null,
+    "direction": "higher_better"
+  },
+  "fat_g": {
+    "name_zh": "脂肪",
+    "name_en": "Total Fat",
+    "unit": "g",
+    "group": "macro",
+    "adult_ref": 55.6,
+    "ref_type": "AMDR",
+    "ul": null,
+    "direction": "neutral"
+  },
+  "carbs_g": {
+    "name_zh": "碳水化合物",
+    "name_en": "Carbohydrate",
+    "unit": "g",
+    "group": "macro",
+    "adult_ref": 275,
+    "ref_type": "AMDR",
+    "ul": null,
+    "direction": "neutral"
+  },
+  "fiber_g": {
+    "name_zh": "膳食纤维",
+    "name_en": "Dietary Fiber",
+    "unit": "g",
+    "group": "macro",
+    "adult_ref": 25,
+    "ref_type": "AI",
+    "ul": null,
+    "direction": "higher_better"
+  },
+  "net_carbs_g": {
+    "name_zh": "净碳水",
+    "name_en": "Net Carbs",
+    "unit": "g",
+    "group": "macro",
+    "adult_ref": 250,
+    "ref_type": "AMDR",
+    "ul": null,
+    "direction": "neutral"
+  },
+  "sugar_g": {
+    "name_zh": "糖",
+    "name_en": "Total Sugars",
+    "unit": "g",
+    "group": "macro",
+    "adult_ref": 25,
+    "ref_type": "CAP",
+    "ul": 50,
+    "direction": "limit"
+  },
+  "water_g": {
+    "name_zh": "水分",
+    "name_en": "Water",
+    "unit": "g",
+    "group": "other",
+    "adult_ref": 1700,
+    "ref_type": "AI",
+    "ul": null,
+    "direction": "higher_better"
+  },
+  "saturated_fat_g": {
+    "name_zh": "饱和脂肪",
+    "name_en": "Saturated Fat",
+    "unit": "g",
+    "group": "fatty_acid",
+    "adult_ref": 22.2,
+    "ref_type": "CAP",
+    "ul": 22.2,
+    "direction": "limit"
+  },
+  "monounsaturated_fat_g": {
+    "name_zh": "单不饱和脂肪",
+    "name_en": "Monounsaturated Fat",
+    "unit": "g",
+    "group": "fatty_acid",
+    "adult_ref": 25,
+    "ref_type": "AMDR",
+    "ul": null,
+    "direction": "neutral"
+  },
+  "polyunsaturated_fat_g": {
+    "name_zh": "多不饱和脂肪",
+    "name_en": "Polyunsaturated Fat",
+    "unit": "g",
+    "group": "fatty_acid",
+    "adult_ref": 15,
+    "ref_type": "AMDR",
+    "ul": null,
+    "direction": "neutral"
+  },
+  "omega3_g": {
+    "name_zh": "Omega-3 脂肪酸",
+    "name_en": "Omega-3 Fatty Acids",
+    "unit": "g",
+    "group": "fatty_acid",
+    "adult_ref": 1.6,
+    "ref_type": "AMDR",
+    "ul": null,
+    "direction": "higher_better"
+  },
+  "omega6_g": {
+    "name_zh": "Omega-6 脂肪酸",
+    "name_en": "Omega-6 Fatty Acids",
+    "unit": "g",
+    "group": "fatty_acid",
+    "adult_ref": 8.9,
+    "ref_type": "AMDR",
+    "ul": null,
+    "direction": "neutral"
+  },
+  "cholesterol_mg": {
+    "name_zh": "胆固醇",
+    "name_en": "Cholesterol",
+    "unit": "mg",
+    "group": "fatty_acid",
+    "adult_ref": 300,
+    "ref_type": "CAP",
+    "ul": null,
+    "direction": "neutral"
+  },
+  "vit_a_ug": {
+    "name_zh": "维生素A",
+    "name_en": "Vitamin A (RAE)",
+    "unit": "μg",
+    "group": "vitamin",
+    "adult_ref": 770,
+    "ref_type": "RNI",
+    "ul": 3000,
+    "direction": "higher_better"
+  },
+  "vit_b1_mg": {
+    "name_zh": "维生素B1（硫胺素）",
+    "name_en": "Thiamin (B1)",
+    "unit": "mg",
+    "group": "vitamin",
+    "adult_ref": 1.4,
+    "ref_type": "RNI",
+    "ul": null,
+    "direction": "higher_better"
+  },
+  "vit_b2_mg": {
+    "name_zh": "维生素B2（核黄素）",
+    "name_en": "Riboflavin (B2)",
+    "unit": "mg",
+    "group": "vitamin",
+    "adult_ref": 1.4,
+    "ref_type": "RNI",
+    "ul": null,
+    "direction": "higher_better"
+  },
+  "vit_b3_mg": {
+    "name_zh": "维生素B3（烟酸）",
+    "name_en": "Niacin (B3)",
+    "unit": "mg",
+    "group": "vitamin",
+    "adult_ref": 15,
+    "ref_type": "RNI",
+    "ul": 35,
+    "direction": "higher_better"
+  },
+  "vit_b5_mg": {
+    "name_zh": "维生素B5（泛酸）",
+    "name_en": "Pantothenic Acid (B5)",
+    "unit": "mg",
+    "group": "vitamin",
+    "adult_ref": 5,
+    "ref_type": "AI",
+    "ul": null,
+    "direction": "higher_better"
+  },
+  "vit_b6_mg": {
+    "name_zh": "维生素B6",
+    "name_en": "Vitamin B6",
+    "unit": "mg",
+    "group": "vitamin",
+    "adult_ref": 1.4,
+    "ref_type": "RNI",
+    "ul": 60,
+    "direction": "higher_better"
+  },
+  "folate_ug": {
+    "name_zh": "叶酸（B9）",
+    "name_en": "Folate (DFE)",
+    "unit": "μg",
+    "group": "vitamin",
+    "adult_ref": 400,
+    "ref_type": "RNI",
+    "ul": 1000,
+    "direction": "higher_better"
+  },
+  "vit_b12_ug": {
+    "name_zh": "维生素B12",
+    "name_en": "Vitamin B12",
+    "unit": "μg",
+    "group": "vitamin",
+    "adult_ref": 2.4,
+    "ref_type": "RNI",
+    "ul": null,
+    "direction": "higher_better"
+  },
+  "vit_c_mg": {
+    "name_zh": "维生素C",
+    "name_en": "Vitamin C",
+    "unit": "mg",
+    "group": "vitamin",
+    "adult_ref": 100,
+    "ref_type": "RNI",
+    "ul": 2000,
+    "direction": "higher_better"
+  },
+  "vit_d_ug": {
+    "name_zh": "维生素D",
+    "name_en": "Vitamin D (D2+D3)",
+    "unit": "μg",
+    "group": "vitamin",
+    "adult_ref": 10,
+    "ref_type": "RNI",
+    "ul": 50,
+    "direction": "higher_better"
+  },
+  "vit_e_mg": {
+    "name_zh": "维生素E",
+    "name_en": "Vitamin E (α-TE)",
+    "unit": "mg",
+    "group": "vitamin",
+    "adult_ref": 14,
+    "ref_type": "AI",
+    "ul": 700,
+    "direction": "higher_better"
+  },
+  "vit_k_ug": {
+    "name_zh": "维生素K",
+    "name_en": "Vitamin K",
+    "unit": "μg",
+    "group": "vitamin",
+    "adult_ref": 80,
+    "ref_type": "AI",
+    "ul": null,
+    "direction": "higher_better"
+  },
+  "calcium_mg": {
+    "name_zh": "钙",
+    "name_en": "Calcium",
+    "unit": "mg",
+    "group": "mineral",
+    "adult_ref": 800,
+    "ref_type": "RNI",
+    "ul": 2000,
+    "direction": "higher_better"
+  },
+  "iron_mg": {
+    "name_zh": "铁",
+    "name_en": "Iron",
+    "unit": "mg",
+    "group": "mineral",
+    "adult_ref": 12,
+    "ref_type": "RNI",
+    "ul": 45,
+    "direction": "higher_better"
+  },
+  "zinc_mg": {
+    "name_zh": "锌",
+    "name_en": "Zinc",
+    "unit": "mg",
+    "group": "mineral",
+    "adult_ref": 12,
+    "ref_type": "RNI",
+    "ul": 40,
+    "direction": "higher_better"
+  },
+  "magnesium_mg": {
+    "name_zh": "镁",
+    "name_en": "Magnesium",
+    "unit": "mg",
+    "group": "mineral",
+    "adult_ref": 330,
+    "ref_type": "RNI",
+    "ul": null,
+    "direction": "higher_better"
+  },
+  "potassium_mg": {
+    "name_zh": "钾",
+    "name_en": "Potassium",
+    "unit": "mg",
+    "group": "mineral",
+    "adult_ref": 2000,
+    "ref_type": "AI",
+    "ul": null,
+    "direction": "higher_better"
+  },
+  "sodium_mg": {
+    "name_zh": "钠",
+    "name_en": "Sodium",
+    "unit": "mg",
+    "group": "mineral",
+    "adult_ref": 1500,
+    "ref_type": "PI_NCD",
+    "ul": 2000,
+    "direction": "limit"
+  },
+  "selenium_ug": {
+    "name_zh": "硒",
+    "name_en": "Selenium",
+    "unit": "μg",
+    "group": "mineral",
+    "adult_ref": 60,
+    "ref_type": "RNI",
+    "ul": 400,
+    "direction": "higher_better"
+  },
+  "phosphorus_mg": {
+    "name_zh": "磷",
+    "name_en": "Phosphorus",
+    "unit": "mg",
+    "group": "mineral",
+    "adult_ref": 720,
+    "ref_type": "RNI",
+    "ul": 3500,
+    "direction": "neutral"
+  },
+  "copper_mg": {
+    "name_zh": "铜",
+    "name_en": "Copper",
+    "unit": "mg",
+    "group": "mineral",
+    "adult_ref": 0.8,
+    "ref_type": "RNI",
+    "ul": 8,
+    "direction": "higher_better"
+  },
+  "manganese_mg": {
+    "name_zh": "锰",
+    "name_en": "Manganese",
+    "unit": "mg",
+    "group": "mineral",
+    "adult_ref": 4.5,
+    "ref_type": "AI",
+    "ul": 11,
+    "direction": "higher_better"
+  }
+}

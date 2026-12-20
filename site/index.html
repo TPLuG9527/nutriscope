@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#1E563B" />
+  <meta name="description" content="透食镜 · NutriScope — 100% 免费开源的自然原型食物全营养数据库、去噱头循证专题库与 Personal Agent MCP 工具。查看 776 种天然食材的宏量与 37 项微量营养素，对标中国 DRIs 2023。" />
+  <title>透食镜 · NutriScope — 开源天然食物全营养透视与循证库</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23E7F0EB' stroke='%231E563B' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='14' fill='none' stroke='%231E563B' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%231E563B'/%3E%3Cline x1='32' y1='10' x2='32' y2='54' stroke='%231E563B' stroke-width='2' stroke-opacity='.4'/%3E%3Cline x1='10' y1='32' x2='54' y2='32' stroke='%231E563B' stroke-width='2' stroke-opacity='.4'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="#top" aria-label="透食镜 NutriScope 首页">
+        <!-- Swiss Precision Optical Reticle Logo (data transparency motif, NOT a camera shutter) -->
+        <svg class="brand__logo" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="2" y="2" width="60" height="60" rx="11" fill="#E7F0EB" stroke="#1E563B" stroke-width="2.5"/>
+          <line x1="32" y1="11" x2="32" y2="53" stroke="#1E563B" stroke-width="2" stroke-opacity="0.38"/>
+          <line x1="11" y1="32" x2="53" y2="32" stroke="#1E563B" stroke-width="2" stroke-opacity="0.38"/>
+          <circle cx="32" cy="32" r="14" stroke="#1E563B" stroke-width="3"/>
+          <circle cx="32" cy="32" r="4.2" fill="#1E563B"/>
+        </svg>
+        <span>
+          <span class="brand__zh">透食镜</span>
+          <span class="brand__en">NutriScope</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="主导航">
+        <a href="#why">为什么做</a>
+        <a href="#features">核心功能</a>
+        <a href="#audiences">适用人群</a>
+        <a href="#mcp">MCP 接入</a>
+        <a class="nav__cta" href="./app/">打开在线版 →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. Editorial Hero -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div>
+          <span class="coord">NUTRISCOPE // OPEN-SOURCE WHOLE-FOOD ENGINE</span>
+          <h1 class="hero__title">
+            看清每一口天然食物的<br />
+            <span class="hero__title-accent">37 项底层营养素</span>
+          </h1>
+          <p class="hero__sub">
+            <strong>透食镜 · NutriScope</strong> 是一套 100% 免费开源的自然原型食物全营养速查、反向寻源与去噱头循证库——打破主流热量软件的微量元素 VIP 付费墙，只收纯天然单食材，同时原生提供 <strong>Personal Agent (MCP)</strong> 接入。
+          </p>
+
+          <div class="hero__stats num-tabular">
+            <span class="stat-pill"><strong>776</strong> 种天然原型食材</span>
+            <span class="stat-pill"><strong>37</strong> 项营养素 · 0 VIP 墙</span>
+            <span class="stat-pill"><strong>10</strong> 篇循证专题 · <strong>42</strong> 篇核验文献</span>
+          </div>
+
+          <div class="hero__ctas">
+            <a class="btn btn--primary" href="./app/">在线免费使用 H5 版 →</a>
+            <a class="btn btn--secondary" href="#mcp">接入 MCP Agent</a>
+            <a class="btn btn--ghost" id="github-link-top" href="#repo">GitHub 源码</a>
+          </div>
+        </div>
+
+        <!-- Specimen Index Live Preview Board -->
+        <aside class="specimen-board" aria-label="自然原型食材标本预览">
+          <div class="specimen-board__head">
+            <span class="mono">SPECIMEN PREVIEW // PER 100G</span>
+            <span class="specimen-board__tag">USDA CC0</span>
+          </div>
+
+          <div class="specimen-list">
+            <div class="sp-row">
+              <div class="sp-pedestal">
+                <img src="./assets/foods/01-poultry-breast.png" alt="鸡胸肉（去皮，熟）" loading="eager" />
+              </div>
+              <div>
+                <span class="sp-name">鸡胸肉（去皮，熟）</span>
+                <span class="sp-meta num-tabular">P 32.1g · 密度 19.3 g/100kcal · 富含硒/B3/B6</span>
+                <div class="sp-spectrum"><div class="seg-p" style="width:82%"></div><div class="seg-f" style="width:18%"></div></div>
+              </div>
+              <div class="sp-val num-tabular"><strong>166</strong><span>kcal</span></div>
+            </div>
+
+            <div class="sp-row">
+              <div class="sp-pedestal">
+                <img src="./assets/foods/03-salmon-fillet.png" alt="大西洋三文鱼（熟）" loading="eager" />
+              </div>
+              <div>
+                <span class="sp-name">大西洋三文鱼（熟）</span>
+                <span class="sp-meta num-tabular">P 22.1g · F 12.4g · 富含 Omega-3 &amp; 维D/B12</span>
+                <div class="sp-spectrum"><div class="seg-p" style="width:44%"></div><div class="seg-f" style="width:56%"></div></div>
+              </div>
+              <div class="sp-val num-tabular"><strong>206</strong><span>kcal</span></div>
+            </div>
+
+            <div class="sp-row">
+              <div class="sp-pedestal">
+                <img src="./assets/foods/10-crucifer-broccoli.png" alt="西兰花（水煮）" loading="eager" />
+              </div>
+              <div>
+                <span class="sp-name">西兰花（水煮）</span>
+                <span class="sp-meta num-tabular">净碳 3.9g · 低钠 · 富含维C/维K/叶酸</span>
+                <div class="sp-spectrum"><div class="seg-p" style="width:24%"></div><div class="seg-c" style="width:66%"></div><div class="seg-f" style="width:10%"></div></div>
+              </div>
+              <div class="sp-val num-tabular"><strong>35</strong><span>kcal</span></div>
+            </div>
+
+            <div class="sp-row">
+              <div class="sp-pedestal">
+                <img src="./assets/foods/16-avocado-halved.png" alt="牛油果（生）" loading="eager" />
+              </div>
+              <div>
+                <span class="sp-name">牛油果（生）</span>
+                <span class="sp-meta num-tabular">高钾 · 高膳食纤维 · 单不饱和脂肪</span>
+                <div class="sp-spectrum"><div class="seg-p" style="width:5%"></div><div class="seg-c" style="width:15%"></div><div class="seg-f" style="width:80%"></div></div>
+              </div>
+              <div class="sp-val num-tabular"><strong>167</strong><span>kcal</span></div>
+            </div>
+
+            <div class="sp-row">
+              <div class="sp-pedestal">
+                <img src="./assets/foods/25-mineral-seeds.png" alt="南瓜子仁（生）" loading="eager" />
+              </div>
+              <div>
+                <span class="sp-name">南瓜子仁（生）</span>
+                <span class="sp-meta num-tabular">高蛋白 · 高镁 · 高锌 · 植物矿物质密度标杆</span>
+                <div class="sp-spectrum"><div class="seg-p" style="width:21%"></div><div class="seg-c" style="width:5%"></div><div class="seg-f" style="width:74%"></div></div>
+              </div>
+              <div class="sp-val num-tabular"><strong>559</strong><span>kcal</span></div>
+            </div>
+          </div>
+
+          <div class="specimen-board__foot mono">
+            <span>对标中国 DRIs 2023 成人标准</span>
+            <span>离线秒开 · 0 登录</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. Why NutriScope (Pain-Point Contrast Bento) -->
+    <section class="section" id="why">
+      <div class="wrap">
+        <span class="coord">SECTION // 01 · WHY WE BUILT THIS</span>
+        <h2 class="sec-title">为什么还需要一个「透食镜」？</h2>
+        <p class="sec-lead">
+          我们每天真正关心的，从来不只是冰冷的“今天吃了多少大卡”，而是蛋白质密度够不够、钠钾是否失衡、镁锌铁钙维 D 有没有长期隐性缺口。
+        </p>
+
+        <div class="bento-3">
+          <article class="card">
+            <span class="card__kicker">01 · TRANSPARENCY</span>
+            <h3 class="card__title">37 项微量元素全部免费</h3>
+            <p class="card__body">
+              不打码、不弹窗、不放 VIP 毛玻璃小锁。打开任意一种天然食物，维生素、矿物质、脂肪酸、净碳水与 % 中国 DRIs 2023 一次性完整摊开。
+            </p>
+            <div class="vs-row">
+              主流热量 App：微量元素需开会员 &nbsp;→&nbsp; <strong>透食镜：100% 开源零付费墙</strong>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card__kicker">02 · WHOLE-FOOD BOUNDARY</span>
+            <h3 class="card__title">只收纯天然原型单食材</h3>
+            <p class="card__body">
+              复合外卖与餐厅菜品因油盐糖波动巨大，几乎无法给出可靠的微量营养数据。本库严格只收录生鲜、简单烹调或干制的天然单食材，显式标注<strong>生/熟/干</strong>、<strong>可食部比例</strong>与<strong>中国家常份量</strong>。
+            </p>
+            <div class="vs-row">
+              数据失真菜谱库：估算误差大 &nbsp;→&nbsp; <strong>透食镜：USDA 实测单食材 + 拆解合算</strong>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card__kicker">03 · DATA HONESTY &amp; CALM</span>
+            <h3 class="card__title">未测标「—」，拒绝焦虑打卡</h3>
+            <p class="card__body">
+              源数据库未测定（<code class="mono">null</code>）的项目绝不伪造显示为 <code class="mono">0</code>；不设每日卡路里红字负债与连续打卡压力，只提供一个随时即算即清的无痕「+」号餐盘计算器。
+            </p>
+            <div class="vs-row">
+              商业减肥软件：恐吓红灯 &amp; 打卡债 &nbsp;→&nbsp; <strong>透食镜：科学平静 &amp; 数据诚实</strong>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Core Capabilities -->
+    <section class="section" id="features">
+      <div class="wrap">
+        <span class="coord">SECTION // 02 · CORE CAPABILITIES</span>
+        <h2 class="sec-title">四大核心模块，从查食材到做决策</h2>
+        <p class="sec-lead">
+          所有计算由同构 TypeScript 核心引擎 <code class="mono">@wholefood/core</code> 统一驱动，H5、微信小程序与 Personal Agent MCP 共享同一套严谨口径。
+        </p>
+
+        <div class="bento-2">
+          <article class="card">
+            <div class="feat-num">MODULE 01</div>
+            <h3 class="card__title">全量 37 项宏微量透视 + DRIs 2023</h3>
+            <p class="card__body">
+              一键在「每 100g / 家常份量（1个、1碗、1掌心、1把）/ 自定义克数」间实时缩放；清晰区分「实测为零」与「源库未测」。
+            </p>
+            <div class="mini-table num-tabular" aria-label="null 与 0 数据诚实对比示例">
+              <div class="mt-row">
+                <span>蛋白质</span>
+                <div class="mt-track"><div class="mt-fill" style="width:49%"></div></div>
+                <span class="mt-val">32.1 g</span>
+                <span class="mt-pct">49.4%</span>
+              </div>
+              <div class="mt-row">
+                <span>碳水化合物</span>
+                <div class="mt-track"><div class="mt-fill" style="width:0%"></div></div>
+                <span class="mt-val">0.0 g</span>
+                <span class="mt-pct mt-pct--zero">0.0%</span>
+              </div>
+              <div class="mt-row mt-row--null">
+                <span>膳食纤维</span>
+                <div class="mt-dashed"></div>
+                <span class="mt-val" style="color:var(--ink-tertiary)">—</span>
+                <span class="mt-badge-null">未测</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="feat-num">MODULE 02</div>
+            <h3 class="card__title">无痕「+」号临时餐盘快算</h3>
+            <p class="card__body">
+              逛首页、看榜单或读专题时，点任意食材右侧的 <strong>+</strong> 即可加入悬浮餐盘抽屉。实时汇总总热量、三大宏量供能比、全部 37 项微量营养素与 % 中国 DRIs 2023；若部分食材存在缺失测定项，自动标注 <strong>†</strong> 已知下界注记。
+            </p>
+            <div class="badge-row">
+              <span class="tag tag--accent">无需登录</span>
+              <span class="tag">0.5× / 1× / 1.5× / 2× 倍率</span>
+              <span class="tag">自定义克重</span>
+              <span class="tag tag--caution">† 未测下界透明注记</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="feat-num">MODULE 03</div>
+            <h3 class="card__title">按营养素反向寻源榜</h3>
+            <p class="card__body">
+              不用猜“补镁该吃什么”。内置 <strong>9 大场景预设</strong>（高蛋白低脂、低钠高钾、高镁、高膳食纤维、富含 Omega-3、高铁、高钙、高叶酸、富含维 C），支持自选任意 37 项营养素；显式提供<strong>植物 / 动物 / 菌藻</strong>分流与默认<strong>排除干香辛料</strong>开关，每行同屏折算家常一份的实际摄入量。
+            </p>
+            <div class="badge-row">
+              <span class="tag tag--accent">USDA FDC CC0 溯源条</span>
+              <span class="tag tag--accent">动态 DRIs 2023 基准</span>
+              <span class="tag">可展开口径说明 ⓘ</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="feat-num">MODULE 04</div>
+            <h3 class="card__title">去噱头循证营养专题库（v1.1）</h3>
+            <p class="card__body">
+              遵循透明的《循证收录与文献筛选标准》：用受控设计对抗六类经验偏差、标注证据确定性与研究人群边界、写明研究局限与概率区间，把结论作为“可靠起点 + 个人反馈微调”。
+            </p>
+            <div class="pyramid-strip">
+              <div class="pyr-item"><span class="pyr-t pyr-t--top">T1</span><span>权威膳食指南与临床共识（WHO / AHA / ISSN / DRIs）</span></div>
+              <div class="pyr-item"><span class="pyr-t pyr-t--top">T2</span><span>系统综述与 Meta 分析</span></div>
+              <div class="pyr-item"><span class="pyr-t">T3</span><span>人体随机对照试验（RCT）</span></div>
+              <div class="pyr-item"><span class="pyr-t">T4</span><span>大型前瞻性队列研究（审慎解读相关性）</span></div>
+              <div class="pyr-item"><span class="pyr-t pyr-t--caution">T5</span><span>动物/体外/个案不作为人类膳食直接证明</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Target Audiences -->
+    <section class="section" id="audiences">
+      <div class="wrap">
+        <span class="coord">SECTION // 03 · WHO IT IS FOR</span>
+        <h2 class="sec-title">为认真对待日常饮食的人打造</h2>
+        <div class="bento-4">
+          <article class="card">
+            <span class="card__kicker">FITNESS</span>
+            <h3 class="card__title">健身与增肌减脂</h3>
+            <p class="card__body">按蛋白密度（g/100kcal）快速挑出虾仁、鸡胸、金枪鱼；同步盯住恢复相关的镁、锌、钾与维生素 D。</p>
+          </article>
+          <article class="card">
+            <span class="card__kicker">CHRONIC RISK</span>
+            <h3 class="card__title">体检与慢病饮食管理</h3>
+            <p class="card__body">控糖看净碳水与纤维，控压查低钠高钾与钾钠比，控脂看饱和脂肪与 Omega-3，缺铁/骨量关注吸收协同。</p>
+          </article>
+          <article class="card">
+            <span class="card__kicker">LONGEVITY &amp; AI</span>
+            <h3 class="card__title">循证极客与 Agent 用户</h3>
+            <p class="card__body">每条专题附带样本量、效应量与真实 HTTPS DOI；通过 MCP 让你的 AI 助手基于真实数据回答营养问题，杜绝幻觉。</p>
+          </article>
+          <article class="card">
+            <span class="card__kicker">FAMILY &amp; PLANT</span>
+            <h3 class="card__title">孕产家庭与素食低碳</h3>
+            <p class="card__body">轻松反查植物来源的高镁/高铁/高叶酸/高钙食材，或按净碳水筛出适合低碳与素食结构的自然原型搭配。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Personal Agent / MCP Integration -->
+    <section class="section" id="mcp">
+      <div class="wrap">
+        <span class="coord">SECTION // 04 · PERSONAL AGENT &amp; MCP SERVER</span>
+        <h2 class="sec-title">原生接入你的 Personal Agent</h2>
+        <p class="sec-lead">
+          内置标准 stdio MCP 服务 <code class="mono">nutriscope-mcp</code>，让 Claude Desktop、Cursor、OpenClaw 或任意兼容 Agent 直接查询本地 776 种天然食材与 10 篇循证专题，不再胡编热量和微量元素。
+        </p>
+
+        <div class="mcp-grid">
+          <div>
+            <div class="code-panel">
+              <div class="code-panel__head">
+                <span>mcp_config.json (stdio)</span>
+                <button class="copy-btn" type="button" id="copy-mcp-btn">复制配置</button>
+              </div>
+              <pre id="mcp-code">{
+  "mcpServers": {
+    "nutriscope": {
+      "command": "node",
+      "args": [
+        "/path/to/nutriscope/packages/mcp-server/dist/index.js"
+      ]
+    }
+  }
+}</pre>
+            </div>
+            <div class="skill-note">
+              <strong>配套 Agent Skill：</strong>仓库内置 <code class="mono">skills/personal-agent-nutrition/SKILL.md</code>，引导 AI 始终查真实库数据、核对生熟与可食部、如实披露 <code class="mono">null</code> 未测项与证据局限，并在饮食建议末尾附上临床免责声明。
+            </div>
+          </div>
+
+          <div class="tool-grid">
+            <div class="tool-card">
+              <code>search_foods</code>
+              <p>中文名、别名、拼音、首字母与英文模糊检索，支持来源/生熟/分类过滤。</p>
+            </div>
+            <div class="tool-card">
+              <code>get_food_detail</code>
+              <p>返回每 100g 与任意家常份量/克重的全 37 项营养素、%DRIs 2023 及未测项列表。</p>
+            </div>
+            <div class="tool-card">
+              <code>rank_foods_by_nutrient</code>
+              <p>按任意 37 项营养素或 9 大预设（如高蛋白低脂、低钠高钾）反向排榜。</p>
+            </div>
+            <div class="tool-card">
+              <code>estimate_meal</code>
+              <p>无痕餐盘合算，输出总热量、供能比、37 项总量与部分未测下界跟踪。</p>
+            </div>
+            <div class="tool-card">
+              <code>list_evidence_topics</code>
+              <p>按人群、营养素或关键词筛选专题，支持返回完整 v1.1 循证筛选宪章。</p>
+            </div>
+            <div class="tool-card">
+              <code>get_evidence_topic</code>
+              <p>读取 TL;DR、机制、人群边界、研究局限、微调建议及含样本/效应量的核验文献。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Tech Stack, Multi-Platform & Open Source -->
+    <section class="section" id="repo">
+      <div class="wrap">
+        <span class="coord">SECTION // 05 · OPEN-SOURCE ARCHITECTURE</span>
+        <h2 class="sec-title">透明的数据血统与多端同源架构</h2>
+
+        <div class="bento-4">
+          <div class="card arch-card">
+            <div class="arch-card__tag">DATA · CC0-1.0</div>
+            <h3 class="arch-card__title">USDA + 中国 DRIs 2023</h3>
+            <p class="arch-card__desc">Foundation Foods (2026-10-29) 与 SR Legacy (2018-04) 清洗去重，可复现 Python 管线与 JSON Schema 校验。</p>
+          </div>
+          <div class="card arch-card">
+            <div class="arch-card__tag">ENGINE · MIT</div>
+            <h3 class="arch-card__title">@wholefood/core</h3>
+            <p class="arch-card__desc">零 Node 依赖的同构 TypeScript 引擎，一份数学逻辑同时服务 H5、小程序与 MCP Server。</p>
+          </div>
+          <div class="card arch-card">
+            <div class="arch-card__tag">CLIENT · TARO 4</div>
+            <h3 class="arch-card__title">微信小程序 &amp; H5/PWA</h3>
+            <p class="arch-card__desc">全离线打包 776 种食材 + 27 张棚拍标本图 + 10 篇专题，微信主包仅 1.85 MB（低于 2 MB 上限）。</p>
+          </div>
+          <div class="card arch-card">
+            <div class="arch-card__tag">DESIGN · ELYX</div>
+            <h3 class="arch-card__title">Git 原生 .elyx 设计稿</h3>
+            <p class="arch-card__desc">令牌与 5 大界面全部以可读纯文本 <code class="mono">.elyx</code> 存入 <code class="mono">design/</code>，设计与代码同仓版本演进。</p>
+          </div>
+        </div>
+
+        <div class="cta-band">
+          <div>
+            <h3>立刻开始透视你的下一餐</h3>
+            <p>无需注册登录、无需下载 App、100% 免费开源且无广告。</p>
+          </div>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <a class="btn btn--primary" href="./app/">打开在线 H5 应用 →</a>
+            <a class="btn btn--secondary" id="github-link-bottom" href="https://github.com/TPLuG9527/nutriscope" target="_blank" rel="noopener noreferrer">访问 GitHub 仓库</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__disclaimer">
+        <strong>健康与医学免责声明：</strong>本项目营养数据基于美国农业部 FoodData Central（CC0-1.0 公共领域），百分比参考值对标《中国居民膳食营养素参考摄入量（DRIs 2023）》18–49 岁轻体力成人基准。所有内容与循证专题仅供健康科普与日常饮食参考，不构成医疗诊断或处方；慢性病患者、孕产妇及特殊人群请遵从临床医生或注册营养师指导。
+      </div>
+      <div class="footer__meta">
+        <span>© 2026 透食镜 · NutriScope Contributors</span>
+        <span>Code: MIT License · USDA-Derived Food Data: CC0-1.0</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('copy-mcp-btn');
+      const code = document.getElementById('mcp-code');
+      if (btn && code) {
+        btn.addEventListener('click', function () {
+          const text = code.textContent || '';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              btn.textContent = '已复制 ✓';
+              setTimeout(function () { btn.textContent = '复制配置'; }, 1600);
+            });
+          }
+        });
+      }
+
+      // Auto-derive GitHub repo link cleanly when deployed to <user>.github.io/<repo>/
+      if (location.hostname.endsWith('.github.io')) {
+        const owner = location.hostname.replace(/\.github\.io$/, '');
+        const seg = location.pathname.split('/').filter(Boolean)[0] || 'nutriscope';
+        const repoUrl = 'https://github.com/' + owner + '/' + seg;
+        const topLink = document.getElementById('github-link-top');
+        const botLink = document.getElementById('github-link-bottom');
+        if (topLink) { topLink.href = repoUrl; topLink.target = '_blank'; topLink.rel = 'noopener noreferrer'; }
+        if (botLink) { botLink.href = repoUrl; }
+      }
+    })();
+  </script>
+</body>
+</html>

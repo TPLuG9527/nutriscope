@@ -1,0 +1,127 @@
+{
+  "slug": "eggs-cholesterol-myth",
+  "title": "鸡蛋、膳食胆固醇与血脂：个体差异与饮食搭配证据",
+  "subtitle": "客观解释美国与中国大型队列结果差异，帮不同血脂背景的人做出更合适且可复查的选择",
+  "target_audiences": ["chronic_risk", "fitness", "pregnancy_family", "longevity_pa"],
+  "related_nutrients": ["cholesterol_mg", "protein_g", "saturated_fat_g", "vit_d_ug", "vit_b12_ug"],
+  "related_categories": ["eggs_dairy", "meat", "seafood"],
+  "tldr": [
+    "人体血液胆固醇约 70%–80% 由肝脏内源合成并受负反馈调节，但人群中存在个体反应差异（部分高反应者摄入大量膳食胆固醇后 LDL-C 上升更明显）。",
+    "多项大型队列研究呈现地域差异：2020 年 BMJ Meta 分析（28 项队列）总体未见每天约 1 个蛋显著增加 CVD 风险，亚洲队列呈轻微负相关（RR 0.92，95% CI: 0.85–0.99），而 2019 年美国 JAMA 汇总队列（n=29,615）观察到每增加 300 mg/天膳食胆固醇与 CVD 风险升高相关（HR 1.17）。",
+    "AHA 2020 科学声明不再设定全人类统一的 300 mg 硬性数字，但建议将整体膳食胆固醇控制在合理水平，并把关注重点放在更能稳定推高 LDL-C 的饱和脂肪与整体饮食模式上。",
+    "健康成年人每天 1 个全蛋通常属于安全且高营养性价比的起点；血脂异常、糖尿病或高 CVD 风险人群建议结合自身血脂复查结果个体化调整。"
+  ],
+  "read_minutes": 4,
+  "citation_count": 4,
+  "evidence_certainty": "moderate",
+  "evidence_certainty_label_zh": "中等确定性 · 存在个体反应与饮食模式差异",
+  "population_scope_zh": "核心证据来自欧美与中国一般成人前瞻性队列（n=29,615 至 461,213，以及 28 项队列汇总）和 AHA 声明；证据类型以观察性研究为主，对家族性高胆固醇血症（FH）、已确诊冠心病或糖尿病患者须采取更审慎策略。",
+  "mechanisms": [
+    {
+      "heading": "肝脏负反馈调节与“个体高反应者”",
+      "body": "胆固醇是细胞膜、胆汁酸、维生素 D 与类固醇激素的必要原料，血液中多数胆固醇由肝脏内源合成。多数健康人在摄入较多膳食胆固醇时，肠道吸收率会相应下调，肝脏也会抑制内源合成（SREBP-2 通路负反馈），从而缓冲血清 LDL 胆固醇波动。但由于 NPC1L1、APOE 等相关基因差异，人群中仍有一部分人对膳食胆固醇更敏感（高吸收/高反应者），摄入高胆固醇饮食后 LDL-C 波动幅度大于常人，这也是不同指南均强调结合血脂个体化判断的原因。"
+    },
+    {
+      "heading": "如何理性看待不同顶刊队列结论的差异？",
+      "body": "Zhong 等（2019，JAMA）汇总 6 项美国队列（n=29,615，中位随访 17.5 年）发现，每日每多摄入 300 mg 膳食胆固醇与更高 CVD 风险（HR 1.17，95% CI: 1.09–1.26）和全因死亡风险（HR 1.18，95% CI: 1.10–1.26）相关；而在中国 CKB 队列（Qin 等，2018，Heart，n=461,213）中，每天约 1 个蛋组相比不吃蛋组的总 CVD 风险 HR 为 0.89、出血性卒中 HR 为 0.74。Drouin-Chartier 等（2020，BMJ）整合 28 项队列后指出，差异与整体饮食混杂高度相关：欧美餐盘中鸡蛋常与培根、香肠、黄油吐司等加工肉和高饱和脂肪共食，而在部分亚洲饮食里，鸡蛋更常作为优质蛋白替代精制主食或肥腻红肉。"
+    },
+    {
+      "heading": "AHA 2020 科学声明：聚焦饱和脂肪与整体原型食物",
+      "body": "美国心脏协会（Carson 等，2020，Circulation）指出，现有证据不足以确立全人类单一的膳食胆固醇刚性克数上限，但强调饮食中稳定推高 LDL-C 的核心驱动因素通常是饱和脂肪（肥肉、黄油、重奶油、起酥油等）。鸡蛋属于少见的“含较高胆固醇但饱和脂肪较低（单颗约 1.6 克）”的原型食物，同时在蛋黄中集中提供卵磷脂、胆碱、叶黄素、玉米黄质、维 D、维 B12 与硒。因此，结合配餐结构与自身血脂指标，比孤立看待蛋黄更符合临床逻辑。"
+    }
+  ],
+  "practical_tips": [
+    {
+      "action": "健康成年人可参考每天约 1 个全蛋作为日常起点",
+      "detail": "符合《中国居民膳食指南（2022）》与亚洲大型队列观察结果。需要更高蛋白的运动人群可采用“1–2 个全蛋 + 适量纯蛋清、鸡胸肉或豆腐”搭配，兼顾微量营养素与胆固醇总量。"
+    },
+    {
+      "action": "血脂异常或糖尿病患者用复查数据做个体化验证",
+      "detail": "若体检 LDL-C 偏高、合并糖尿病或冠心病风险，可先按医生意见适度控制全蛋摄入（如每周 3–5 个），并在饮食模式保持稳定的 6–8 周后复查血脂谱，验证自身敏感度。"
+    },
+    {
+      "action": "优先水煮、蒸蛋羹或少油嫩煎",
+      "detail": "将鸡蛋与燕麦、蔬菜、全麦主食搭配，避免长期绑定培根、香肠、黄油吐司或长时间高温油炸，从而同步控制饱和脂肪与胆固醇热氧化产物。"
+    },
+    {
+      "action": "日常搭配足量可溶性膳食纤维",
+      "detail": "燕麦 β-葡聚糖、豆类及蔬果果胶可在肠道结合胆汁酸并促进其排出，间接帮助肝脏消耗血液胆固醇以重新合成胆汁酸，形成良好的饮食协同。"
+    }
+  ],
+  "myths_busted": [
+    {
+      "myth": "蛋黄营养价值低、全是负担，吃鸡蛋应该常规丢弃蛋黄。",
+      "reality": "一颗普通鸡蛋约 6–7 克蛋白中近一半位于蛋黄，且胆碱、叶黄素、玉米黄质、脂溶性维生素（A/D/E/K）以及大部分铁、锌、硒几乎都集中在蛋黄内。无明确临床限脂医嘱的健康人无需常规弃用蛋黄。"
+    },
+    {
+      "myth": "取消 300 mg 硬性数字上限，意味着膳食胆固醇可以毫无节制地大量摄入。",
+      "reality": "取消统一硬上限源于难以划出适用于所有基因与代谢背景人群的单一门槛，并非代表高剂量胆固醇毫无风险。AHA 2020 仍建议保持整体膳食胆固醇处于合理区间，并注意减少动物脑、高脂内脏与肥腻加工肉叠加。"
+    },
+    {
+      "myth": "红壳蛋或“土鸡蛋”的营养成分显著优于普通白壳蛋。",
+      "reality": "蛋壳颜色主要由母鸡品种决定，与蛋白和基础维生素矿物质含量无必然关联；特定强化饲料鸡蛋可能在 Omega-3 或类胡萝卜素上略高，但日常挑选可优先考虑新鲜度与性价比。"
+    }
+  ],
+  "food_examples": [
+    { "name_zh": "鸡蛋", "why": "单颗含较高胆固醇但饱和脂肪仅约 1.6 g，营养密度高且获取便捷。" },
+    { "name_zh": "燕麦", "why": "富含可溶性 β-葡聚糖纤维，有助促进胆汁酸排泄并辅助平稳血脂。" },
+    { "name_zh": "三文鱼", "why": "提供优质蛋白与长链 Omega-3，适合替代部分高饱和脂肪肉类。" },
+    { "name_zh": "毛豆", "why": "不含膳食胆固醇，兼顾植物蛋白、纤维及天然植物甾醇。" }
+  ],
+  "limitations_zh": [
+    "本专题引用的三项主要大型研究（JAMA 2019、Heart 2018、BMJ 2020）均为前瞻性观察性队列，尽管经过多变量校正，仍可能受到伴随食物（加工肉、烹调油、主食类型）和社会经济因素混杂，不能等同于因果证明。",
+    "缺乏针对现代中国人长期高蛋摄入（如每天 3 个以上）的多年硬终点随机对照试验，因此超日常量摄入时证据确定性明显下降。"
+  ],
+  "self_adjustment_zh": "健康人群建议从每天 1 个全蛋搭配高纤蔬菜全谷起步；若因健身或饮食偏好计划长期增加至每天 2–3 个以上，建议记录约 2–3 个月内的血脂谱变化（重点关注 LDL-C 与 ApoB），结合体检结果判断自己属于低敏感还是高敏感反应者，并据此动态回调或保持。",
+  "references": [
+    {
+      "id": "ref-1",
+      "authors": "Drouin-Chartier JP, Chen S, Li Y, et al.",
+      "year": 2020,
+      "title": "Egg consumption and risk of cardiovascular disease: three large prospective US cohort studies, systematic review, and updated meta-analysis",
+      "journal": "The BMJ",
+      "doi_or_url": "https://doi.org/10.1136/bmj.m513",
+      "evidence_level": "Meta-analysis",
+      "population_and_sample": "3 项美国队列 + 28 项前瞻性队列 Meta 分析（累计达 170 万人次规模）",
+      "key_finding_quantified": "每天约 1 个鸡蛋整体与 CVD 无显著关联；亚洲队列 RR=0.92（95% CI: 0.85–0.99），美国 RR=1.01（0.96–1.06），欧洲 RR=1.05（0.92–1.19）。",
+      "why_selected": "同时涵盖欧美与亚洲多地区队列分层，有助于直观解释不同饮食背景下的研究差异。"
+    },
+    {
+      "id": "ref-2",
+      "authors": "Zhong VW, Van Horn L, Cornelis MC, et al.",
+      "year": 2019,
+      "title": "Associations of Dietary Cholesterol or Egg Consumption With Incident Cardiovascular Disease and Mortality",
+      "journal": "JAMA",
+      "doi_or_url": "https://doi.org/10.1001/jama.2019.1572",
+      "evidence_level": "Cohort",
+      "population_and_sample": "6 项美国队列合并 · n=29,615 名不同族裔成人（中位随访 17.5 年）",
+      "key_finding_quantified": "每日每增加 300 mg 膳食胆固醇与 CVD 风险 HR=1.17（95% CI: 1.09–1.26）及全因死亡 HR=1.18（95% CI: 1.10–1.26）相关。",
+      "why_selected": "特意并列呈报与“蛋黄完全无风险”叙事不同的高影响因子反例队列，确保证据平衡并避免确认偏误。"
+    },
+    {
+      "id": "ref-3",
+      "authors": "Qin C, Lv J, Guo Y, et al.",
+      "year": 2018,
+      "title": "Associations of egg consumption with cardiovascular disease in a cohort study of 0.5 million Chinese adults",
+      "journal": "Heart",
+      "doi_or_url": "https://doi.org/10.1136/heartjnl-2017-312651",
+      "evidence_level": "Cohort",
+      "population_and_sample": "中国嘉道理生物银行（CKB）队列 · n=461,213 名无基线癌/CVD/糖尿病成人",
+      "key_finding_quantified": "相比不吃蛋者，每日吃蛋者总 CVD 调整后 HR=0.89，出血性卒中 HR=0.74（95% CI: 0.67–0.82）。",
+      "why_selected": "贴近中国本土饮食模式与人群特征的超大型前瞻性队列，人群匹配度高。"
+    },
+    {
+      "id": "ref-4",
+      "authors": "Carson JAS, Lichtenstein AH, Anderson CAM, et al.",
+      "year": 2020,
+      "title": "Dietary Cholesterol and Cardiovascular Risk: A Science Advisory From the American Heart Association",
+      "journal": "Circulation",
+      "doi_or_url": "https://doi.org/10.1161/CIR.0000000000000743",
+      "evidence_level": "Guideline",
+      "population_and_sample": "AHA 科学声明 · 面向成人心血管代谢风险管理",
+      "key_finding_quantified": "未设定全球统一膳食胆固醇绝对上限，建议将其维持在合理水平并重点限制饱和脂肪及关注整体健康饮食模式。",
+      "why_selected": "在 2019–2020 队列争议之后给出兼具平衡性与临床可操作性的权威综述定位。"
+    }
+  ],
+  "disclaimer_zh": "本专题库内容基于公开发表的营养学文献与权威膳食指南整理，仅供健康科普与饮食参考，不构成医疗诊断或处方。慢性病患者、孕产妇及特殊人群请遵从临床医生或注册营养师指导。"
+}

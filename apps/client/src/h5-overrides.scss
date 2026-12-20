@@ -1,0 +1,266 @@
+/* postcss-pxtransform disable */
+/* H5-only responsive desktop & TabBar overrides (loaded strictly when TARO_ENV === 'h5') */
+
+html,
+body {
+  background-color: #EFECE6;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.taro_page,
+.taro_router {
+  background-color: #EFECE6 !important;
+}
+
+.ns-page {
+  max-width: 960px;
+  margin: 0 auto;
+  border-left: 1px solid #E2DFD7;
+  border-right: 1px solid #E2DFD7;
+  padding: 20px 20px 140px;
+}
+
+.ns-page--detail {
+  padding-bottom: 120px;
+}
+
+/* Hide clunky desktop scrollbars on horizontal pill strips while keeping scroll/swipe */
+.ns-hscroll,
+.taro-scroll-view__scroll-x {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.ns-hscroll::-webkit-scrollbar,
+.taro-scroll-view__scroll-x::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* Align Taro H5 Input cleanly inside search & stepper boxes */
+.ns-search-box {
+  display: flex;
+  align-items: center;
+}
+
+.ns-search-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  font-size: 20px;
+  height: 100%;
+  flex-shrink: 0;
+}
+
+.ns-search-input,
+.ns-ev-search__input {
+  height: 100% !important;
+  line-height: 1.4 !important;
+  display: flex;
+  align-items: center;
+  background: transparent;
+  border: none;
+  outline: none;
+}
+
+.ns-search-input input,
+.ns-ev-search__input input,
+.ns-step-input input,
+.ns-grams-input input {
+  background: transparent;
+  border: none;
+  outline: none;
+  font-family: inherit;
+  height: 100%;
+}
+
+/* Keep TabBar crisp, bordered, frosted宣纸 glass centered inside the 960px Swiss sheet */
+.taro-tabbar__tabbar,
+.weui-tabbar {
+  max-width: 960px !important;
+  left: 50% !important;
+  right: auto !important;
+  width: 100% !important;
+  transform: translateX(-50%) !important;
+  border-top: 1px solid #E2DFD7 !important;
+  border-left: 1px solid #E2DFD7 !important;
+  border-right: 1px solid #E2DFD7 !important;
+  background-color: rgba(250, 249, 246, 0.88) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  z-index: 1000 !important;
+  box-sizing: border-box !important;
+}
+
+.taro-tabbar__tabbar-bottom {
+  background-color: #EFECE6 !important;
+}
+
+/* Keep floating Meal Plate Pill cleanly ABOVE the Taro H5 TabBar */
+.ns-plate-pill {
+  max-width: 920px !important;
+  left: 50% !important;
+  right: auto !important;
+  width: calc(100% - 28px) !important;
+  transform: translateX(-50%) !important;
+  z-index: 1500 !important;
+  cursor: pointer;
+}
+
+.ns-plate-pill--tab {
+  bottom: calc(66px + env(safe-area-inset-bottom)) !important;
+}
+
+.ns-plate-pill--detail {
+  bottom: calc(16px + env(safe-area-inset-bottom)) !important;
+}
+
+/* Keep Meal Plate Drawer cleanly ABOVE the TabBar */
+.ns-drawer-mask {
+  z-index: 2000 !important;
+}
+
+.ns-drawer-sheet {
+  max-width: 960px !important;
+  margin: 0 auto !important;
+  border-top: 1px solid #E2DFD7;
+  border-left: 1px solid #E2DFD7;
+  border-right: 1px solid #E2DFD7;
+}
+
+/* Keep toast compact & high enough not to cover hero card text */
+.taro__toast {
+  top: 76% !important;
+  bottom: auto !important;
+  transform: translate(-50%, 0) !important;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px !important;
+  }
+
+  .ns-page {
+    padding: 24px 32px 150px;
+  }
+
+  .ns-console-panel {
+    border-radius: 14px;
+    padding: 18px 20px;
+    margin-bottom: 18px;
+  }
+
+  /* Compact inline origin switcher on desktop — never stretch into an empty 750px bar */
+  .ns-origin-seg,
+  .ns-rk-origin {
+    width: auto !important;
+    max-width: 340px !important;
+    flex: 0 0 340px !important;
+  }
+
+  .ns-rk-controls-row {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 16px !important;
+  }
+
+  .ns-food-thumb--md {
+    width: 56px !important;
+    height: 56px !important;
+    min-width: 56px !important;
+    border-radius: 8px !important;
+    padding: 3px !important;
+  }
+
+  .ns-food-thumb--lg {
+    width: 76px !important;
+    height: 76px !important;
+    min-width: 76px !important;
+    border-radius: 10px !important;
+  }
+
+  .ns-food-thumb--sm {
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    border-radius: 8px !important;
+  }
+
+  .ns-food-thumb--xs {
+    width: 36px !important;
+    height: 36px !important;
+    min-width: 36px !important;
+    border-radius: 6px !important;
+  }
+
+  .ns-grid-desktop-2 {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 14px !important;
+  }
+
+  .ns-rk-list {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 14px !important;
+  }
+
+  .ns-ev-list {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 16px !important;
+  }
+
+  .ns-evd-article {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+}
+
+/* Guizang v2 warm micro-depth hover physics on H5 */
+.ns-fcard:hover,
+.ns-rk-row:hover,
+.ns-ev-card:hover {
+  transform: translateY(-2px);
+  border-color: #B7C8BF !important;
+  box-shadow: 0 10px 24px -10px rgba(30, 86, 59, 0.12), 0 2px 6px -1px rgba(22, 24, 22, 0.04) !important;
+}
+
+.ns-fcard:hover .ns-food-thumb__img,
+.ns-rk-row:hover .ns-food-thumb__img {
+  transform: scale(1.05);
+}
+
+/* Crisp pointer affordances on H5 */
+.ns-card,
+.ns-add-btn,
+.ns-preset-pill,
+.ns-segment__item,
+.ns-state-chip,
+.ns-cat-item,
+.ns-rk-preset,
+.ns-rk-picker,
+.ns-rk-toggle,
+.ns-rk-evidence,
+.ns-ev-aud-chip,
+.ns-pbtn,
+.ns-step-btn,
+.ns-fd-cta,
+.ns-fd-back,
+.ns-evd-back,
+.ns-drawer-clear,
+.ns-drawer-close,
+.ns-drawer-toggle,
+.ns-mult-btn,
+.ns-chip-sm,
+.ns-pitem__remove,
+.ns-nrow--clickable,
+.ns-load-more {
+  cursor: pointer;
+}
