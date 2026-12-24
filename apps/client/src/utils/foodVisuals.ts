@@ -38,8 +38,8 @@ const ARCHETYPES = {
 } as const;
 export type FoodArchetypeId = keyof typeof ARCHETYPES;
 
-// Keep false until real-foods/*.jpg are live on a public HTTPS host/CDN so WeApp renders local studio icons instantly without blank grey timeouts.
-const WEAPP_REMOTE_PHOTOS_ENABLED = false;
+// Enabled now that https://tplug9527.github.io/nutriscope/real-foods/*.jpg is public & verified 200 OK; FoodThumb renders instant local studio fallback while loading or offline.
+const WEAPP_REMOTE_PHOTOS_ENABLED = true;
 const WEAPP_REAL_PHOTO_BASE = 'https://tplug9527.github.io/nutriscope/real-foods';
 
 export function resolveFoodArchetype(food: Pick<FoodItem, 'category' | 'name_zh' | 'name_en'>): FoodArchetypeId {

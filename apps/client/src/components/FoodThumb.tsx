@@ -10,20 +10,33 @@ interface FoodThumbProps {
 }
 
 export const FoodThumb = memo(function FoodThumb({ food, size = 'md' }: FoodThumbProps) {
+  const [loadedUrl, setLoadedUrl] = useState<string | null>(null);
   const [failedUrl, setFailedUrl] = useState<string | null>(null);
   const photoUrl = resolveFoodPhotoUrl(food);
-  const useReal = Boolean(photoUrl && failedUrl !== photoUrl);
-  const src = useReal ? (photoUrl as string) : resolveFoodVisualFallback(food);
-  const mod = useReal ? 'real' : 'fallback';
+  const wantReal = Boolean(photoUrl && failedUrl !== photoUrl);
+  const isLoaded = Boolean(wantReal && loadedUrl === photoUrl);
+  const fallbackSrc = resolveFoodVisualFallback(food);
+  const mod = isLoaded ? 'real' : 'fallback';
   return (
     <View className={`ns-food-thumb ns-food-thumb--${size} ns-food-thumb--${mod}`}>
-      <Image
-        className={`ns-food-thumb__img ns-food-thumb__img--${mod}`}
-        src={src}
-        mode={useReal ? 'aspectFill' : 'aspectFit'}
-        lazyLoad
-        onError={() => { if (photoUrl) setFailedUrl(photoUrl); }}
-      />
+      {!isLoaded && (
+        <Image
+          className='ns-food-thumb__img ns-food-thumb__img--fallback'
+          src={fallbackSrc}
+          mode='aspectFit'
+          lazyLoad
+        />
+      )}
+      {wantReal && (
+        <Image
+          className={`ns-food-thumb__img ns-food-thumb__img--real ${isLoaded ? 'ns-food-thumb__img--loaded' : 'ns-food-thumb__img--loading'}`}
+          src={photoUrl as string}
+          mode='aspectFill'
+          lazyLoad
+          onLoad={() => { if (photoUrl) setLoadedUrl(photoUrl); }}
+          onError={() => { if (photoUrl) setFailedUrl(photoUrl); }}
+        />
+      )}
     </View>
   );
 });
