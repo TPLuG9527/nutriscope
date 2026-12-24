@@ -2,7 +2,7 @@
   "name": "@wholefood/mcp-server",
   "version": "0.1.0",
   "description": "NutriScope (透食镜) stdio MCP Server exposing whole-food nutrition search, DRIs 2023 detail, reverse nutrient ranking, stateless meal plate estimation, and evidence-based nutrition topics for Personal Agents.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "bin": {
     "nutriscope-mcp": "./dist/index.js"

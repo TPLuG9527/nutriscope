@@ -15,7 +15,7 @@
   "mcp_bin": "nutriscope-mcp",
   "repo_url": "https://github.com/TPLuG9527/nutriscope",
   "homepage_url": "https://tplug9527.github.io/nutriscope/",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "data_license": "CC0-1.0",
   "status": "approved"
 }

@@ -1,409 +1,60 @@
-.ns-evd-article {
-  display: flex;
-  flex-direction: column;
-}
+.ns-evd-article { display: flex; flex-direction: column; }
+.ns-evd-topbar { display: flex; flex-direction: row; align-items: center; justify-content: space-between; margin-bottom: 18rpx; }
+.ns-evd-back { font-size: 28rpx; color: var(--ink-secondary); font-weight: 500; }
+.ns-evd-readmeta { font-size: 21rpx; color: var(--ink-tertiary); }
+.ns-evd-header, .ns-evd-scope { margin-bottom: 20rpx; }
+.ns-evd-certainty-wrap { margin-bottom: 12rpx; }
+.ns-evd-certainty { white-space: normal; line-height: 1.35; font-size: 21rpx; }
+.ns-evd-scope { padding: 16rpx 20rpx; border-radius: var(--radius-sm); background: var(--bg-surface); border: 1px solid var(--border-hairline); }
+.ns-evd-scope__label { display: block; font-size: 21rpx; font-weight: 700; color: var(--ink-secondary); margin-bottom: 6rpx; }
+.ns-evd-scope__text { display: block; font-size: 24rpx; color: var(--ink-secondary); line-height: 1.55; }
+.ns-evd-title { display: block; font-size: 44rpx; font-weight: 700; color: var(--ink-primary); line-height: 1.32; }
+.ns-evd-subtitle { display: block; margin-top: 10rpx; font-size: 27rpx; color: var(--ink-secondary); line-height: 1.55; }
+.ns-evd-tags { display: flex; flex-direction: row; flex-wrap: wrap; gap: 10rpx; margin-top: 16rpx; }
 
-.ns-evd-topbar {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 18rpx;
-}
+.ns-evd-tldr { padding: 26rpx 28rpx; background: var(--bg-elevated); border: 1px solid var(--border-hairline); border-left: 6rpx solid var(--accent-primary); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; margin-bottom: 34rpx; }
+.ns-evd-tldr__label { display: block; font-size: 25rpx; font-weight: 700; color: var(--accent-primary); margin-bottom: 12rpx; }
+.ns-evd-tldr__list, .ns-evd-tips, .ns-evd-myths, .ns-evd-foods, .ns-evd-refs { display: flex; flex-direction: column; gap: 14rpx; }
+.ns-evd-tldr__item { font-size: 28rpx; color: var(--ink-primary); line-height: 1.65; }
 
-.ns-evd-back {
-  font-size: 28rpx;
-  color: var(--ink-secondary);
-  font-weight: 500;
-}
+.ns-evd-sec { margin-bottom: 36rpx; }
+.ns-evd-sec__head-row { display: flex; flex-direction: row; align-items: center; justify-content: space-between; margin-bottom: 16rpx; }
+.ns-evd-sec__title { display: block; font-size: 32rpx; font-weight: 700; color: var(--ink-primary); margin-bottom: 16rpx; padding-bottom: 10rpx; border-bottom: 1px solid var(--border-strong); }
+.ns-evd-sec__head-row .ns-evd-sec__title { margin-bottom: 0; border-bottom: none; padding-bottom: 0; }
+.ns-evd-mech { margin-bottom: 24rpx; }
+.ns-evd-mech__head { display: block; font-size: 30rpx; font-weight: 600; color: var(--ink-primary); margin-bottom: 10rpx; line-height: 1.4; }
+.ns-evd-body { display: block; font-size: 30rpx; color: var(--ink-secondary); line-height: 1.72; }
+.ns-evd-tip { padding: 22rpx 24rpx; }
+.ns-evd-tip__action { display: block; font-size: 28rpx; font-weight: 700; color: var(--ink-primary); margin-bottom: 8rpx; }
+.ns-evd-tip__detail { display: block; font-size: 27rpx; color: var(--ink-secondary); line-height: 1.68; }
 
-.ns-evd-readmeta {
-  font-size: 21rpx;
-  color: var(--ink-tertiary);
-}
+.ns-myth-card { overflow: hidden; }
+.ns-myth-card__top { padding: 18rpx 24rpx; background: var(--bg-subtle); border-bottom: 1px dashed var(--border-strong); }
+.ns-myth-card__myth { font-size: 27rpx; font-weight: 600; color: var(--ink-secondary); line-height: 1.5; }
+.ns-myth-card__bottom { padding: 20rpx 24rpx; background: var(--bg-surface); }
+.ns-myth-card__reality { font-size: 28rpx; color: var(--ink-primary); line-height: 1.65; }
 
-.ns-evd-header {
-  margin-bottom: 20rpx;
-}
+.ns-evd-food-card { padding: 20rpx 24rpx; }
+.ns-evd-food-card__head { display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: 12rpx; margin-bottom: 6rpx; }
+.ns-evd-food-card__name { font-size: 28rpx; font-weight: 600; color: var(--ink-primary); }
+.ns-evd-food-card__why { font-size: 25rpx; color: var(--ink-secondary); line-height: 1.55; }
+.ns-evd-link { font-size: 24rpx; font-weight: 600; color: var(--accent-primary); white-space: nowrap; }
 
-.ns-evd-certainty-wrap {
-  margin-bottom: 12rpx;
-}
-
-.ns-evd-certainty {
-  white-space: normal;
-  line-height: 1.35;
-  font-size: 21rpx;
-}
-
-/* v1.1 Population Applicability Strip */
-.ns-evd-scope {
-  padding: 16rpx 20rpx;
-  border-radius: var(--radius-sm);
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-hairline);
-  margin-bottom: 20rpx;
-}
-
-.ns-evd-scope__label {
-  display: block;
-  font-size: 21rpx;
-  font-weight: 700;
-  color: var(--ink-secondary);
-  margin-bottom: 6rpx;
-}
-
-.ns-evd-scope__text {
-  display: block;
-  font-size: 24rpx;
-  color: var(--ink-secondary);
-  line-height: 1.55;
-}
-
-.ns-evd-title {
-  display: block;
-  font-size: 44rpx;
-  font-weight: 700;
-  color: var(--ink-primary);
-  line-height: 1.32;
-}
-
-.ns-evd-subtitle {
-  display: block;
-  margin-top: 10rpx;
-  font-size: 27rpx;
-  color: var(--ink-secondary);
-  line-height: 1.55;
-}
-
-.ns-evd-tags {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  gap: 10rpx;
-  margin-top: 16rpx;
-}
-
-/* Editorial TL;DR Callout */
-.ns-evd-tldr {
-  padding: 26rpx 28rpx;
-  background-color: var(--bg-elevated);
-  border: 1px solid var(--border-hairline);
-  border-left: 6rpx solid var(--accent-primary);
-  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-  margin-bottom: 34rpx;
-}
-
-.ns-evd-tldr__label {
-  display: block;
-  font-size: 25rpx;
-  font-weight: 700;
-  color: var(--accent-primary);
-  margin-bottom: 12rpx;
-}
-
-.ns-evd-tldr__list {
-  display: flex;
-  flex-direction: column;
-  gap: 12rpx;
-}
-
-.ns-evd-tldr__item {
-  font-size: 28rpx;
-  color: var(--ink-primary);
-  line-height: 1.65;
-}
-
-/* Sections */
-.ns-evd-sec {
-  margin-bottom: 36rpx;
-}
-
-.ns-evd-sec__head-row {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 16rpx;
-}
-
-.ns-evd-sec__title {
-  display: block;
-  font-size: 32rpx;
-  font-weight: 700;
-  color: var(--ink-primary);
-  margin-bottom: 16rpx;
-  padding-bottom: 10rpx;
-  border-bottom: 1px solid var(--border-strong);
-}
-
-.ns-evd-sec__head-row .ns-evd-sec__title {
-  margin-bottom: 0;
-  border-bottom: none;
-  padding-bottom: 0;
-}
-
-.ns-evd-mech {
-  margin-bottom: 24rpx;
-}
-
-.ns-evd-mech__head {
-  display: block;
-  font-size: 30rpx;
-  font-weight: 600;
-  color: var(--ink-primary);
-  margin-bottom: 10rpx;
-  line-height: 1.4;
-}
-
-/* Editorial Style A generous Chinese reading rhythm (1.72 line-height) */
-.ns-evd-body {
-  display: block;
-  font-size: 30rpx;
-  color: var(--ink-secondary);
-  line-height: 1.72;
-}
-
-.ns-evd-tips {
-  display: flex;
-  flex-direction: column;
-  gap: 14rpx;
-}
-
-.ns-evd-tip {
-  padding: 22rpx 24rpx;
-}
-
-.ns-evd-tip__action {
-  display: block;
-  font-size: 28rpx;
-  font-weight: 700;
-  color: var(--ink-primary);
-  margin-bottom: 8rpx;
-}
-
-.ns-evd-tip__detail {
-  display: block;
-  font-size: 27rpx;
-  color: var(--ink-secondary);
-  line-height: 1.68;
-}
-
-.ns-evd-myths {
-  display: flex;
-  flex-direction: column;
-  gap: 16rpx;
-}
-
-.ns-myth-card {
-  overflow: hidden;
-}
-
-.ns-myth-card__top {
-  padding: 18rpx 24rpx;
-  background-color: var(--bg-subtle);
-  border-bottom: 1px dashed var(--border-strong);
-}
-
-.ns-myth-card__myth {
-  font-size: 27rpx;
-  font-weight: 600;
-  color: var(--ink-secondary);
-  line-height: 1.5;
-}
-
-.ns-myth-card__bottom {
-  padding: 20rpx 24rpx;
-  background-color: var(--bg-surface);
-}
-
-.ns-myth-card__reality {
-  font-size: 28rpx;
-  color: var(--ink-primary);
-  line-height: 1.65;
-}
-
-.ns-evd-foods {
-  display: flex;
-  flex-direction: column;
-  gap: 12rpx;
-}
-
-.ns-evd-food-card {
-  padding: 20rpx 24rpx;
-}
-
-.ns-evd-food-card__head {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12rpx;
-  margin-bottom: 6rpx;
-}
-
-.ns-evd-food-card__name {
-  font-size: 28rpx;
-  font-weight: 600;
-  color: var(--ink-primary);
-}
-
-.ns-evd-food-card__why {
-  font-size: 25rpx;
-  color: var(--ink-secondary);
-  line-height: 1.55;
-}
-
-.ns-evd-link {
-  font-size: 24rpx;
-  font-weight: 600;
-  color: var(--accent-primary);
-  white-space: nowrap;
-}
-
-.ns-evd-refs {
-  display: flex;
-  flex-direction: column;
-  gap: 12rpx;
-}
-
-.ns-ref-card {
-  padding: 20rpx 22rpx;
-  display: flex;
-  flex-direction: column;
-  gap: 8rpx;
-}
-
-.ns-ref-card__top {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 10rpx;
-}
-
-.ns-ref-card__authors {
-  font-size: 23rpx;
-  font-weight: 600;
-  color: var(--ink-primary);
-}
-
-.ns-ref-card__title {
-  font-size: 24rpx;
-  color: var(--ink-primary);
-  line-height: 1.45;
-}
-
-.ns-ref-card__journal {
-  font-size: 22rpx;
-  color: var(--ink-secondary);
-}
-
-/* v1.1 Limitations & Self-Adjustment Cards */
-.ns-evd-limits {
-  padding: 20rpx 24rpx;
-  border-radius: var(--radius-sm);
-  background-color: var(--caution-bg);
-  border: 1px solid var(--caution-border);
-  border-left: 6rpx solid var(--caution-ink);
-  display: flex;
-  flex-direction: column;
-  gap: 10rpx;
-}
-
-.ns-evd-limits__item {
-  font-size: 25rpx;
-  color: #6B4414;
-  line-height: 1.62;
-}
-
-.ns-evd-adjust {
-  padding: 22rpx 24rpx;
-  border-radius: var(--radius-sm);
-  background-color: var(--accent-tint);
-  border: 1px solid #C8DDD2;
-  border-left: 6rpx solid var(--accent-primary);
-}
-
-.ns-evd-adjust__text {
-  font-size: 26rpx;
-  color: var(--ink-primary);
-  line-height: 1.68;
-}
-
-.ns-ref-meta {
-  margin-top: 8rpx;
-  padding: 14rpx 16rpx;
-  border-radius: var(--radius-xs);
-  background-color: var(--bg-elevated);
-  border: 1px solid var(--border-hairline);
-  display: flex;
-  flex-direction: column;
-  gap: 8rpx;
-}
-
-.ns-ref-meta__row {
-  display: flex;
-  flex-direction: column;
-  gap: 2rpx;
-}
-
-.ns-ref-meta__k {
-  font-size: 20rpx;
-  font-weight: 700;
-  color: var(--ink-tertiary);
-}
-
-.ns-ref-meta__v {
-  font-size: 22rpx;
-  color: var(--ink-secondary);
-  line-height: 1.5;
-}
-
-.ns-ref-card__foot {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12rpx;
-  padding-top: 8rpx;
-  border-top: 1px solid var(--border-hairline);
-}
-
-.ns-ref-card__doi {
-  font-size: 20rpx;
-  color: var(--ink-tertiary);
-  word-break: break-all;
-  flex: 1;
-}
-
-.ns-ref-card__copy {
-  padding: 6rpx 14rpx;
-  border-radius: var(--radius-xs);
-  background-color: var(--accent-tint);
-  color: var(--accent-primary);
-  font-size: 21rpx;
-  font-weight: 600;
-  white-space: nowrap;
-  flex-shrink: 0;
-}
-
-.ns-evd-disclaimer {
-  padding: 22rpx 24rpx;
-  border-radius: var(--radius-sm);
-  background-color: var(--bg-subtle);
-}
-
-.ns-evd-disclaimer__text {
-  font-size: 23rpx;
-  color: var(--ink-secondary);
-  line-height: 1.6;
-}
-
-.ns-evd-notfound {
-  padding: 56rpx 32rpx;
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  gap: 16rpx;
-}
+.ns-ref-card { padding: 20rpx 22rpx; display: flex; flex-direction: column; gap: 8rpx; }
+.ns-ref-card__top { display: flex; flex-direction: row; align-items: center; flex-wrap: wrap; gap: 10rpx; }
+.ns-ref-card__authors { font-size: 23rpx; font-weight: 600; color: var(--ink-primary); }
+.ns-ref-card__title { font-size: 24rpx; color: var(--ink-primary); line-height: 1.45; }
+.ns-ref-card__journal { font-size: 22rpx; color: var(--ink-secondary); }
+.ns-evd-limits { padding: 20rpx 24rpx; border-radius: var(--radius-sm); background: var(--caution-bg); border: 1px solid var(--caution-border); border-left: 6rpx solid var(--caution-ink); display: flex; flex-direction: column; gap: 10rpx; }
+.ns-evd-limits__item { font-size: 25rpx; color: #6B4414; line-height: 1.62; }
+.ns-evd-adjust { padding: 22rpx 24rpx; border-radius: var(--radius-sm); background: var(--accent-tint); border: 1px solid #C8DDD2; border-left: 6rpx solid var(--accent-primary); }
+.ns-evd-adjust__text { font-size: 26rpx; color: var(--ink-primary); line-height: 1.68; }
+.ns-ref-meta { margin-top: 8rpx; padding: 14rpx 16rpx; border-radius: var(--radius-xs); background: var(--bg-elevated); border: 1px solid var(--border-hairline); display: flex; flex-direction: column; gap: 8rpx; }
+.ns-ref-meta__row { display: flex; flex-direction: column; gap: 2rpx; }
+.ns-ref-meta__k { font-size: 20rpx; font-weight: 700; color: var(--ink-tertiary); }
+.ns-ref-meta__v { font-size: 22rpx; color: var(--ink-secondary); line-height: 1.5; }
+.ns-ref-card__foot { display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: 12rpx; padding-top: 8rpx; border-top: 1px solid var(--border-hairline); }
+.ns-ref-card__doi { font-size: 20rpx; color: var(--ink-tertiary); word-break: break-all; flex: 1; }
+.ns-ref-card__copy { padding: 6rpx 14rpx; border-radius: var(--radius-xs); background: var(--accent-tint); color: var(--accent-primary); font-size: 21rpx; font-weight: 600; white-space: nowrap; flex-shrink: 0; }
+.ns-evd-disclaimer { padding: 22rpx 24rpx; border-radius: var(--radius-sm); background: var(--bg-subtle); }
+.ns-evd-disclaimer__text { font-size: 23rpx; color: var(--ink-secondary); line-height: 1.6; }

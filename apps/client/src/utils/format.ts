@@ -1,11 +1,7 @@
-import type {
-  FoodCategory,
-  FoodOrigin,
-  FoodState,
-  NutrientDetail,
-  NutrientGroup,
-  TargetAudience,
-} from '@wholefood/core';
+import type { EvidenceCertainty, FoodCategory, FoodOrigin, FoodState, NutrientDetail, NutrientGroup, TargetAudience } from '@wholefood/core';
+
+export const getCertaintyBadgeClass = (c?: EvidenceCertainty): string =>
+  c === 'high' ? 'ns-badge--accent' : c === 'evolving' ? 'ns-badge--caution' : 'ns-badge--evidence';
 
 export const CATEGORY_LABELS_ZH: Record<FoodCategory, string> = {
   vegetables: '蔬菜',
@@ -21,6 +17,7 @@ export const CATEGORY_LABELS_ZH: Record<FoodCategory, string> = {
   oils_fats: '天然油',
   fungi_algae: '菌藻',
   herbs_spices: '香辛料',
+  natural_powders: '粉饮茶',
 };
 
 export const ORIGIN_LABELS_ZH: Record<FoodOrigin, string> = {
@@ -143,5 +140,15 @@ export const POPULAR_FOOD_IDS = [
   'beef-eye-of-round-raw',
 ];
 
+export function formatFoodSourceBadge(source: string, fdcId?: number): string {
+  if (source === 'mext_2020') {
+    return '日本文部科学省八订 (MEXT) · CC-BY-4.0';
+  }
+  if (source === 'cn_fct_public') {
+    return '中国食物成分表公开数据';
+  }
+  return fdcId ? `USDA #${fdcId} · CC0` : 'USDA FDC · CC0';
+}
+
 export const MEDICAL_DISCLAIMER_ZH =
-  '本工具营养数值源自 USDA FoodData Central（CC0-1.0 公共领域），参考值对标《中国居民膳食营养素参考摄入量（DRIs 2023）》。内容仅供健康科普与日常饮食估算，不构成医疗诊断或处方；慢性病患者、孕产妇及特殊人群请遵从临床医生或注册营养师指导。';
+  '本工具营养数值源自 USDA FoodData Central（CC0-1.0 公共领域）及日本文部科学省《食品标准成分表（八订）》2023 增补版（CC-BY-4.0），参考值对标《中国居民膳食营养素参考摄入量（DRIs 2023）》。内容仅供健康科普与日常饮食估算，不构成医疗诊断或处方；慢性病患者、孕产妇及特殊人群请遵从临床医生或注册营养师指导。';

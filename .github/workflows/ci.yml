@@ -30,14 +30,14 @@ jobs:
       - name: Typecheck all workspaces
         run: npm run typecheck
 
-      - name: Run unit & stdio MCP integration tests
-        run: npm test
-
       - name: Build Taro H5 client
         run: npm run build:h5 --workspace=@wholefood/client
 
       - name: Build Taro WeChat Mini Program client
         run: npm run build:weapp --workspace=@wholefood/client
+
+      - name: Run unit, property, security & stdio MCP tests
+        run: npm test
 
       - name: Enforce WeChat Mini Program 2 MB main-package limit
         shell: bash

@@ -1,16 +1,9 @@
 import { View } from '@tarojs/components';
+import { memo } from 'react';
 import './BrandMark.scss';
 
-interface BrandMarkProps {
-  size?: 'sm' | 'md';
-}
-
-/**
- * Swiss Precision Optical Reticle motif for 透食镜 · NutriScope.
- * Pure View primitives so it renders razor-sharp on both WeChat Mini Program and H5.
- * Symbolizes data transparency (optical measurement scale), NEVER a camera shutter.
- */
-export function BrandMark({ size = 'md' }: BrandMarkProps) {
+/** Swiss Precision Optical Reticle (data transparency motif, NOT a camera shutter). */
+export const BrandMark = memo(function BrandMark({ size = 'md' }: { size?: 'sm' | 'md' }) {
   return (
     <View className={`ns-reticle ns-reticle--${size}`}>
       <View className='ns-reticle__axis-h' />
@@ -19,4 +12,4 @@ export function BrandMark({ size = 'md' }: BrandMarkProps) {
       <View className='ns-reticle__dot' />
     </View>
   );
-}
+});

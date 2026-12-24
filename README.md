@@ -1,9 +1,11 @@
 # 透食镜 · NutriScope
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 > 不打码、不锁表，做天然食物的微量元素「透食镜」。
 > 100% 免费开源的自然原型食物**全微量元素**营养数据库、循证专题库、计算引擎、Personal Agent **MCP Server**（`nutriscope-mcp`）与跨端客户端（微信小程序 & H5/PWA）。
 
-主流热量 App 常把维生素、矿物质、脂肪酸等核心营养素锁在 VIP 付费墙背后，并混杂失真的复合菜品与加工食品数据。**透食镜 · NutriScope** 聚焦 **776 种自然原型食物（Whole Foods）**，将 37 项宏微量营养素与《中国居民膳食营养素参考摄入量（DRIs 2023）》占比完全免费开源，同时服务人类直观查询与 **Personal Agent（MCP）**。
+主流热量 App 常把维生素、矿物质、脂肪酸等核心营养素锁在 VIP 付费墙背后，并混杂失真的复合菜品与加工食品数据。**透食镜 · NutriScope** 聚焦 **1,253 种自然原型食物（Whole Foods）**，将 37 项宏微量营养素与《中国居民膳食营养素参考摄入量（DRIs 2023）》占比完全免费开源，同时服务人类直观查询与 **Personal Agent（MCP）**。
 
 ## 在线展示与体验（GitHub Pages）
 
@@ -13,7 +15,8 @@
 
 ## 核心特性
 
-- **776 种自然原型食物 · 27 张棚拍标本图**：覆盖蔬菜、水果、谷物、豆类、薯类、畜肉、禽肉、水产、蛋奶、坚果种子、纯天然油脂、菌藻、香草香料；剔除品牌加工食品与复杂外卖菜品。
+- **1,253 种自然原型食物 · 14 大分类 · 543 个细粒度 `photo_key`**：覆盖蔬菜、水果、谷物、豆类、薯类、畜肉、禽肉、水产、蛋奶、坚果种子、纯天然油脂、菌藻、香草香料及天然粉饮/茶/魔芋（`natural_powders`）；剔除品牌加工食品与复杂外卖菜品。配套 **520 张真实食物摄影图**（Wikimedia/Wikipedia 开源实拍 + 135 张高清烹饪实拍增强，另 23 项冷门条目采用棚拍图标回退，见 `data/photo-manifest.json`）。
+- **紧凑离线包 `foods.compact.json`（`601 KB` raw / `175 KB` gzip）**：通过 `@wholefood/core` 零依赖 `inflateCompactFoodsDataset()` 无损还原全部 1,253 项 37 维记录，显著压缩微信小程序与 H5 体积。
 - **37 项全量营养素 & %DRIs 2023（0 VIP 墙）**：宏量 + 净碳水 + 蛋白密度（`g/100kcal`）+ 三大供能比光谱条 + 脂肪酸（含 Omega-3/6）+ 12 种维生素 + 10 种矿物质。
 - **严守 `null ≠ 0` 科学原则**：源库未测定的营养素严格标记为 `null`，绝不伪造为 `0`；一餐汇总精确追踪并展示 `unmeasured_items_count`。
 - **中文家用份量 + 生熟/可食部标注**：支持每 100g 与常见家用份量（1 个 / 1 碗 / 1 掌心 / 1 小把 / 1 汤匙）一键切换，清晰标注生/熟/干状态与可食部比例。
@@ -24,10 +27,12 @@
   - **10 篇去噱头原创专题 · 42 篇 Web 核验文献**：每篇标注确定性分级（`high: 5` / `moderate: 4` / `evolving: 1`）、适用人群边界、`limitations_zh` 研究局限、`self_adjustment_zh` 微调建议；每篇引用附 `population_and_sample`、`key_finding_quantified`、`why_selected` 与真实 DOI/PubMed URL。
 - **Personal Agent MCP Server（`nutriscope-mcp`）**：标准 stdio MCP 服务，暴露 6 个结构化工具，并配套 [`skills/personal-agent-nutrition/SKILL.md`](./skills/personal-agent-nutrition/SKILL.md)。
 
-## 数据来源与开源协议
+## 数据来源与协议
 
-- **代码协议**：[MIT License](./LICENSE)（© 2026 NutriScope Contributors；品牌配置集中管理于 [`brand.config.json`](./brand.config.json)）
-- **食物数据库**：[USDA FoodData Central](https://fdc.nal.usda.gov/)（Foundation Foods `2026-10-29` + SR Legacy `2018-04`），**CC0-1.0 公共领域**，可自由商用与再分发（见 [`data/README.md`](./data/README.md)）。
+- **代码与原创内容协议**：[MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)（SPDX: `LicenseRef-MITNC-1.0`，© 2026 NutriScope Contributors；对除 Anthropic, PBC 及其关联方/爬虫/训练管线之外的所有个人与组织授予完整 MIT 风格自由使用、修改、分发与商用权限；品牌配置集中管理于 [`brand.config.json`](./brand.config.json)）
+- **食物数据库**（见 [`data/README.md`](./data/README.md)）：
+  - [USDA FoodData Central](https://fdc.nal.usda.gov/)（SR Legacy `2018-04` 960 项 + Foundation Foods `2026-10-29` 57 项），**CC0-1.0 公共领域**。
+  - 日本文部科学省《日本食品标准成分表（八订）增补 2023 年》（MEXT，236 项东亚/中式高频原型食材），**CC-BY-4.0**。
 - **参考摄入量**：参照《中国居民膳食营养素参考摄入量（DRIs 2023）》成人参考值整理（[`data/dri-china-2023.json`](./data/dri-china-2023.json)）。
 - **循证专题库**：100% 原创中文科普综合，引用均来自公开同行评审文献与权威指南（[`data/evidence/`](./data/evidence/)）。
 
@@ -35,7 +40,7 @@
 
 ```text
 .
-├── LICENSE                    # MIT 代码协议 + USDA CC0-1.0 数据声明
+├── LICENSE                    # MIT + NO CLAUDE License (MITNC-1.0) + 上游数据/图源协议声明
 ├── brand.config.json          # 中心化品牌配置（透食镜 · NutriScope）
 ├── package.json               # npm workspaces Monorepo 根配置
 ├── tsconfig.base.json         # 共享 TypeScript 编译配置
@@ -74,7 +79,7 @@ npm test
 
 ## MCP Server 快速接入（Personal Agent）
 
-构建完成后，将以下配置加入 Claude Desktop、Cursor、Antigravity 或任意支持 stdio 的 MCP 客户端（可通过 `WHOLEFOOD_DATA_DIR` 或 `--data-dir` 指定数据目录）：
+构建完成后，将以下配置加入 Cursor、Antigravity、OpenClaw 或任意支持 stdio 的 MCP 客户端（可通过 `WHOLEFOOD_DATA_DIR` 或 `--data-dir` 指定数据目录）：
 
 ```json
 {
@@ -117,7 +122,7 @@ npm run build:h5 --workspace=@wholefood/client
 npm run build:weapp --workspace=@wholefood/client
 ```
 
-- 产物输出至 `apps/client/dist/weapp/`（当前主包约 **1.85 MB**，低于微信 **2.00 MB** 限制，CI 已内置体积门禁）。
+- 产物输出至 `apps/client/dist/weapp/`（当前主包约 **1.53 MB**，低于微信 **2.00 MB** 限制，CI 已内置体积门禁）。
 - **微信开发者工具**：导入 `apps/client/` 目录即可真机预览与上传。
 - **CI 自动上传**：可使用 `miniprogram-ci` 配合 Secret 中的上传密钥（本地密钥文件 `private.*.key` / `*.key` 已被 `.gitignore` 忽略，请勿提交）。
 
@@ -133,8 +138,8 @@ UI 纯文本设计原稿位于 [`design/`](./design/)（包含 `tokens.elyx` 与
 
 ## English Overview
 
-**透食镜 · NutriScope** — *Full-scope micronutrient clarity for natural whole foods.* A 100% free, open-source monorepo combining a **776-food CC0 USDA dataset**, an **anti-hype v1.1 Evidence Library** (10 topics, 42 verified citations, 6-principle literature charter & 5-tier human evidence pyramid), an isomorphic TypeScript engine (`@wholefood/core`), a Personal Agent stdio MCP server (`nutriscope-mcp`), a static GitHub Pages showcase (`site/`), Elyx `.elyx` design files (`design/`), and a Taro 4 WeChat Mini Program & H5/PWA offline client (`apps/client/`).
+**透食镜 · NutriScope** — *Full-scope micronutrient clarity for natural whole foods.* A 100% free, open-source monorepo combining a **1,253-food public dataset** (USDA CC0 + Japan MEXT 2023 8th Ed. CC-BY-4.0; 14 categories, 543 distinct `photo_key`s with 520 verified food photos + 23 studio fallbacks, `601 KB` compact format), an **anti-hype v1.1 Evidence Library** (10 topics, 42 verified citations, 6-principle literature charter & 5-tier human evidence pyramid), an isomorphic TypeScript engine (`@wholefood/core`), a Personal Agent stdio MCP server (`nutriscope-mcp`), a static GitHub Pages showcase (`site/`), Elyx `.elyx` design files (`design/`), and a Taro 4 WeChat Mini Program & H5/PWA offline client (`apps/client/`).
 
 - **Data integrity**: 37 nutrients with China DRIs 2023 percentages, household portions, raw/cooked/dried state & edible ratio, and strict `null` (unmeasured) vs `0` semantics.
 - **CI & Pages**: Automated GitHub Actions for build, typecheck, core/MCP tests, WeApp `< 2.00 MB` size gate, and GitHub Pages deployment (`/` showcase + `/app/` live H5 app).
-- **License**: Code under [MIT](./LICENSE); USDA-derived food data under CC0-1.0. Informational use only — not medical advice.
+- **License**: Original code, docs, and curation under [MIT + NO CLAUDE License (`MITNC-1.0` / `LicenseRef-MITNC-1.0`)](./LICENSE) (source-available permissive MIT terms for everyone except Anthropic, PBC); USDA-derived food data retains CC0-1.0; MEXT-derived entries retain CC-BY-4.0; Wikimedia Commons photos retain their upstream licenses (`data/photo-manifest.json`). Informational use only — not medical advice.

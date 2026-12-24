@@ -1,67 +1,16 @@
-// Auto-synced tokens mirroring design/tokens.elyx & docs/aesthetic-prompt-system.md
-// 1px in Elyx (375px canvas) = 2rpx in Taro (750rpx canvas)
-
-page,
-:root {
-  /* Surfaces & Canvas (Archival Warm Paper — never pure #FFFFFF canvas) */
-  --bg-canvas: #F7F6F2;
-  --bg-surface: #FFFFFF;
-  --bg-subtle: #EFECE6;
-  --bg-elevated: #FAF9F6;
-  --bg-overlay: rgba(22, 24, 22, 0.34);
-
-  /* Ink Hierarchy (WCAG AA/AAA Verified) */
-  --ink-primary: #161816;
-  --ink-secondary: #4A504B;
-  --ink-tertiary: #767C77;
-  --ink-on-accent: #FAF9F5;
-
-  /* Swiss Hairlines */
-  --border-hairline: #E2DFD7;
-  --border-strong: #C8C4BA;
-
-  /* Single Botanical Brand Anchor — Herbarium Forest Green */
-  --accent-primary: #1E563B;
-  --accent-active: #153F2B;
-  --accent-tint: #E7F0EB;
-
-  /* Semantic Macronutrient Mineral Palette */
-  --macro-protein: #235A41;
-  --macro-carbs: #B8732E;
-  --macro-fiber: #D7B284;
-  --macro-fat: #8C583A;
-
-  /* Micronutrient %DRIs 2023 Status */
-  --dri-low: #CCC8BE;
-  --dri-source: #4F8268;
-  --dri-rich: #1E563B;
-  --dri-unmeasured: #D8D5CD;
-
-  /* Warm Clinical Caution (NO alarm red on whole foods) */
-  --caution-bg: #FBF3E4;
-  --caution-border: #E6CCA0;
-  --caution-ink: #8A5618;
-
-  /* UL Exceeded — Muted Terracotta */
-  --ul-alert-bg: #F9ECE8;
-  --ul-alert-ink: #8E3B2E;
-
-  /* Evidence Library Academic Badge */
-  --evidence-bg: #ECEFF2;
-  --evidence-ink: #2C4257;
-
-  /* Fonts */
+// Synced with design/tokens.elyx (1px Elyx = 2rpx Taro)
+page, :root {
+  --bg-canvas: #F7F6F2; --bg-surface: #FFFFFF; --bg-subtle: #EFECE6; --bg-elevated: #FAF9F6; --bg-overlay: rgba(22, 24, 22, 0.34);
+  --ink-primary: #161816; --ink-secondary: #4A504B; --ink-tertiary: #767C77; --ink-on-accent: #FAF9F5;
+  --border-hairline: #E2DFD7; --border-strong: #C8C4BA;
+  --accent-primary: #1E563B; --accent-active: #153F2B; --accent-tint: #E7F0EB;
+  --macro-protein: #235A41; --macro-carbs: #B8732E; --macro-fiber: #D7B284; --macro-fat: #8C583A;
+  --dri-low: #CCC8BE; --dri-source: #4F8268; --dri-rich: #1E563B; --dri-unmeasured: #D8D5CD;
+  --caution-bg: #FBF3E4; --caution-border: #E6CCA0; --caution-ink: #8A5618;
+  --ul-alert-bg: #F9ECE8; --ul-alert-ink: #8E3B2E;
+  --evidence-bg: #ECEFF2; --evidence-ink: #2C4257;
   --font-sans: 'Inter', 'SF Pro Display', 'HarmonyOS Sans SC', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: 'JetBrains Mono', 'SF Mono', 'Menlo', Consolas, monospace;
-
-  /* Restrained Swiss Radii */
-  --radius-xs: 8rpx;
-  --radius-sm: 12rpx;
-  --radius-md: 20rpx;
-  --radius-lg: 32rpx;
-  --radius-pill: 9999px;
-
-  background-color: var(--bg-canvas);
-  color: var(--ink-primary);
-  font-family: var(--font-sans);
+  --radius-xs: 8rpx; --radius-sm: 12rpx; --radius-md: 20rpx; --radius-lg: 32rpx; --radius-pill: 9999px;
+  background-color: var(--bg-canvas); color: var(--ink-primary); font-family: var(--font-sans);
 }

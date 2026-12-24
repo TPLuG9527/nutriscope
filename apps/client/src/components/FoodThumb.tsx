@@ -1,23 +1,29 @@
 import { Image, View } from '@tarojs/components';
 import type { FoodItem } from '@wholefood/core';
-import { getFoodThumbSrc } from '../utils/foodVisuals';
+import { memo, useState } from 'react';
+import { resolveFoodPhotoUrl, resolveFoodVisualFallback } from '../utils/foodVisuals';
 import './FoodThumb.scss';
 
 interface FoodThumbProps {
-  food: Pick<FoodItem, 'category' | 'name_zh' | 'name_en'>;
+  food: Pick<FoodItem, 'category' | 'name_zh' | 'name_en' | 'photo_key'>;
   size?: 'xs' | 'sm' | 'md' | 'lg';
 }
 
-export function FoodThumb({ food, size = 'md' }: FoodThumbProps) {
-  const src = getFoodThumbSrc(food);
+export const FoodThumb = memo(function FoodThumb({ food, size = 'md' }: FoodThumbProps) {
+  const [failedUrl, setFailedUrl] = useState<string | null>(null);
+  const photoUrl = resolveFoodPhotoUrl(food);
+  const useReal = Boolean(photoUrl && failedUrl !== photoUrl);
+  const src = useReal ? (photoUrl as string) : resolveFoodVisualFallback(food);
+  const mod = useReal ? 'real' : 'fallback';
   return (
-    <View className={`ns-food-thumb ns-food-thumb--${size}`}>
+    <View className={`ns-food-thumb ns-food-thumb--${size} ns-food-thumb--${mod}`}>
       <Image
-        className='ns-food-thumb__img'
+        className={`ns-food-thumb__img ns-food-thumb__img--${mod}`}
         src={src}
-        mode='aspectFit'
+        mode={useReal ? 'aspectFill' : 'aspectFit'}
         lazyLoad
+        onError={() => { if (photoUrl) setFailedUrl(photoUrl); }}
       />
     </View>
   );
-}
+});

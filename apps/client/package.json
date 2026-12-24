@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "透食镜 (NutriScope) — Taro 4 (React 18 + TypeScript) WeChat Mini Program & H5/PWA offline client.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "sync:data": "node scripts/sync-data.mjs",
     "prebuild:h5": "node scripts/sync-data.mjs",
@@ -14,7 +14,8 @@
     "build:weapp": "taro build --type weapp",
     "dev:h5": "taro build --type h5 --watch",
     "dev:weapp": "taro build --type weapp --watch",
-    "typecheck": "tsc --noEmit -p tsconfig.json"
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "node --test test/ui-properties.test.mjs"
   },
   "dependencies": {
     "@tarojs/components": "4.3.3",

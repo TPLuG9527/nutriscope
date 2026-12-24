@@ -46,9 +46,16 @@ jobs:
           cp -r site/. _site/
           cp -r apps/client/dist/h5/. _site/app/
           cp apps/client/src/assets/foods/*.png _site/assets/foods/
+          if [ -d apps/client/public/real-foods ]; then
+            mkdir -p _site/real-foods
+            cp -r apps/client/public/real-foods/. _site/real-foods/
+          fi
           touch _site/.nojekyll
           ls -la _site
           ls -la _site/app
+          if [ -d _site/real-foods ]; then
+            echo "Copied $(ls -1 _site/real-foods | wc -l) real food photos to _site/real-foods/"
+          fi
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

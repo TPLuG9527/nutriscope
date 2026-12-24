@@ -1,0 +1,1055 @@
+{
+  "generated_at": "2026-12-21T02:28:30Z",
+  "schema_version": "1.1.0",
+  "food_count": 1253,
+  "nutrient_count": 37,
+  "photo_key_count": 543,
+  "sources": {
+    "usda_sr_legacy": 960,
+    "mext_2020": 236,
+    "usda_foundation": 57
+  },
+  "categories": {
+    "vegetables": 252,
+    "seafood": 197,
+    "fruits": 117,
+    "meat": 98,
+    "grains": 88,
+    "legumes": 82,
+    "eggs_dairy": 67,
+    "nuts_seeds": 66,
+    "fungi_algae": 61,
+    "herbs_spices": 52,
+    "tubers": 46,
+    "poultry": 45,
+    "natural_powders": 44,
+    "oils_fats": 38
+  },
+  "hard_error_count": 0,
+  "hard_errors": [],
+  "nutrient_completeness": {
+    "kcal": {
+      "measured": 1253,
+      "zero": 4,
+      "null": 0
+    },
+    "kj": {
+      "measured": 1253,
+      "zero": 1,
+      "null": 0
+    },
+    "protein_g": {
+      "measured": 1250,
+      "zero": 39,
+      "null": 3
+    },
+    "fat_g": {
+      "measured": 1250,
+      "zero": 17,
+      "null": 3
+    },
+    "carbs_g": {
+      "measured": 1234,
+      "zero": 245,
+      "null": 19
+    },
+    "fiber_g": {
+      "measured": 1151,
+      "zero": 438,
+      "null": 102
+    },
+    "net_carbs_g": {
+      "measured": 1144,
+      "zero": 256,
+      "null": 109
+    },
+    "sugar_g": {
+      "measured": 687,
+      "zero": 188,
+      "null": 566
+    },
+    "water_g": {
+      "measured": 1252,
+      "zero": 30,
+      "null": 1
+    },
+    "saturated_fat_g": {
+      "measured": 939,
+      "zero": 19,
+      "null": 314
+    },
+    "monounsaturated_fat_g": {
+      "measured": 928,
+      "zero": 45,
+      "null": 325
+    },
+    "polyunsaturated_fat_g": {
+      "measured": 929,
+      "zero": 19,
+      "null": 324
+    },
+    "omega3_g": {
+      "measured": 900,
+      "zero": 81,
+      "null": 353
+    },
+    "omega6_g": {
+      "measured": 918,
+      "zero": 11,
+      "null": 335
+    },
+    "cholesterol_mg": {
+      "measured": 1186,
+      "zero": 762,
+      "null": 67
+    },
+    "vit_a_ug": {
+      "measured": 1159,
+      "zero": 380,
+      "null": 94
+    },
+    "vit_b1_mg": {
+      "measured": 1225,
+      "zero": 62,
+      "null": 28
+    },
+    "vit_b2_mg": {
+      "measured": 1227,
+      "zero": 60,
+      "null": 26
+    },
+    "vit_b3_mg": {
+      "measured": 1235,
+      "zero": 49,
+      "null": 18
+    },
+    "vit_b5_mg": {
+      "measured": 1125,
+      "zero": 55,
+      "null": 128
+    },
+    "vit_b6_mg": {
+      "measured": 1210,
+      "zero": 54,
+      "null": 43
+    },
+    "folate_ug": {
+      "measured": 1187,
+      "zero": 69,
+      "null": 66
+    },
+    "vit_b12_ug": {
+      "measured": 1182,
+      "zero": 757,
+      "null": 71
+    },
+    "vit_c_mg": {
+      "measured": 1173,
+      "zero": 427,
+      "null": 80
+    },
+    "vit_d_ug": {
+      "measured": 1016,
+      "zero": 776,
+      "null": 237
+    },
+    "vit_e_mg": {
+      "measured": 908,
+      "zero": 66,
+      "null": 345
+    },
+    "vit_k_ug": {
+      "measured": 848,
+      "zero": 190,
+      "null": 405
+    },
+    "calcium_mg": {
+      "measured": 1250,
+      "zero": 38,
+      "null": 3
+    },
+    "iron_mg": {
+      "measured": 1246,
+      "zero": 38,
+      "null": 7
+    },
+    "zinc_mg": {
+      "measured": 1233,
+      "zero": 31,
+      "null": 20
+    },
+    "magnesium_mg": {
+      "measured": 1241,
+      "zero": 35,
+      "null": 12
+    },
+    "potassium_mg": {
+      "measured": 1246,
+      "zero": 33,
+      "null": 7
+    },
+    "sodium_mg": {
+      "measured": 1241,
+      "zero": 58,
+      "null": 12
+    },
+    "selenium_ug": {
+      "measured": 1046,
+      "zero": 73,
+      "null": 207
+    },
+    "phosphorus_mg": {
+      "measured": 1249,
+      "zero": 35,
+      "null": 4
+    },
+    "copper_mg": {
+      "measured": 1227,
+      "zero": 32,
+      "null": 26
+    },
+    "manganese_mg": {
+      "measured": 1172,
+      "zero": 26,
+      "null": 81
+    }
+  },
+  "invariants": {
+    "I1_thermodynamic_kj_kcal": {
+      "pass": true,
+      "checked": 1253,
+      "max_rel_error_all": 1.0,
+      "max_rel_error_food": "coffee-decaf-brewed",
+      "outliers_gt_5pct_kcal_gt_10": 0,
+      "outlier_count_all": 7,
+      "counterexamples": [
+        {
+          "id": "cucumber-peeled-raw",
+          "source": "usda_sr_legacy",
+          "category": "vegetables",
+          "name_zh": "黄瓜（去皮，生）",
+          "kcal": 10,
+          "kj": 44,
+          "expected_kj": 41.8,
+          "rel_err": 0.0516
+        },
+        {
+          "id": "mozuku-seaweed",
+          "source": "mext_2020",
+          "category": "fungi_algae",
+          "name_zh": "海蕴（冲绳褐藻，脱盐）",
+          "kcal": 7,
+          "kj": 27,
+          "expected_kj": 29.3,
+          "rel_err": 0.0781
+        },
+        {
+          "id": "barley-tea-brewed",
+          "source": "mext_2020",
+          "category": "natural_powders",
+          "name_zh": "大麦茶（无糖茶汤）",
+          "kcal": 1,
+          "kj": 5,
+          "expected_kj": 4.2,
+          "rel_err": 0.195
+        },
+        {
+          "id": "coffee-brewed-black",
+          "source": "usda_sr_legacy",
+          "category": "natural_powders",
+          "name_zh": "黑咖啡（现煮无糖）",
+          "kcal": 1,
+          "kj": 2,
+          "expected_kj": 4.2,
+          "rel_err": 0.522
+        },
+        {
+          "id": "coffee-decaf-brewed",
+          "source": "usda_sr_legacy",
+          "category": "natural_powders",
+          "name_zh": "低因黑咖啡（无糖）",
+          "kcal": 0,
+          "kj": 1,
+          "expected_kj": 0.0,
+          "rel_err": 1.0
+        },
+        {
+          "id": "hojicha-tea-brewed",
+          "source": "mext_2020",
+          "category": "natural_powders",
+          "name_zh": "焙茶（无糖茶汤）",
+          "kcal": 0,
+          "kj": 1,
+          "expected_kj": 0.0,
+          "rel_err": 1.0
+        },
+        {
+          "id": "oolong-tea-brewed",
+          "source": "mext_2020",
+          "category": "natural_powders",
+          "name_zh": "乌龙茶（无糖茶汤）",
+          "kcal": 0,
+          "kj": 1,
+          "expected_kj": 0.0,
+          "rel_err": 1.0
+        }
+      ]
+    },
+    "I2_atwater_energy_bounds": {
+      "pass": false,
+      "checked": 1228,
+      "max_rel_error_494": 0.8229,
+      "outliers_494_gt_20pct_count": 140,
+      "outliers_494_gt_30pct_count": 36,
+      "outliers_net_fiber_gt_30pct_count": 8,
+      "counterexamples_494_gt_30pct": [
+        {
+          "id": "apple-cider-vinegar",
+          "source": "usda_sr_legacy",
+          "category": "natural_powders",
+          "name_zh": "苹果醋（纯酿无糖）",
+          "kcal": 21,
+          "est_494": 3.7,
+          "est_net_fiber": 3.7,
+          "protein_g": 0,
+          "fat_g": 0,
+          "carbs_g": 0.93,
+          "fiber_g": 0,
+          "rel_err_494": 0.8229,
+          "rel_err_net": 0.8229
+        },
+        {
+          "id": "grain-vinegar",
+          "source": "mext_2020",
+          "category": "natural_powders",
+          "name_zh": "谷物酿造醋",
+          "kcal": 25,
+          "est_494": 10.0,
+          "est_net_fiber": 10.0,
+          "protein_g": 0.1,
+          "fat_g": 0,
+          "carbs_g": 2.4,
+          "fiber_g": 0,
+          "rel_err_494": 0.6,
+          "rel_err_net": 0.6
+        },
+        {
+          "id": "agar-powder",
+          "source": "mext_2020",
+          "category": "natural_powders",
+          "name_zh": "琼脂粉/寒天粉",
+          "kcal": 160,
+          "est_494": 330.3,
+          "est_net_fiber": 172.3,
+          "protein_g": 0.2,
+          "fat_g": 0.3,
+          "carbs_g": 81.7,
+          "fiber_g": 79,
+          "rel_err_494": 0.5156,
+          "rel_err_net": 0.0714
+        },
+        {
+          "id": "cocoa-powder-alkalized",
+          "source": "usda_sr_legacy",
+          "category": "natural_powders",
+          "name_zh": "纯可可粉（碱化无糖）",
+          "kcal": 220,
+          "est_494": 423.5,
+          "est_net_fiber": 363.9,
+          "protein_g": 18.1,
+          "fat_g": 13.1,
+          "carbs_g": 58.3,
+          "fiber_g": 29.8,
+          "rel_err_494": 0.4805,
+          "rel_err_net": 0.3954
+        },
+        {
+          "id": "kombu-kelp-boiled",
+          "source": "mext_2020",
+          "category": "fungi_algae",
+          "name_zh": "水发海带结（水煮）",
+          "kcal": 28,
+          "est_494": 53.5,
+          "est_net_fiber": 36.1,
+          "protein_g": 1.1,
+          "fat_g": 0.3,
+          "carbs_g": 11.6,
+          "fiber_g": 8.7,
+          "rel_err_494": 0.4766,
+          "rel_err_net": 0.2244
+        },
+        {
+          "id": "tremella-dried",
+          "source": "mext_2020",
+          "category": "fungi_algae",
+          "name_zh": "干银耳（白木耳）",
+          "kcal": 170,
+          "est_494": 323.9,
+          "est_net_fiber": 186.5,
+          "protein_g": 4.9,
+          "fat_g": 0.7,
+          "carbs_g": 74.5,
+          "fiber_g": 68.7,
+          "rel_err_494": 0.4751,
+          "rel_err_net": 0.0885
+        },
+        {
+          "id": "cocoa-powder-unsweetened",
+          "source": "usda_sr_legacy",
+          "category": "natural_powders",
+          "name_zh": "纯可可粉（无糖）",
+          "kcal": 228,
+          "est_494": 433.3,
+          "est_net_fiber": 359.3,
+          "protein_g": 19.6,
+          "fat_g": 13.7,
+          "carbs_g": 57.9,
+          "fiber_g": 37,
+          "rel_err_494": 0.4738,
+          "rel_err_net": 0.3654
+        },
+        {
+          "id": "hairy-wood-ear-dried",
+          "source": "mext_2020",
+          "category": "fungi_algae",
+          "name_zh": "毛木耳（干）",
+          "kcal": 184,
+          "est_494": 341.9,
+          "est_net_fiber": 192.9,
+          "protein_g": 6.9,
+          "fat_g": 0.7,
+          "carbs_g": 77,
+          "fiber_g": 79.5,
+          "rel_err_494": 0.4618,
+          "rel_err_net": 0.0461
+        },
+        {
+          "id": "konjac-powder",
+          "source": "mext_2020",
+          "category": "natural_powders",
+          "name_zh": "魔芋精粉（纯葡甘聚糖）",
+          "kcal": 194,
+          "est_494": 354.1,
+          "est_net_fiber": 194.3,
+          "protein_g": 3,
+          "fat_g": 0.1,
+          "carbs_g": 85.3,
+          "fiber_g": 79.9,
+          "rel_err_494": 0.4521,
+          "rel_err_net": 0.0015
+        },
+        {
+          "id": "hairy-wood-ear-raw",
+          "source": "mext_2020",
+          "category": "fungi_algae",
+          "name_zh": "毛木耳（鲜）",
+          "kcal": 14,
+          "est_494": 25.3,
+          "est_net_fiber": 14.9,
+          "protein_g": 0.7,
+          "fat_g": 0.1,
+          "carbs_g": 5.4,
+          "fiber_g": 5.6,
+          "rel_err_494": 0.4466,
+          "rel_err_net": 0.0604
+        },
+        {
+          "id": "wood-ear-boiled",
+          "source": "mext_2020",
+          "category": "fungi_algae",
+          "name_zh": "黑木耳（泡发水煮）",
+          "kcal": 14,
+          "est_494": 25.0,
+          "est_net_fiber": 14.6,
+          "protein_g": 0.6,
+          "fat_g": 0.2,
+          "carbs_g": 5.2,
+          "fiber_g": 5.2,
+          "rel_err_494": 0.44,
+          "rel_err_net": 0.0411
+        },
+        {
+          "id": "konjac-dried",
+          "source": "mext_2020",
+          "category": "natural_powders",
+          "name_zh": "冻魔芋（干）",
+          "kcal": 192,
+          "est_494": 334.2,
+          "est_net_fiber": 191.6,
+          "protein_g": 3.3,
+          "fat_g": 1.4,
+          "carbs_g": 77.1,
+          "fiber_g": 71.3,
+          "rel_err_494": 0.4255,
+          "rel_err_net": 0.0021
+        },
+        {
+          "id": "kombu-kelp-dried",
+          "source": "mext_2020",
+          "category": "fungi_algae",
+          "name_zh": "干海带/真昆布",
+          "kcal": 170,
+          "est_494": 292.1,
+          "est_net_fiber": 227.9,
+          "protein_g": 5.8,
+          "fat_g": 1.3,
+          "carbs_g": 64.3,
+          "fiber_g": 32.1,
+          "rel_err_494": 0.418,
+          "rel_err_net": 0.2541
+        },
+        {
+          "id": "corn-bran-crude",
+          "source": "usda_sr_legacy",
+          "category": "grains",
+          "name_zh": "玉米麸皮（生）",
+          "kcal": 224,
+          "est_494": 384.1,
+          "est_net_fiber": 226.1,
+          "protein_g": 8.36,
+          "fat_g": 0.92,
+          "carbs_g": 85.6,
+          "fiber_g": 79,
+          "rel_err_494": 0.4168,
+          "rel_err_net": 0.0094
+        },
+        {
+          "id": "carob-flour",
+          "source": "usda_sr_legacy",
+          "category": "natural_powders",
+          "name_zh": "角豆粉（无咖啡因可可替代）",
+          "kcal": 222,
+          "est_494": 379.9,
+          "est_net_fiber": 300.3,
+          "protein_g": 4.62,
+          "fat_g": 0.65,
+          "carbs_g": 88.9,
+          "fiber_g": 39.8,
+          "rel_err_494": 0.4157,
+          "rel_err_net": 0.2608
+        },
+        {
+          "id": "hijiki-dried",
+          "source": "mext_2020",
+          "category": "fungi_algae",
+          "name_zh": "羊栖菜/鹿尾菜（干）",
+          "kcal": 180,
+          "est_494": 299.2,
+          "est_net_fiber": 195.6,
+          "protein_g": 9.2,
+          "fat_g": 3.2,
+          "carbs_g": 58.4,
+          "fiber_g": 51.8,
+          "rel_err_494": 0.3984,
+          "rel_err_net": 0.0798
+        },
+        {
+          "id": "wheat-bran-raw",
+          "source": "usda_sr_legacy",
+          "category": "grains",
+          "name_zh": "小麦麸皮（生）",
+          "kcal": 216,
+          "est_494": 358.6,
+          "est_net_fiber": 273.0,
+          "protein_g": 15.6,
+          "fat_g": 4.25,
+          "carbs_g": 64.5,
+          "fiber_g": 42.8,
+          "rel_err_494": 0.3977,
+          "rel_err_net": 0.2089
+        },
+        {
+          "id": "oat-bran-cooked",
+          "source": "usda_sr_legacy",
+          "category": "grains",
+          "name_zh": "燕麦麸皮糊（熟）",
+          "kcal": 40,
+          "est_494": 66.2,
+          "est_net_fiber": 61.0,
+          "protein_g": 3.21,
+          "fat_g": 0.86,
+          "carbs_g": 11.4,
+          "fiber_g": 2.6,
+          "rel_err_494": 0.3956,
+          "rel_err_net": 0.344
+        },
+        {
+          "id": "wakame-stem",
+          "source": "mext_2020",
+          "category": "fungi_algae",
+          "name_zh": "裙带菜梗（脱盐）",
+          "kcal": 18,
+          "est_494": 29.1,
+          "est_net_fiber": 18.9,
+          "protein_g": 1.1,
+          "fat_g": 0.3,
+          "carbs_g": 5.5,
+          "fiber_g": 5.1,
+          "rel_err_494": 0.3814,
+          "rel_err_net": 0.0476
+        },
+        {
+          "id": "oat-bran-raw",
+          "source": "usda_sr_legacy",
+          "category": "grains",
+          "name_zh": "燕麦麸皮（生）",
+          "kcal": 246,
+          "est_494": 397.3,
+          "est_net_fiber": 366.5,
+          "protein_g": 17.3,
+          "fat_g": 7.03,
+          "carbs_g": 66.2,
+          "fiber_g": 15.4,
+          "rel_err_494": 0.3808,
+          "rel_err_net": 0.3287
+        },
+        {
+          "id": "mekabu-wakame",
+          "source": "mext_2020",
+          "category": "fungi_algae",
+          "name_zh": "裙带菜孢子叶（鲜）",
+          "kcal": 14,
+          "est_494": 22.6,
+          "est_net_fiber": 15.8,
+          "protein_g": 0.9,
+          "fat_g": 0.6,
+          "carbs_g": 3.4,
+          "fiber_g": 3.4,
+          "rel_err_494": 0.3805,
+          "rel_err_net": 0.1139
+        },
+        {
+          "id": "perilla-seed-fresh",
+          "source": "mext_2020",
+          "category": "herbs_spices",
+          "name_zh": "紫苏穗/鲜籽",
+          "kcal": 32,
+          "est_494": 50.1,
+          "est_net_fiber": 32.3,
+          "protein_g": 3.4,
+          "fat_g": 0.1,
+          "carbs_g": 8.9,
+          "fiber_g": 8.9,
+          "rel_err_494": 0.3613,
+          "rel_err_net": 0.0093
+        },
+        {
+          "id": "lime-raw",
+          "source": "usda_sr_legacy",
+          "category": "fruits",
+          "name_zh": "青柠（生）",
+          "kcal": 30,
+          "est_494": 46.6,
+          "est_net_fiber": 41.0,
+          "protein_g": 0.7,
+          "fat_g": 0.2,
+          "carbs_g": 10.5,
+          "fiber_g": 2.8,
+          "rel_err_494": 0.3562,
+          "rel_err_net": 0.2683
+        },
+        {
+          "id": "lemon-peel-raw",
+          "source": "usda_sr_legacy",
+          "category": "fruits",
+          "name_zh": "鲜柠檬皮",
+          "kcal": 47,
+          "est_494": 72.7,
+          "est_net_fiber": 51.5,
+          "protein_g": 1.5,
+          "fat_g": 0.3,
+          "carbs_g": 16,
+          "fiber_g": 10.6,
+          "rel_err_494": 0.3535,
+          "rel_err_net": 0.0874
+        },
+        {
+          "id": "lemon-raw",
+          "source": "usda_sr_legacy",
+          "category": "fruits",
+          "name_zh": "柠檬（去皮，生）",
+          "kcal": 29,
+          "est_494": 44.4,
+          "est_net_fiber": 38.8,
+          "protein_g": 1.1,
+          "fat_g": 0.3,
+          "carbs_g": 9.32,
+          "fiber_g": 2.8,
+          "rel_err_494": 0.3466,
+          "rel_err_net": 0.2522
+        },
+        {
+          "id": "shimeji-bunashimeji-cooked",
+          "source": "mext_2020",
+          "category": "fungi_algae",
+          "name_zh": "蟹味菇/真姬菇（水煮）",
+          "kcal": 22,
+          "est_494": 33.4,
+          "est_net_fiber": 25.0,
+          "protein_g": 2.7,
+          "fat_g": 0.2,
+          "carbs_g": 5.2,
+          "fiber_g": 4.2,
+          "rel_err_494": 0.3413,
+          "rel_err_net": 0.12
+        },
+        {
+          "id": "rice-vinegar",
+          "source": "mext_2020",
+          "category": "natural_powders",
+          "name_zh": "米醋（纯酿造无糖）",
+          "kcal": 46,
+          "est_494": 30.4,
+          "est_net_fiber": 30.4,
+          "protein_g": 0.2,
+          "fat_g": 0,
+          "carbs_g": 7.4,
+          "fiber_g": 0,
+          "rel_err_494": 0.3391,
+          "rel_err_net": 0.3391
+        },
+        {
+          "id": "allspice-ground",
+          "source": "usda_sr_legacy",
+          "category": "herbs_spices",
+          "name_zh": "多香果粉",
+          "kcal": 263,
+          "est_494": 391.0,
+          "est_net_fiber": 347.8,
+          "protein_g": 6.09,
+          "fat_g": 8.69,
+          "carbs_g": 72.1,
+          "fiber_g": 21.6,
+          "rel_err_494": 0.3273,
+          "rel_err_net": 0.2438
+        },
+        {
+          "id": "cloves-ground",
+          "source": "usda_sr_legacy",
+          "category": "herbs_spices",
+          "name_zh": "丁香粉",
+          "kcal": 274,
+          "est_494": 402.9,
+          "est_net_fiber": 335.1,
+          "protein_g": 5.97,
+          "fat_g": 13,
+          "carbs_g": 65.5,
+          "fiber_g": 33.9,
+          "rel_err_494": 0.3199,
+          "rel_err_net": 0.1823
+        },
+        {
+          "id": "nameko-mushroom-raw",
+          "source": "mext_2020",
+          "category": "fungi_algae",
+          "name_zh": "滑子菇（鲜）",
+          "kcal": 21,
+          "est_494": 30.6,
+          "est_net_fiber": 23.8,
+          "protein_g": 1.8,
+          "fat_g": 0.2,
+          "carbs_g": 5.4,
+          "fiber_g": 3.4,
+          "rel_err_494": 0.3137,
+          "rel_err_net": 0.1176
+        },
+        {
+          "id": "perilla-leaves-raw",
+          "source": "mext_2020",
+          "category": "herbs_spices",
+          "name_zh": "紫苏叶（鲜）",
+          "kcal": 32,
+          "est_494": 46.5,
+          "est_net_fiber": 31.9,
+          "protein_g": 3.9,
+          "fat_g": 0.1,
+          "carbs_g": 7.5,
+          "fiber_g": 7.3,
+          "rel_err_494": 0.3118,
+          "rel_err_net": 0.0031
+        },
+        {
+          "id": "sencha-tea-leaves",
+          "source": "mext_2020",
+          "category": "natural_powders",
+          "name_zh": "绿茶/煎茶（干茶叶）",
+          "kcal": 229,
+          "est_494": 331.1,
+          "est_net_fiber": 238.1,
+          "protein_g": 24.5,
+          "fat_g": 4.7,
+          "carbs_g": 47.7,
+          "fiber_g": 46.5,
+          "rel_err_494": 0.3084,
+          "rel_err_net": 0.0382
+        },
+        {
+          "id": "matsutake-raw",
+          "source": "mext_2020",
+          "category": "fungi_algae",
+          "name_zh": "松茸（鲜）",
+          "kcal": 32,
+          "est_494": 46.2,
+          "est_net_fiber": 36.8,
+          "protein_g": 2,
+          "fat_g": 0.6,
+          "carbs_g": 8.2,
+          "fiber_g": 4.7,
+          "rel_err_494": 0.3074,
+          "rel_err_net": 0.1304
+        },
+        {
+          "id": "coriander-seed",
+          "source": "usda_sr_legacy",
+          "category": "herbs_spices",
+          "name_zh": "芫荽籽",
+          "kcal": 298,
+          "est_494": 429.8,
+          "est_net_fiber": 346.0,
+          "protein_g": 12.4,
+          "fat_g": 17.8,
+          "carbs_g": 55,
+          "fiber_g": 41.9,
+          "rel_err_494": 0.3067,
+          "rel_err_net": 0.1387
+        },
+        {
+          "id": "lime-juice-raw",
+          "source": "usda_sr_legacy",
+          "category": "fruits",
+          "name_zh": "鲜青柠汁（现榨）",
+          "kcal": 25,
+          "est_494": 36.0,
+          "est_net_fiber": 35.2,
+          "protein_g": 0.42,
+          "fat_g": 0.07,
+          "carbs_g": 8.42,
+          "fiber_g": 0.4,
+          "rel_err_494": 0.3054,
+          "rel_err_net": 0.2896
+        },
+        {
+          "id": "wakame-rehydrated",
+          "source": "mext_2020",
+          "category": "fungi_algae",
+          "name_zh": "水发裙带菜（泡发）",
+          "kcal": 20,
+          "est_494": 28.7,
+          "est_net_fiber": 20.1,
+          "protein_g": 1.6,
+          "fat_g": 0.3,
+          "carbs_g": 4.9,
+          "fiber_g": 4.3,
+          "rel_err_494": 0.3031,
+          "rel_err_net": 0.005
+        }
+      ],
+      "counterexamples_net_fiber_gt_30pct": [
+        {
+          "id": "apple-cider-vinegar",
+          "source": "usda_sr_legacy",
+          "category": "natural_powders",
+          "name_zh": "苹果醋（纯酿无糖）",
+          "kcal": 21,
+          "est_494": 3.7,
+          "est_net_fiber": 3.7,
+          "protein_g": 0,
+          "fat_g": 0,
+          "carbs_g": 0.93,
+          "fiber_g": 0,
+          "rel_err_net": 0.8229
+        },
+        {
+          "id": "grain-vinegar",
+          "source": "mext_2020",
+          "category": "natural_powders",
+          "name_zh": "谷物酿造醋",
+          "kcal": 25,
+          "est_494": 10.0,
+          "est_net_fiber": 10.0,
+          "protein_g": 0.1,
+          "fat_g": 0,
+          "carbs_g": 2.4,
+          "fiber_g": 0,
+          "rel_err_net": 0.6
+        },
+        {
+          "id": "cocoa-powder-alkalized",
+          "source": "usda_sr_legacy",
+          "category": "natural_powders",
+          "name_zh": "纯可可粉（碱化无糖）",
+          "kcal": 220,
+          "est_494": 423.5,
+          "est_net_fiber": 363.9,
+          "protein_g": 18.1,
+          "fat_g": 13.1,
+          "carbs_g": 58.3,
+          "fiber_g": 29.8,
+          "rel_err_net": 0.3954
+        },
+        {
+          "id": "cocoa-powder-unsweetened",
+          "source": "usda_sr_legacy",
+          "category": "natural_powders",
+          "name_zh": "纯可可粉（无糖）",
+          "kcal": 228,
+          "est_494": 433.3,
+          "est_net_fiber": 359.3,
+          "protein_g": 19.6,
+          "fat_g": 13.7,
+          "carbs_g": 57.9,
+          "fiber_g": 37,
+          "rel_err_net": 0.3654
+        },
+        {
+          "id": "oat-bran-cooked",
+          "source": "usda_sr_legacy",
+          "category": "grains",
+          "name_zh": "燕麦麸皮糊（熟）",
+          "kcal": 40,
+          "est_494": 66.2,
+          "est_net_fiber": 61.0,
+          "protein_g": 3.21,
+          "fat_g": 0.86,
+          "carbs_g": 11.4,
+          "fiber_g": 2.6,
+          "rel_err_net": 0.344
+        },
+        {
+          "id": "rice-vinegar",
+          "source": "mext_2020",
+          "category": "natural_powders",
+          "name_zh": "米醋（纯酿造无糖）",
+          "kcal": 46,
+          "est_494": 30.4,
+          "est_net_fiber": 30.4,
+          "protein_g": 0.2,
+          "fat_g": 0,
+          "carbs_g": 7.4,
+          "fiber_g": 0,
+          "rel_err_net": 0.3391
+        },
+        {
+          "id": "oat-bran-raw",
+          "source": "usda_sr_legacy",
+          "category": "grains",
+          "name_zh": "燕麦麸皮（生）",
+          "kcal": 246,
+          "est_494": 397.3,
+          "est_net_fiber": 366.5,
+          "protein_g": 17.3,
+          "fat_g": 7.03,
+          "carbs_g": 66.2,
+          "fiber_g": 15.4,
+          "rel_err_net": 0.3287
+        },
+        {
+          "id": "wood-ear-dried",
+          "source": "usda_sr_legacy",
+          "category": "fungi_algae",
+          "name_zh": "黑木耳（干）",
+          "kcal": 284,
+          "est_494": 335.6,
+          "est_net_fiber": 195.4,
+          "protein_g": 9.25,
+          "fat_g": 0.73,
+          "carbs_g": 73,
+          "fiber_g": 70.1,
+          "rel_err_net": 0.3121
+        }
+      ]
+    },
+    "I3_mass_conservation_105g": {
+      "pass": true,
+      "checked": 1253,
+      "max_total_g": 104.7,
+      "max_total_food": "salmon-chinook-cooked",
+      "violation_count": 0,
+      "counterexamples": []
+    },
+    "I4_carbohydrate_monotonicity": {
+      "pass": false,
+      "checked_net_carbs": 1135,
+      "checked_fiber": 1135,
+      "checked_sugar": 687,
+      "net_carbs_formula_violations": [],
+      "fiber_gt_carbs_plus_0_5_count": 2,
+      "fiber_gt_carbs_plus_0_5": [
+        {
+          "id": "hairy-wood-ear-dried",
+          "source": "mext_2020",
+          "category": "fungi_algae",
+          "name_zh": "毛木耳（干）",
+          "carbs_g": 77,
+          "fiber_g": 79.5,
+          "diff": 2.5
+        },
+        {
+          "id": "fuzhu-yuba-rehydrated",
+          "source": "mext_2020",
+          "category": "legumes",
+          "name_zh": "水发腐竹（泡发熟）",
+          "carbs_g": 0.1,
+          "fiber_g": 1.2,
+          "diff": 1.1
+        }
+      ],
+      "sugar_gt_carbs_plus_0_5_count": 1,
+      "sugar_gt_carbs_plus_0_5": [
+        {
+          "id": "buttermilk-lowfat",
+          "source": "usda_sr_legacy",
+          "category": "eggs_dairy",
+          "name_zh": "发酵酪乳（低脂原味）",
+          "carbs_g": 4.79,
+          "sugar_g": 5.36,
+          "diff": 0.57
+        }
+      ]
+    },
+    "I5_fatty_acid_monotonicity": {
+      "pass": true,
+      "checked_fa_sum": 939,
+      "checked_omega_sum": 918,
+      "fa_sum_gt_fat_plus_0_5_count": 0,
+      "omega_sum_gt_poly_plus_0_2_count": 0,
+      "fa_sum_gt_fat_plus_0_5": [],
+      "omega_sum_gt_poly_plus_0_2": []
+    },
+    "I6_derived_metric_consistency": {
+      "pass": true,
+      "checked": 1253,
+      "violation_count": 0,
+      "violations": []
+    },
+    "I7_edible_ratio_and_portions": {
+      "pass": true,
+      "checked": 1253,
+      "violation_count": 0,
+      "violations": []
+    },
+    "I8_dri_2023_bijection": {
+      "pass": true,
+      "keys": 37,
+      "violation_count": 0,
+      "violations": [],
+      "note": "CAP nutrients allow ul == adult_ref (saturated_fat_g = 22.2g)"
+    },
+    "I9_photo_key_and_disk_bijection": {
+      "pass": true,
+      "catalog_keys": 543,
+      "verified_240x240_jpegs": 520,
+      "fallback_studio_keys": 23,
+      "anti_conflation_pairs_checked": 36,
+      "violation_count": 0,
+      "violations": []
+    },
+    "I10_compact_lossless_bijection": {
+      "pass": true,
+      "foods_count": 1253,
+      "foods_json_bytes": 2751512,
+      "foods_compact_bytes": 615666,
+      "foods_compact_gzip9_bytes": 179543
+    }
+  }
+}

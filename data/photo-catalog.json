@@ -1,0 +1,6516 @@
+{
+  "schema_version": "1.1.0",
+  "generated_at": "2026-12-21T02:15:17Z",
+  "count": 543,
+  "items": [
+    {
+      "photo_key": "abalone",
+      "label_zh": "鲍鱼",
+      "wiki_en": "Abalone",
+      "wiki_zh": "鲍鱼",
+      "commons_query": "Abalone food",
+      "food_count": 2,
+      "sample_ids": [
+        "abalone-raw",
+        "abalone-dried"
+      ]
+    },
+    {
+      "photo_key": "acai-berries",
+      "label_zh": "巴西莓",
+      "wiki_en": "Açaí palm",
+      "wiki_zh": "巴西莓",
+      "commons_query": "Açaí palm food",
+      "food_count": 1,
+      "sample_ids": [
+        "acai-unsweetened-puree"
+      ]
+    },
+    {
+      "photo_key": "adzuki-beans",
+      "label_zh": "红小豆",
+      "wiki_en": "Adzuki bean",
+      "wiki_zh": "赤小豆",
+      "commons_query": "Adzuki bean food",
+      "food_count": 2,
+      "sample_ids": [
+        "adzuki-bean-raw",
+        "adzuki-bean-cooked"
+      ]
+    },
+    {
+      "photo_key": "agar-dried",
+      "label_zh": "琼脂条",
+      "wiki_en": "Agar",
+      "wiki_zh": "琼脂",
+      "commons_query": "Agar food",
+      "food_count": 1,
+      "sample_ids": [
+        "agar-dried"
+      ]
+    },
+    {
+      "photo_key": "agar-powder",
+      "label_zh": "琼脂/寒天粉",
+      "wiki_en": "Agar",
+      "wiki_zh": "琼脂",
+      "commons_query": "Agar food",
+      "food_count": 1,
+      "sample_ids": [
+        "agar-powder"
+      ]
+    },
+    {
+      "photo_key": "agrocybe-mushroom",
+      "label_zh": "茶树菇",
+      "wiki_en": "Cyclocybe aegerita",
+      "wiki_zh": "茶树菇",
+      "commons_query": "Cyclocybe aegerita food",
+      "food_count": 1,
+      "sample_ids": [
+        "pioppini-raw"
+      ]
+    },
+    {
+      "photo_key": "alfalfa-sprouts",
+      "label_zh": "苜蓿芽",
+      "wiki_en": "Alfalfa",
+      "wiki_zh": "苜蓿芽",
+      "commons_query": "Alfalfa food",
+      "food_count": 1,
+      "sample_ids": [
+        "alfalfa-sprouts-raw"
+      ]
+    },
+    {
+      "photo_key": "almond-butter",
+      "label_zh": "巴旦木酱",
+      "wiki_en": "Almond butter",
+      "wiki_zh": "巴旦木酱",
+      "commons_query": "Almond butter food",
+      "food_count": 1,
+      "sample_ids": [
+        "almond-butter-plain"
+      ]
+    },
+    {
+      "photo_key": "almond-flour",
+      "label_zh": "巴旦木粉",
+      "wiki_en": "Almond meal",
+      "wiki_zh": "扁桃仁粉",
+      "commons_query": "Almond meal food",
+      "food_count": 1,
+      "sample_ids": [
+        "almond-flour"
+      ]
+    },
+    {
+      "photo_key": "almond-milk",
+      "label_zh": "无糖巴旦木奶",
+      "wiki_en": "Almond milk",
+      "wiki_zh": "杏仁奶",
+      "commons_query": "Almond milk food",
+      "food_count": 1,
+      "sample_ids": [
+        "almond-milk-unsweetened"
+      ]
+    },
+    {
+      "photo_key": "almonds",
+      "label_zh": "巴旦木",
+      "wiki_en": "Almond",
+      "wiki_zh": "巴旦木",
+      "commons_query": "Almond food",
+      "food_count": 3,
+      "sample_ids": [
+        "almonds-raw",
+        "almonds-roasted-unsalted",
+        "almonds-blanched"
+      ]
+    },
+    {
+      "photo_key": "amaranth-grain",
+      "label_zh": "苋菜籽米",
+      "wiki_en": "Amaranth grain",
+      "wiki_zh": "苋菜籽",
+      "commons_query": "Amaranth grain food",
+      "food_count": 2,
+      "sample_ids": [
+        "amaranth-raw",
+        "amaranth-cooked"
+      ]
+    },
+    {
+      "photo_key": "amaranth-leaves",
+      "label_zh": "苋菜",
+      "wiki_en": "Amaranthus tricolor",
+      "wiki_zh": "苋菜",
+      "commons_query": "Amaranthus tricolor food",
+      "food_count": 2,
+      "sample_ids": [
+        "amaranth-leaves-raw",
+        "amaranth-leaves-cooked"
+      ]
+    },
+    {
+      "photo_key": "amberjack",
+      "label_zh": "鰤鱼/青甘",
+      "wiki_en": "Japanese amberjack",
+      "wiki_zh": "鰤鱼",
+      "commons_query": "Japanese amberjack food",
+      "food_count": 3,
+      "sample_ids": [
+        "amberjack-buri-raw",
+        "amberjack-buri-grilled",
+        "amberjack-young-raw"
+      ]
+    },
+    {
+      "photo_key": "anchovy",
+      "label_zh": "鳀鱼/小海鱼干",
+      "wiki_en": "Anchovy",
+      "wiki_zh": "鳀鱼",
+      "commons_query": "Anchovy food",
+      "food_count": 4,
+      "sample_ids": [
+        "anchovy-raw",
+        "anchovy-canned-oil",
+        "kibinago-herring-raw",
+        "anchovy-niboshi-dried"
+      ]
+    },
+    {
+      "photo_key": "anise-seed",
+      "label_zh": "八角/茴芹籽",
+      "wiki_en": "Anise",
+      "wiki_zh": "八角",
+      "commons_query": "Anise food",
+      "food_count": 1,
+      "sample_ids": [
+        "anise-seed"
+      ]
+    },
+    {
+      "photo_key": "apple-cider-vinegar",
+      "label_zh": "苹果醋",
+      "wiki_en": "Apple cider vinegar",
+      "wiki_zh": "苹果醋",
+      "commons_query": "Apple cider vinegar food",
+      "food_count": 1,
+      "sample_ids": [
+        "apple-cider-vinegar"
+      ]
+    },
+    {
+      "photo_key": "apricot",
+      "label_zh": "杏",
+      "wiki_en": "Apricot",
+      "wiki_zh": "杏",
+      "commons_query": "Apricot food",
+      "food_count": 1,
+      "sample_ids": [
+        "apricot-raw"
+      ]
+    },
+    {
+      "photo_key": "aralia-shoots",
+      "label_zh": "刺嫩芽",
+      "wiki_en": "Aralia elata",
+      "wiki_zh": "刺嫩芽",
+      "commons_query": "Aralia elata food",
+      "food_count": 2,
+      "sample_ids": [
+        "aralia-shoots-raw",
+        "aralia-shoots-cooked"
+      ]
+    },
+    {
+      "photo_key": "ark-clam",
+      "label_zh": "赤贝/魁蚶",
+      "wiki_en": "Blood cockle",
+      "wiki_zh": "赤贝",
+      "commons_query": "Blood cockle food",
+      "food_count": 1,
+      "sample_ids": [
+        "ark-shell-raw"
+      ]
+    },
+    {
+      "photo_key": "arrowhead",
+      "label_zh": "慈姑",
+      "wiki_en": "Sagittaria",
+      "wiki_zh": "慈姑",
+      "commons_query": "Sagittaria food",
+      "food_count": 2,
+      "sample_ids": [
+        "arrowhead-raw",
+        "arrowhead-cooked"
+      ]
+    },
+    {
+      "photo_key": "arrowroot",
+      "label_zh": "竹芋根",
+      "wiki_en": "Arrowroot",
+      "wiki_zh": "竹芋",
+      "commons_query": "Arrowroot food",
+      "food_count": 1,
+      "sample_ids": [
+        "arrowroot-raw"
+      ]
+    },
+    {
+      "photo_key": "arrowroot-starch",
+      "label_zh": "竹芋粉",
+      "wiki_en": "Arrowroot",
+      "wiki_zh": "竹芋粉",
+      "commons_query": "Arrowroot food",
+      "food_count": 1,
+      "sample_ids": [
+        "arrowroot-flour"
+      ]
+    },
+    {
+      "photo_key": "artichoke",
+      "label_zh": "朝鲜蓟",
+      "wiki_en": "Artichoke",
+      "wiki_zh": "朝鲜蓟",
+      "commons_query": "Artichoke food",
+      "food_count": 3,
+      "sample_ids": [
+        "artichoke-raw",
+        "artichoke-cooked",
+        "cardoon-raw"
+      ]
+    },
+    {
+      "photo_key": "arugula",
+      "label_zh": "芝麻菜",
+      "wiki_en": "Eruca vesicaria",
+      "wiki_zh": "芝麻菜",
+      "commons_query": "Eruca vesicaria food",
+      "food_count": 1,
+      "sample_ids": [
+        "arugula-raw"
+      ]
+    },
+    {
+      "photo_key": "asian-pear",
+      "label_zh": "沙梨/丰水梨",
+      "wiki_en": "Pyrus pyrifolia",
+      "wiki_zh": "梨",
+      "commons_query": "Pyrus pyrifolia food",
+      "food_count": 1,
+      "sample_ids": [
+        "pear-asian-raw"
+      ]
+    },
+    {
+      "photo_key": "asparagus",
+      "label_zh": "芦笋",
+      "wiki_en": "Asparagus",
+      "wiki_zh": "芦笋",
+      "commons_query": "Asparagus food",
+      "food_count": 2,
+      "sample_ids": [
+        "asparagus-raw",
+        "asparagus-cooked"
+      ]
+    },
+    {
+      "photo_key": "avocado",
+      "label_zh": "牛油果",
+      "wiki_en": "Avocado",
+      "wiki_zh": "牛油果",
+      "commons_query": "Avocado food",
+      "food_count": 1,
+      "sample_ids": [
+        "avocado-raw"
+      ]
+    },
+    {
+      "photo_key": "avocado-oil",
+      "label_zh": "牛油果油",
+      "wiki_en": "Avocado oil",
+      "wiki_zh": "牛油果油",
+      "commons_query": "Avocado oil food",
+      "food_count": 1,
+      "sample_ids": [
+        "oil-avocado"
+      ]
+    },
+    {
+      "photo_key": "balsamic-vinegar",
+      "label_zh": "意大利黑醋",
+      "wiki_en": "Balsamic vinegar",
+      "wiki_zh": "黑醋",
+      "commons_query": "Balsamic vinegar food",
+      "food_count": 1,
+      "sample_ids": [
+        "balsamic-vinegar"
+      ]
+    },
+    {
+      "photo_key": "bamboo-shoots",
+      "label_zh": "竹笋",
+      "wiki_en": "Bamboo shoot",
+      "wiki_zh": "竹笋",
+      "commons_query": "Bamboo shoot food",
+      "food_count": 4,
+      "sample_ids": [
+        "bamboo-shoots-raw",
+        "bamboo-shoots-cooked",
+        "bamboo-shoot-raw-mext",
+        "bamboo-shoot-cooked-mext"
+      ]
+    },
+    {
+      "photo_key": "banana",
+      "label_zh": "香蕉/大蕉",
+      "wiki_en": "Banana",
+      "wiki_zh": "香蕉",
+      "commons_query": "Banana food",
+      "food_count": 5,
+      "sample_ids": [
+        "banana-raw",
+        "banana-overripe-raw",
+        "plantain-raw",
+        "plantain-boiled"
+      ]
+    },
+    {
+      "photo_key": "barley",
+      "label_zh": "大麦/青稞",
+      "wiki_en": "Barley",
+      "wiki_zh": "大麦",
+      "commons_query": "Barley food",
+      "food_count": 4,
+      "sample_ids": [
+        "barley-hulled-raw",
+        "barley-pearled-raw",
+        "barley-pearled-cooked",
+        "flour-barley"
+      ]
+    },
+    {
+      "photo_key": "barley-tea",
+      "label_zh": "大麦茶",
+      "wiki_en": "Barley tea",
+      "wiki_zh": "大麦茶",
+      "commons_query": "Barley tea food",
+      "food_count": 1,
+      "sample_ids": [
+        "barley-tea-brewed"
+      ]
+    },
+    {
+      "photo_key": "bayberry",
+      "label_zh": "杨梅",
+      "wiki_en": "Myrica rubra",
+      "wiki_zh": "杨梅",
+      "commons_query": "Myrica rubra food",
+      "food_count": 1,
+      "sample_ids": [
+        "bayberry-raw"
+      ]
+    },
+    {
+      "photo_key": "bean-sprouts",
+      "label_zh": "红腰豆芽",
+      "wiki_en": "Bean sprout",
+      "wiki_zh": "豆芽",
+      "commons_query": "Bean sprout food",
+      "food_count": 1,
+      "sample_ids": [
+        "beans-kidney-sprouted-raw"
+      ]
+    },
+    {
+      "photo_key": "beef-liver",
+      "label_zh": "牛肝",
+      "wiki_en": "Liver (food)",
+      "wiki_zh": "牛肝",
+      "commons_query": "Liver (food) food",
+      "food_count": 3,
+      "sample_ids": [
+        "beef-liver-raw",
+        "beef-liver-cooked",
+        "beef-liver-braised"
+      ]
+    },
+    {
+      "photo_key": "beef-offal",
+      "label_zh": "牛内脏",
+      "wiki_en": "Offal",
+      "wiki_zh": "牛心",
+      "commons_query": "Offal food",
+      "food_count": 7,
+      "sample_ids": [
+        "beef-heart-raw",
+        "beef-kidney-raw",
+        "beef-heart-cooked",
+        "beef-kidney-cooked"
+      ]
+    },
+    {
+      "photo_key": "beef-steak",
+      "label_zh": "牛排/牛里脊",
+      "wiki_en": "Beefsteak",
+      "wiki_zh": "牛排",
+      "commons_query": "Beefsteak food",
+      "food_count": 9,
+      "sample_ids": [
+        "beef-tenderloin-raw",
+        "beef-tenderloin-roasted",
+        "beef-top-sirloin-raw",
+        "beef-ny-strip-raw"
+      ]
+    },
+    {
+      "photo_key": "beef-tendon",
+      "label_zh": "牛蹄筋",
+      "wiki_en": "Tendon",
+      "wiki_zh": "牛蹄筋",
+      "commons_query": "Tendon food",
+      "food_count": 1,
+      "sample_ids": [
+        "beef-tendon-boiled"
+      ]
+    },
+    {
+      "photo_key": "beef-tongue",
+      "label_zh": "牛舌",
+      "wiki_en": "Beef tongue",
+      "wiki_zh": "牛舌",
+      "commons_query": "Beef tongue food",
+      "food_count": 1,
+      "sample_ids": [
+        "beef-tongue-raw"
+      ]
+    },
+    {
+      "photo_key": "beef-tripe",
+      "label_zh": "牛肚/毛肚",
+      "wiki_en": "Tripe",
+      "wiki_zh": "毛肚",
+      "commons_query": "Tripe food",
+      "food_count": 4,
+      "sample_ids": [
+        "beef-tripe-raw",
+        "beef-omasum-tripe-raw",
+        "beef-honeycomb-tripe-boiled",
+        "beef-rumen-tripe-boiled"
+      ]
+    },
+    {
+      "photo_key": "beet-greens",
+      "label_zh": "甜菜叶",
+      "wiki_en": "Beetroot",
+      "wiki_zh": "甜菜",
+      "commons_query": "Beetroot food",
+      "food_count": 2,
+      "sample_ids": [
+        "beet-greens-raw",
+        "beet-greens-cooked"
+      ]
+    },
+    {
+      "photo_key": "beetroot",
+      "label_zh": "红菜头",
+      "wiki_en": "Beetroot",
+      "wiki_zh": "甜菜根",
+      "commons_query": "Beetroot food",
+      "food_count": 2,
+      "sample_ids": [
+        "beets-raw",
+        "beets-cooked"
+      ]
+    },
+    {
+      "photo_key": "bitter-gourd",
+      "label_zh": "苦瓜",
+      "wiki_en": "Momordica charantia",
+      "wiki_zh": "苦瓜",
+      "commons_query": "Momordica charantia food",
+      "food_count": 2,
+      "sample_ids": [
+        "bitter-gourd-raw",
+        "bitter-gourd-cooked"
+      ]
+    },
+    {
+      "photo_key": "bitter-gourd-leaves",
+      "label_zh": "苦瓜叶",
+      "wiki_en": "Momordica charantia",
+      "wiki_zh": "苦瓜",
+      "commons_query": "Momordica charantia food",
+      "food_count": 2,
+      "sample_ids": [
+        "bitter-gourd-leaves-raw",
+        "bitter-gourd-leaves-cooked"
+      ]
+    },
+    {
+      "photo_key": "black-coffee",
+      "label_zh": "黑咖啡",
+      "wiki_en": "Coffee",
+      "wiki_zh": "黑咖啡",
+      "commons_query": "Coffee food",
+      "food_count": 2,
+      "sample_ids": [
+        "coffee-brewed-black",
+        "coffee-decaf-brewed"
+      ]
+    },
+    {
+      "photo_key": "black-eyed-peas",
+      "label_zh": "眉豆/黑眼豆",
+      "wiki_en": "Black-eyed pea",
+      "wiki_zh": "眉豆",
+      "commons_query": "Black-eyed pea food",
+      "food_count": 3,
+      "sample_ids": [
+        "cowpea-raw",
+        "cowpea-cooked",
+        "cowpea-red-cooked-mext"
+      ]
+    },
+    {
+      "photo_key": "black-olives",
+      "label_zh": "黑橄榄",
+      "wiki_en": "Olive",
+      "wiki_zh": "橄榄",
+      "commons_query": "Olive food",
+      "food_count": 1,
+      "sample_ids": [
+        "olives-ripe"
+      ]
+    },
+    {
+      "photo_key": "black-pepper",
+      "label_zh": "黑/白胡椒",
+      "wiki_en": "Black pepper",
+      "wiki_zh": "黑胡椒",
+      "commons_query": "Black pepper food",
+      "food_count": 3,
+      "sample_ids": [
+        "pepper-black",
+        "pepper-white",
+        "allspice-ground"
+      ]
+    },
+    {
+      "photo_key": "black-rice",
+      "label_zh": "黑米",
+      "wiki_en": "Black rice",
+      "wiki_zh": "黑米",
+      "commons_query": "Black rice food",
+      "food_count": 1,
+      "sample_ids": [
+        "rice-black-raw"
+      ]
+    },
+    {
+      "photo_key": "black-tea-brewed",
+      "label_zh": "红茶茶汤",
+      "wiki_en": "Black tea",
+      "wiki_zh": "红茶",
+      "commons_query": "Black tea food",
+      "food_count": 1,
+      "sample_ids": [
+        "black-tea-brewed"
+      ]
+    },
+    {
+      "photo_key": "black-tea-leaves",
+      "label_zh": "红茶干叶",
+      "wiki_en": "Black tea",
+      "wiki_zh": "红茶",
+      "commons_query": "Black tea food",
+      "food_count": 1,
+      "sample_ids": [
+        "black-tea-leaves"
+      ]
+    },
+    {
+      "photo_key": "black-tiger-prawn",
+      "label_zh": "斑节对虾/黑虎虾",
+      "wiki_en": "Penaeus monodon",
+      "wiki_zh": "黑虎虾",
+      "commons_query": "Penaeus monodon food",
+      "food_count": 2,
+      "sample_ids": [
+        "kuruma-prawn-raw",
+        "kuruma-prawn-boiled"
+      ]
+    },
+    {
+      "photo_key": "black-turtle-beans",
+      "label_zh": "黑芸豆",
+      "wiki_en": "Black turtle bean",
+      "wiki_zh": "黑豆",
+      "commons_query": "Black turtle bean food",
+      "food_count": 3,
+      "sample_ids": [
+        "black-bean-raw",
+        "black-bean-cooked",
+        "black-turtle-bean-cooked"
+      ]
+    },
+    {
+      "photo_key": "black-vinegar",
+      "label_zh": "黑醋/陈醋",
+      "wiki_en": "Chinkiang vinegar",
+      "wiki_zh": "陈醋",
+      "commons_query": "Chinkiang vinegar food",
+      "food_count": 1,
+      "sample_ids": [
+        "black-vinegar-aged"
+      ]
+    },
+    {
+      "photo_key": "blackberry",
+      "label_zh": "黑莓",
+      "wiki_en": "Blackberry",
+      "wiki_zh": "黑莓",
+      "commons_query": "Blackberry food",
+      "food_count": 1,
+      "sample_ids": [
+        "blackberry-raw"
+      ]
+    },
+    {
+      "photo_key": "blue-cheese",
+      "label_zh": "蓝纹奶酪",
+      "wiki_en": "Blue cheese",
+      "wiki_zh": "蓝纹奶酪",
+      "commons_query": "Blue cheese food",
+      "food_count": 2,
+      "sample_ids": [
+        "blue-cheese",
+        "cheese-roquefort"
+      ]
+    },
+    {
+      "photo_key": "blueberry",
+      "label_zh": "蓝莓",
+      "wiki_en": "Blueberry",
+      "wiki_zh": "蓝莓",
+      "commons_query": "Blueberry food",
+      "food_count": 1,
+      "sample_ids": [
+        "blueberry-raw"
+      ]
+    },
+    {
+      "photo_key": "bok-choy",
+      "label_zh": "小白菜/小松菜",
+      "wiki_en": "Bok choy",
+      "wiki_zh": "小白菜",
+      "commons_query": "Bok choy food",
+      "food_count": 6,
+      "sample_ids": [
+        "bok-choy-raw",
+        "bok-choy-cooked",
+        "mustard-spinach-raw",
+        "mustard-spinach-cooked"
+      ]
+    },
+    {
+      "photo_key": "borage",
+      "label_zh": "琉璃苣嫩叶",
+      "wiki_en": "Borage",
+      "wiki_zh": "琉璃苣嫩叶",
+      "commons_query": "Borage food",
+      "food_count": 1,
+      "sample_ids": [
+        "borage-raw"
+      ]
+    },
+    {
+      "photo_key": "brazil-nuts",
+      "label_zh": "巴西坚果",
+      "wiki_en": "Brazil nut",
+      "wiki_zh": "巴西坚果",
+      "commons_query": "Brazil nut food",
+      "food_count": 1,
+      "sample_ids": [
+        "brazil-nuts-raw"
+      ]
+    },
+    {
+      "photo_key": "brie-cheese",
+      "label_zh": "布里/卡门贝尔奶酪",
+      "wiki_en": "Brie",
+      "wiki_zh": "布里奶酪",
+      "commons_query": "Brie food",
+      "food_count": 2,
+      "sample_ids": [
+        "brie",
+        "camembert"
+      ]
+    },
+    {
+      "photo_key": "broccoli",
+      "label_zh": "西兰花",
+      "wiki_en": "Broccoli",
+      "wiki_zh": "西兰花",
+      "commons_query": "Broccoli food",
+      "food_count": 4,
+      "sample_ids": [
+        "broccoli-raw",
+        "broccoli-cooked",
+        "broccoli-leaves-raw",
+        "broccoli-stalks-raw"
+      ]
+    },
+    {
+      "photo_key": "broccoli-raab",
+      "label_zh": "菜心嫩茎",
+      "wiki_en": "Rapini",
+      "wiki_zh": "油菜",
+      "commons_query": "Rapini food",
+      "food_count": 1,
+      "sample_ids": [
+        "broccoli-raab-raw"
+      ]
+    },
+    {
+      "photo_key": "brown-rice",
+      "label_zh": "糙米",
+      "wiki_en": "Brown rice",
+      "wiki_zh": "糙米",
+      "commons_query": "Brown rice food",
+      "food_count": 5,
+      "sample_ids": [
+        "rice-brown-raw",
+        "rice-brown-cooked",
+        "rice-brown-medium-cooked",
+        "rice-bran-raw"
+      ]
+    },
+    {
+      "photo_key": "brussels-sprouts",
+      "label_zh": "抱子甘蓝",
+      "wiki_en": "Brussels sprout",
+      "wiki_zh": "抱子甘蓝",
+      "commons_query": "Brussels sprout food",
+      "food_count": 2,
+      "sample_ids": [
+        "brussels-sprouts-raw",
+        "brussels-sprouts-cooked"
+      ]
+    },
+    {
+      "photo_key": "buckwheat",
+      "label_zh": "荞麦",
+      "wiki_en": "Buckwheat",
+      "wiki_zh": "荞麦",
+      "commons_query": "Buckwheat food",
+      "food_count": 4,
+      "sample_ids": [
+        "buckwheat-raw",
+        "buckwheat-cooked",
+        "flour-buckwheat",
+        "buckwheat-groats-roasted-dry"
+      ]
+    },
+    {
+      "photo_key": "burdock-root",
+      "label_zh": "牛蒡",
+      "wiki_en": "Arctium lappa",
+      "wiki_zh": "牛蒡",
+      "commons_query": "Arctium lappa food",
+      "food_count": 2,
+      "sample_ids": [
+        "burdock-root-raw",
+        "burdock-cooked-mext"
+      ]
+    },
+    {
+      "photo_key": "burdock-root-veg",
+      "label_zh": "牛蒡",
+      "wiki_en": "Arctium lappa",
+      "wiki_zh": "牛蒡",
+      "commons_query": "Arctium lappa food",
+      "food_count": 1,
+      "sample_ids": [
+        "burdock-root-cooked"
+      ]
+    },
+    {
+      "photo_key": "butter",
+      "label_zh": "黄油/酥油",
+      "wiki_en": "Butter",
+      "wiki_zh": "黄油",
+      "commons_query": "Butter food",
+      "food_count": 3,
+      "sample_ids": [
+        "butter-unsalted",
+        "butter-salted",
+        "ghee"
+      ]
+    },
+    {
+      "photo_key": "butterbur",
+      "label_zh": "蜂斗菜/款冬茎",
+      "wiki_en": "Butterbur",
+      "wiki_zh": "蜂斗菜/款冬茎",
+      "commons_query": "Butterbur food",
+      "food_count": 1,
+      "sample_ids": [
+        "butterbur-raw"
+      ]
+    },
+    {
+      "photo_key": "butterbur-buds",
+      "label_zh": "款冬花蕾/蜂斗菜芽",
+      "wiki_en": "Butterbur Buds",
+      "wiki_zh": "款冬花蕾/蜂斗菜芽",
+      "commons_query": "Butterbur Buds food",
+      "food_count": 1,
+      "sample_ids": [
+        "butterbur-buds-raw"
+      ]
+    },
+    {
+      "photo_key": "butternut-squash",
+      "label_zh": "奶油南瓜",
+      "wiki_en": "Butternut squash",
+      "wiki_zh": "奶油南瓜",
+      "commons_query": "Butternut squash food",
+      "food_count": 1,
+      "sample_ids": [
+        "butternut-squash-raw"
+      ]
+    },
+    {
+      "photo_key": "calabash",
+      "label_zh": "葫芦瓜",
+      "wiki_en": "Calabash",
+      "wiki_zh": "葫芦",
+      "commons_query": "Calabash food",
+      "food_count": 3,
+      "sample_ids": [
+        "calabash-raw",
+        "calabash-cooked",
+        "kanpyo-dried"
+      ]
+    },
+    {
+      "photo_key": "camellia-oil",
+      "label_zh": "山茶油/茶籽油",
+      "wiki_en": "Tea seed oil",
+      "wiki_zh": "山茶油",
+      "commons_query": "Tea seed oil food",
+      "food_count": 1,
+      "sample_ids": [
+        "oil-teaseed"
+      ]
+    },
+    {
+      "photo_key": "canned-tuna",
+      "label_zh": "水浸金枪鱼",
+      "wiki_en": "Tuna",
+      "wiki_zh": "金枪鱼罐头",
+      "commons_query": "Tuna food",
+      "food_count": 1,
+      "sample_ids": [
+        "tuna-canned-water-unsalted"
+      ]
+    },
+    {
+      "photo_key": "canola-oil",
+      "label_zh": "菜籽油",
+      "wiki_en": "Canola oil",
+      "wiki_zh": "菜籽油",
+      "commons_query": "Canola oil food",
+      "food_count": 1,
+      "sample_ids": [
+        "oil-canola"
+      ]
+    },
+    {
+      "photo_key": "cantaloupe",
+      "label_zh": "哈密瓜",
+      "wiki_en": "Cantaloupe",
+      "wiki_zh": "哈密瓜",
+      "commons_query": "Cantaloupe food",
+      "food_count": 1,
+      "sample_ids": [
+        "cantaloupe-raw"
+      ]
+    },
+    {
+      "photo_key": "cape-gooseberry",
+      "label_zh": "灯笼果/醋栗",
+      "wiki_en": "Physalis peruviana",
+      "wiki_zh": "灯笼果",
+      "commons_query": "Physalis peruviana food",
+      "food_count": 2,
+      "sample_ids": [
+        "gooseberry-raw",
+        "groundcherry-raw"
+      ]
+    },
+    {
+      "photo_key": "carob-powder",
+      "label_zh": "角豆粉",
+      "wiki_en": "Carob",
+      "wiki_zh": "角豆粉",
+      "commons_query": "Carob food",
+      "food_count": 1,
+      "sample_ids": [
+        "carob-flour"
+      ]
+    },
+    {
+      "photo_key": "carrot",
+      "label_zh": "胡萝卜",
+      "wiki_en": "Carrot",
+      "wiki_zh": "胡萝卜",
+      "commons_query": "Carrot food",
+      "food_count": 3,
+      "sample_ids": [
+        "carrot-raw",
+        "carrot-baby-raw",
+        "carrot-cooked"
+      ]
+    },
+    {
+      "photo_key": "cashew-butter",
+      "label_zh": "腰果酱",
+      "wiki_en": "Cashew butter",
+      "wiki_zh": "腰果酱",
+      "commons_query": "Cashew butter food",
+      "food_count": 1,
+      "sample_ids": [
+        "cashew-butter-plain"
+      ]
+    },
+    {
+      "photo_key": "cashews",
+      "label_zh": "腰果",
+      "wiki_en": "Cashew",
+      "wiki_zh": "腰果",
+      "commons_query": "Cashew food",
+      "food_count": 2,
+      "sample_ids": [
+        "cashews-raw",
+        "cashews-roasted-unsalted"
+      ]
+    },
+    {
+      "photo_key": "cassava",
+      "label_zh": "木薯",
+      "wiki_en": "Cassava",
+      "wiki_zh": "木薯",
+      "commons_query": "Cassava food",
+      "food_count": 1,
+      "sample_ids": [
+        "cassava-raw"
+      ]
+    },
+    {
+      "photo_key": "catfish",
+      "label_zh": "鲶鱼",
+      "wiki_en": "Catfish",
+      "wiki_zh": "鲶鱼",
+      "commons_query": "Catfish food",
+      "food_count": 3,
+      "sample_ids": [
+        "catfish-raw",
+        "catfish-wild-raw",
+        "catfish-jp-raw"
+      ]
+    },
+    {
+      "photo_key": "cauliflower",
+      "label_zh": "菜花",
+      "wiki_en": "Cauliflower",
+      "wiki_zh": "花椰菜",
+      "commons_query": "Cauliflower food",
+      "food_count": 2,
+      "sample_ids": [
+        "cauliflower-raw",
+        "cauliflower-cooked"
+      ]
+    },
+    {
+      "photo_key": "celeriac",
+      "label_zh": "根芹菜",
+      "wiki_en": "Celeriac",
+      "wiki_zh": "根芹",
+      "commons_query": "Celeriac food",
+      "food_count": 2,
+      "sample_ids": [
+        "celeriac-raw",
+        "celeriac-cooked"
+      ]
+    },
+    {
+      "photo_key": "celery",
+      "label_zh": "西芹",
+      "wiki_en": "Celery",
+      "wiki_zh": "芹菜",
+      "commons_query": "Celery food",
+      "food_count": 2,
+      "sample_ids": [
+        "celery-raw",
+        "celery-cooked"
+      ]
+    },
+    {
+      "photo_key": "celery-seeds",
+      "label_zh": "芹菜籽",
+      "wiki_en": "Celery seed",
+      "wiki_zh": "芹菜籽",
+      "commons_query": "Celery seed food",
+      "food_count": 1,
+      "sample_ids": [
+        "celery-seed"
+      ]
+    },
+    {
+      "photo_key": "celtuce",
+      "label_zh": "莴笋",
+      "wiki_en": "Celtuce",
+      "wiki_zh": "莴笋",
+      "commons_query": "Celtuce food",
+      "food_count": 1,
+      "sample_ids": [
+        "celtuce-raw"
+      ]
+    },
+    {
+      "photo_key": "century-egg",
+      "label_zh": "皮蛋",
+      "wiki_en": "Century egg",
+      "wiki_zh": "皮蛋",
+      "commons_query": "Century egg food",
+      "food_count": 1,
+      "sample_ids": [
+        "century-egg-pitan"
+      ]
+    },
+    {
+      "photo_key": "chanterelle-mushroom",
+      "label_zh": "鸡油菌",
+      "wiki_en": "Chanterelle",
+      "wiki_zh": "鸡油菌",
+      "commons_query": "Chanterelle food",
+      "food_count": 1,
+      "sample_ids": [
+        "chanterelle-raw"
+      ]
+    },
+    {
+      "photo_key": "chayote",
+      "label_zh": "佛手瓜",
+      "wiki_en": "Chayote",
+      "wiki_zh": "佛手瓜",
+      "commons_query": "Chayote food",
+      "food_count": 2,
+      "sample_ids": [
+        "chayote-raw",
+        "chayote-cooked"
+      ]
+    },
+    {
+      "photo_key": "cheddar-cheese",
+      "label_zh": "原制干酪",
+      "wiki_en": "Cheddar cheese",
+      "wiki_zh": "切达奶酪",
+      "commons_query": "Cheddar cheese food",
+      "food_count": 14,
+      "sample_ids": [
+        "cheddar",
+        "swiss-cheese",
+        "gouda",
+        "gruyere"
+      ]
+    },
+    {
+      "photo_key": "cherry",
+      "label_zh": "车厘子/樱桃",
+      "wiki_en": "Cherry",
+      "wiki_zh": "樱桃",
+      "commons_query": "Cherry food",
+      "food_count": 5,
+      "sample_ids": [
+        "cherry-sweet-raw",
+        "cherry-sour-raw",
+        "acerola-raw",
+        "pitanga-raw"
+      ]
+    },
+    {
+      "photo_key": "cherry-tomato",
+      "label_zh": "圣女果",
+      "wiki_en": "Cherry tomato",
+      "wiki_zh": "圣女果",
+      "commons_query": "Cherry tomato food",
+      "food_count": 1,
+      "sample_ids": [
+        "tomato-grape-raw"
+      ]
+    },
+    {
+      "photo_key": "chestnuts",
+      "label_zh": "板栗",
+      "wiki_en": "Chestnut",
+      "wiki_zh": "板栗",
+      "commons_query": "Chestnut food",
+      "food_count": 8,
+      "sample_ids": [
+        "chestnut-chinese-raw",
+        "chestnut-chinese-roasted",
+        "chestnut-chinese-boiled",
+        "chestnut-european-roasted"
+      ]
+    },
+    {
+      "photo_key": "chia-seeds",
+      "label_zh": "奇亚籽",
+      "wiki_en": "Salvia hispanica",
+      "wiki_zh": "奇亚籽",
+      "commons_query": "Salvia hispanica food",
+      "food_count": 1,
+      "sample_ids": [
+        "chia-seeds"
+      ]
+    },
+    {
+      "photo_key": "chicken-breast",
+      "label_zh": "鸡胸肉",
+      "wiki_en": "Chicken breast",
+      "wiki_zh": "鸡胸肉",
+      "commons_query": "Chicken breast food",
+      "food_count": 9,
+      "sample_ids": [
+        "chicken-breast-raw",
+        "chicken-breast-cooked",
+        "chicken-breast-skin-raw",
+        "chicken-whole-meat-raw"
+      ]
+    },
+    {
+      "photo_key": "chicken-egg",
+      "label_zh": "鸡蛋",
+      "wiki_en": "Egg as food",
+      "wiki_zh": "鸡蛋",
+      "commons_query": "Egg as food food",
+      "food_count": 4,
+      "sample_ids": [
+        "egg-whole-raw",
+        "egg-whole-boiled",
+        "egg-whole-poached",
+        "egg-turkey-raw"
+      ]
+    },
+    {
+      "photo_key": "chicken-feet",
+      "label_zh": "鸡爪",
+      "wiki_en": "Chicken feet",
+      "wiki_zh": "鸡爪",
+      "commons_query": "Chicken feet food",
+      "food_count": 1,
+      "sample_ids": [
+        "chicken-feet-boiled"
+      ]
+    },
+    {
+      "photo_key": "chicken-gizzard",
+      "label_zh": "鸡胗/鸡心",
+      "wiki_en": "Gizzard",
+      "wiki_zh": "鸡胗",
+      "commons_query": "Gizzard food",
+      "food_count": 4,
+      "sample_ids": [
+        "chicken-heart-raw",
+        "chicken-gizzard-raw",
+        "chicken-gizzard-cooked",
+        "chicken-cartilage-raw"
+      ]
+    },
+    {
+      "photo_key": "chicken-liver",
+      "label_zh": "禽肝",
+      "wiki_en": "Liver (food)",
+      "wiki_zh": "鸡肝",
+      "commons_query": "Liver (food) food",
+      "food_count": 4,
+      "sample_ids": [
+        "chicken-liver-raw",
+        "chicken-liver-cooked",
+        "duck-liver-raw",
+        "goose-liver-raw"
+      ]
+    },
+    {
+      "photo_key": "chicken-thigh",
+      "label_zh": "鸡腿肉",
+      "wiki_en": "Chicken as food",
+      "wiki_zh": "鸡腿",
+      "commons_query": "Chicken as food food",
+      "food_count": 6,
+      "sample_ids": [
+        "chicken-thigh-raw",
+        "chicken-thigh-cooked",
+        "chicken-thigh-skin-raw",
+        "chicken-drumstick-skin-raw"
+      ]
+    },
+    {
+      "photo_key": "chicken-wings",
+      "label_zh": "鸡翅",
+      "wiki_en": "Chicken wing",
+      "wiki_zh": "鸡翅",
+      "commons_query": "Chicken wing food",
+      "food_count": 4,
+      "sample_ids": [
+        "chicken-wing-raw",
+        "chicken-wing-cooked",
+        "chicken-wing-tip-raw",
+        "chicken-wingette-drumette-raw"
+      ]
+    },
+    {
+      "photo_key": "chickpea-flour",
+      "label_zh": "鹰嘴豆粉",
+      "wiki_en": "Gram flour",
+      "wiki_zh": "鹰嘴豆粉",
+      "commons_query": "Gram flour food",
+      "food_count": 1,
+      "sample_ids": [
+        "chickpea-flour"
+      ]
+    },
+    {
+      "photo_key": "chickpeas",
+      "label_zh": "鹰嘴豆",
+      "wiki_en": "Chickpea",
+      "wiki_zh": "鹰嘴豆",
+      "commons_query": "Chickpea food",
+      "food_count": 2,
+      "sample_ids": [
+        "chickpea-raw",
+        "chickpea-cooked"
+      ]
+    },
+    {
+      "photo_key": "chicory-root",
+      "label_zh": "菊苣根",
+      "wiki_en": "Chicory",
+      "wiki_zh": "菊苣",
+      "commons_query": "Chicory food",
+      "food_count": 1,
+      "sample_ids": [
+        "chicory-root-raw"
+      ]
+    },
+    {
+      "photo_key": "chinese-broccoli",
+      "label_zh": "芥兰",
+      "wiki_en": "Gai lan",
+      "wiki_zh": "芥兰",
+      "commons_query": "Gai lan food",
+      "food_count": 1,
+      "sample_ids": [
+        "chinese-broccoli-raw"
+      ]
+    },
+    {
+      "photo_key": "chinese-yam",
+      "label_zh": "山药",
+      "wiki_en": "Chinese yam",
+      "wiki_zh": "山药",
+      "commons_query": "Chinese yam food",
+      "food_count": 7,
+      "sample_ids": [
+        "yam-raw",
+        "yam-cooked",
+        "mountain-yam-raw",
+        "mountain-yam-steamed"
+      ]
+    },
+    {
+      "photo_key": "choy-sum",
+      "label_zh": "菜心",
+      "wiki_en": "Choy sum",
+      "wiki_zh": "菜心",
+      "commons_query": "Choy sum food",
+      "food_count": 2,
+      "sample_ids": [
+        "rapeseed-choy-sum-raw",
+        "rapeseed-choy-sum-cooked"
+      ]
+    },
+    {
+      "photo_key": "cilantro-parsley",
+      "label_zh": "香菜/欧芹",
+      "wiki_en": "Coriander",
+      "wiki_zh": "香菜",
+      "commons_query": "Coriander food",
+      "food_count": 3,
+      "sample_ids": [
+        "cilantro-fresh",
+        "parsley-fresh",
+        "parsley-dried"
+      ]
+    },
+    {
+      "photo_key": "cinnamon",
+      "label_zh": "肉桂粉",
+      "wiki_en": "Cinnamon",
+      "wiki_zh": "肉桂",
+      "commons_query": "Cinnamon food",
+      "food_count": 1,
+      "sample_ids": [
+        "cinnamon-ground"
+      ]
+    },
+    {
+      "photo_key": "clam",
+      "label_zh": "花甲/蛤蜊/河蚬",
+      "wiki_en": "Clam",
+      "wiki_zh": "蛤蜊",
+      "commons_query": "Clam food",
+      "food_count": 7,
+      "sample_ids": [
+        "clam-raw",
+        "manila-clam-raw",
+        "manila-clam-steamed",
+        "corbicula-clam-raw"
+      ]
+    },
+    {
+      "photo_key": "cocoa-butter",
+      "label_zh": "可可脂",
+      "wiki_en": "Cocoa butter",
+      "wiki_zh": "可可脂",
+      "commons_query": "Cocoa butter food",
+      "food_count": 1,
+      "sample_ids": [
+        "oil-cocoa-butter"
+      ]
+    },
+    {
+      "photo_key": "cocoa-powder",
+      "label_zh": "纯可可粉",
+      "wiki_en": "Cocoa solids",
+      "wiki_zh": "可可粉",
+      "commons_query": "Cocoa solids food",
+      "food_count": 3,
+      "sample_ids": [
+        "cocoa-powder-unsweetened",
+        "cocoa-powder-alkalized",
+        "cocoa-pure-mext"
+      ]
+    },
+    {
+      "photo_key": "coconut-flakes",
+      "label_zh": "椰蓉/椰子粉",
+      "wiki_en": "Coconut",
+      "wiki_zh": "椰蓉",
+      "commons_query": "Coconut food",
+      "food_count": 2,
+      "sample_ids": [
+        "coconut-meat-dried",
+        "coconut-flour"
+      ]
+    },
+    {
+      "photo_key": "coconut-meat",
+      "label_zh": "鲜椰肉",
+      "wiki_en": "Coconut",
+      "wiki_zh": "椰子",
+      "commons_query": "Coconut food",
+      "food_count": 1,
+      "sample_ids": [
+        "coconut-meat-raw"
+      ]
+    },
+    {
+      "photo_key": "coconut-milk",
+      "label_zh": "纯椰浆",
+      "wiki_en": "Coconut milk",
+      "wiki_zh": "椰浆",
+      "commons_query": "Coconut milk food",
+      "food_count": 2,
+      "sample_ids": [
+        "coconut-milk-raw",
+        "coconut-cream-raw"
+      ]
+    },
+    {
+      "photo_key": "coconut-oil",
+      "label_zh": "椰子油",
+      "wiki_en": "Coconut oil",
+      "wiki_zh": "椰子油",
+      "commons_query": "Coconut oil food",
+      "food_count": 1,
+      "sample_ids": [
+        "oil-coconut"
+      ]
+    },
+    {
+      "photo_key": "coconut-water",
+      "label_zh": "纯椰子水",
+      "wiki_en": "Coconut water",
+      "wiki_zh": "椰子水",
+      "commons_query": "Coconut water food",
+      "food_count": 1,
+      "sample_ids": [
+        "coconut-water"
+      ]
+    },
+    {
+      "photo_key": "cod-fish",
+      "label_zh": "鳕鱼",
+      "wiki_en": "Cod",
+      "wiki_zh": "鳕鱼",
+      "commons_query": "Cod food",
+      "food_count": 10,
+      "sample_ids": [
+        "sablefish-raw",
+        "cod-atlantic-raw",
+        "cod-atlantic-cooked",
+        "cod-pacific-raw"
+      ]
+    },
+    {
+      "photo_key": "coffee-powder",
+      "label_zh": "纯黑咖啡粉",
+      "wiki_en": "Instant coffee",
+      "wiki_zh": "咖啡粉",
+      "commons_query": "Instant coffee food",
+      "food_count": 1,
+      "sample_ids": [
+        "coffee-instant-powder"
+      ]
+    },
+    {
+      "photo_key": "collard-greens",
+      "label_zh": "宽叶甘蓝",
+      "wiki_en": "Collard (plant)",
+      "wiki_zh": "甘蓝",
+      "commons_query": "Collard (plant) food",
+      "food_count": 2,
+      "sample_ids": [
+        "collards-raw",
+        "collards-cooked"
+      ]
+    },
+    {
+      "photo_key": "common-carp",
+      "label_zh": "鲤鱼",
+      "wiki_en": "Common carp",
+      "wiki_zh": "鲤鱼",
+      "commons_query": "Common carp food",
+      "food_count": 3,
+      "sample_ids": [
+        "carp-raw",
+        "carp-cooked",
+        "carp-boiled-mext"
+      ]
+    },
+    {
+      "photo_key": "coriander-seeds",
+      "label_zh": "芫荽籽",
+      "wiki_en": "Coriander",
+      "wiki_zh": "芫荽籽",
+      "commons_query": "Coriander food",
+      "food_count": 1,
+      "sample_ids": [
+        "coriander-seed"
+      ]
+    },
+    {
+      "photo_key": "corn-oil",
+      "label_zh": "玉米油",
+      "wiki_en": "Corn oil",
+      "wiki_zh": "玉米油",
+      "commons_query": "Corn oil food",
+      "food_count": 1,
+      "sample_ids": [
+        "oil-corn"
+      ]
+    },
+    {
+      "photo_key": "cornmeal",
+      "label_zh": "玉米面/玉米粒",
+      "wiki_en": "Cornmeal",
+      "wiki_zh": "玉米面",
+      "commons_query": "Cornmeal food",
+      "food_count": 5,
+      "sample_ids": [
+        "cornmeal-whole-yellow",
+        "corn-grain-yellow-dry",
+        "cornmeal-whole-white",
+        "corn-flour-blue"
+      ]
+    },
+    {
+      "photo_key": "cornstarch",
+      "label_zh": "玉米淀粉",
+      "wiki_en": "Corn starch",
+      "wiki_zh": "玉米淀粉",
+      "commons_query": "Corn starch food",
+      "food_count": 1,
+      "sample_ids": [
+        "cornstarch"
+      ]
+    },
+    {
+      "photo_key": "cottage-cheese",
+      "label_zh": "茅屋/里科塔奶酪",
+      "wiki_en": "Cottage cheese",
+      "wiki_zh": "茅屋奶酪",
+      "commons_query": "Cottage cheese food",
+      "food_count": 6,
+      "sample_ids": [
+        "cottage-cheese-lowfat-2",
+        "cottage-cheese-full",
+        "ricotta-whole",
+        "cottage-cheese-lowfat-1"
+      ]
+    },
+    {
+      "photo_key": "couscous",
+      "label_zh": "库斯库斯",
+      "wiki_en": "Couscous",
+      "wiki_zh": "库斯库斯",
+      "commons_query": "Couscous food",
+      "food_count": 2,
+      "sample_ids": [
+        "couscous-dry",
+        "couscous-cooked"
+      ]
+    },
+    {
+      "photo_key": "cowpea-leaves",
+      "label_zh": "豇豆叶",
+      "wiki_en": "Cowpea",
+      "wiki_zh": "豇豆苗",
+      "commons_query": "Cowpea food",
+      "food_count": 1,
+      "sample_ids": [
+        "cowpea-leaves-raw"
+      ]
+    },
+    {
+      "photo_key": "crab",
+      "label_zh": "蟹肉",
+      "wiki_en": "Crab",
+      "wiki_zh": "螃蟹",
+      "commons_query": "Crab food",
+      "food_count": 8,
+      "sample_ids": [
+        "crab-snow-raw",
+        "crab-king-raw",
+        "crab-blue-raw",
+        "crab-dungeness-raw"
+      ]
+    },
+    {
+      "photo_key": "cranberry",
+      "label_zh": "蔓越莓",
+      "wiki_en": "Cranberry",
+      "wiki_zh": "蔓越莓",
+      "commons_query": "Cranberry food",
+      "food_count": 2,
+      "sample_ids": [
+        "cranberry-raw",
+        "cranberry-juice-unsweetened"
+      ]
+    },
+    {
+      "photo_key": "cranberry-beans",
+      "label_zh": "红花芸豆",
+      "wiki_en": "Cranberry bean",
+      "wiki_zh": "花芸豆",
+      "commons_query": "Cranberry bean food",
+      "food_count": 2,
+      "sample_ids": [
+        "cranberry-bean-raw",
+        "cranberry-bean-cooked"
+      ]
+    },
+    {
+      "photo_key": "crayfish",
+      "label_zh": "小龙虾",
+      "wiki_en": "Crayfish",
+      "wiki_zh": "小龙虾",
+      "commons_query": "Crayfish food",
+      "food_count": 3,
+      "sample_ids": [
+        "crayfish-wild-raw",
+        "crayfish-raw",
+        "crayfish-cooked"
+      ]
+    },
+    {
+      "photo_key": "cream-cheese",
+      "label_zh": "奶油奶酪",
+      "wiki_en": "Cream cheese",
+      "wiki_zh": "奶油奶酪",
+      "commons_query": "Cream cheese food",
+      "food_count": 1,
+      "sample_ids": [
+        "cream-cheese"
+      ]
+    },
+    {
+      "photo_key": "crimini-mushroom",
+      "label_zh": "褐色口蘑",
+      "wiki_en": "Agaricus bisporus",
+      "wiki_zh": "双孢菇",
+      "commons_query": "Agaricus bisporus food",
+      "food_count": 2,
+      "sample_ids": [
+        "crimini-raw",
+        "crimini-uv-raw"
+      ]
+    },
+    {
+      "photo_key": "crucian-carp",
+      "label_zh": "鲫鱼",
+      "wiki_en": "Crucian carp",
+      "wiki_zh": "鲫鱼",
+      "commons_query": "Crucian carp food",
+      "food_count": 2,
+      "sample_ids": [
+        "crucian-carp-raw",
+        "crucian-carp-boiled"
+      ]
+    },
+    {
+      "photo_key": "cucumber",
+      "label_zh": "黄瓜",
+      "wiki_en": "Cucumber",
+      "wiki_zh": "黄瓜",
+      "commons_query": "Cucumber food",
+      "food_count": 2,
+      "sample_ids": [
+        "cucumber-with-peel-raw",
+        "cucumber-peeled-raw"
+      ]
+    },
+    {
+      "photo_key": "cumin-seeds",
+      "label_zh": "孜然/香料籽",
+      "wiki_en": "Cumin",
+      "wiki_zh": "孜然",
+      "commons_query": "Cumin food",
+      "food_count": 4,
+      "sample_ids": [
+        "cumin-seed",
+        "dill-seed",
+        "fenugreek-seed",
+        "caraway-seed"
+      ]
+    },
+    {
+      "photo_key": "currant",
+      "label_zh": "黑加仑/醋栗",
+      "wiki_en": "Blackcurrant",
+      "wiki_zh": "黑加仑",
+      "commons_query": "Blackcurrant food",
+      "food_count": 3,
+      "sample_ids": [
+        "blackcurrant-raw",
+        "redcurrant-raw",
+        "currants-dried"
+      ]
+    },
+    {
+      "photo_key": "cuttlefish",
+      "label_zh": "墨鱼/乌贼",
+      "wiki_en": "Cuttlefish",
+      "wiki_zh": "墨鱼",
+      "commons_query": "Cuttlefish food",
+      "food_count": 2,
+      "sample_ids": [
+        "cuttlefish-raw",
+        "cuttlefish-cooked"
+      ]
+    },
+    {
+      "photo_key": "daikon",
+      "label_zh": "白萝卜",
+      "wiki_en": "Daikon",
+      "wiki_zh": "白萝卜",
+      "commons_query": "Daikon food",
+      "food_count": 5,
+      "sample_ids": [
+        "daikon-raw",
+        "daikon-cooked",
+        "daikon-dried",
+        "daikon-peeled-raw"
+      ]
+    },
+    {
+      "photo_key": "daikon-greens",
+      "label_zh": "白萝卜缨",
+      "wiki_en": "Daikon",
+      "wiki_zh": "萝卜",
+      "commons_query": "Daikon food",
+      "food_count": 2,
+      "sample_ids": [
+        "daikon-greens-raw",
+        "daikon-greens-cooked"
+      ]
+    },
+    {
+      "photo_key": "dandelion-greens",
+      "label_zh": "蒲公英叶",
+      "wiki_en": "Taraxacum",
+      "wiki_zh": "蒲公英",
+      "commons_query": "Taraxacum food",
+      "food_count": 2,
+      "sample_ids": [
+        "dandelion-greens-raw",
+        "dandelion-greens-cooked"
+      ]
+    },
+    {
+      "photo_key": "dark-chocolate",
+      "label_zh": "100%纯黑巧",
+      "wiki_en": "Dark chocolate",
+      "wiki_zh": "黑巧克力",
+      "commons_query": "Dark chocolate food",
+      "food_count": 1,
+      "sample_ids": [
+        "dark-chocolate-100"
+      ]
+    },
+    {
+      "photo_key": "dates",
+      "label_zh": "椰枣",
+      "wiki_en": "Date palm",
+      "wiki_zh": "椰枣",
+      "commons_query": "Date palm food",
+      "food_count": 2,
+      "sample_ids": [
+        "dates-medjool-dried",
+        "dates-deglet-dried"
+      ]
+    },
+    {
+      "photo_key": "dragon-fruit",
+      "label_zh": "火龙果",
+      "wiki_en": "Pitaya",
+      "wiki_zh": "火龙果",
+      "commons_query": "Pitaya food",
+      "food_count": 1,
+      "sample_ids": [
+        "dragon-fruit-raw"
+      ]
+    },
+    {
+      "photo_key": "dried-apple",
+      "label_zh": "苹果干",
+      "wiki_en": "Dried fruit",
+      "wiki_zh": "苹果干",
+      "commons_query": "Dried fruit food",
+      "food_count": 1,
+      "sample_ids": [
+        "apple-dried"
+      ]
+    },
+    {
+      "photo_key": "dried-apricot",
+      "label_zh": "杏干",
+      "wiki_en": "Dried apricot",
+      "wiki_zh": "杏干",
+      "commons_query": "Dried apricot food",
+      "food_count": 1,
+      "sample_ids": [
+        "apricot-dried"
+      ]
+    },
+    {
+      "photo_key": "dried-banana",
+      "label_zh": "香蕉干",
+      "wiki_en": "Banana chip",
+      "wiki_zh": "香蕉干",
+      "commons_query": "Banana chip food",
+      "food_count": 1,
+      "sample_ids": [
+        "banana-dried"
+      ]
+    },
+    {
+      "photo_key": "dried-chili",
+      "label_zh": "干辣椒",
+      "wiki_en": "Chili pepper",
+      "wiki_zh": "干辣椒",
+      "commons_query": "Chili pepper food",
+      "food_count": 2,
+      "sample_ids": [
+        "chili-dried",
+        "pepper-ancho-dried"
+      ]
+    },
+    {
+      "photo_key": "dried-fig",
+      "label_zh": "无花果干",
+      "wiki_en": "Fig",
+      "wiki_zh": "无花果干",
+      "commons_query": "Fig food",
+      "food_count": 1,
+      "sample_ids": [
+        "figs-dried"
+      ]
+    },
+    {
+      "photo_key": "dried-jujube",
+      "label_zh": "红枣",
+      "wiki_en": "Jujube",
+      "wiki_zh": "红枣",
+      "commons_query": "Jujube food",
+      "food_count": 1,
+      "sample_ids": [
+        "jujube-dried"
+      ]
+    },
+    {
+      "photo_key": "dried-persimmon",
+      "label_zh": "柿饼",
+      "wiki_en": "Persimmon",
+      "wiki_zh": "柿饼",
+      "commons_query": "Persimmon food",
+      "food_count": 2,
+      "sample_ids": [
+        "persimmon-dried",
+        "persimmon-dried-mext"
+      ]
+    },
+    {
+      "photo_key": "dried-shrimp",
+      "label_zh": "干虾皮/樱花虾",
+      "wiki_en": "Dried shrimp",
+      "wiki_zh": "虾皮",
+      "commons_query": "Dried shrimp food",
+      "food_count": 1,
+      "sample_ids": [
+        "sakura-shrimp-dried"
+      ]
+    },
+    {
+      "photo_key": "dried-tofu",
+      "label_zh": "老豆干",
+      "wiki_en": "Dougan",
+      "wiki_zh": "豆干",
+      "commons_query": "Dougan food",
+      "food_count": 1,
+      "sample_ids": [
+        "tofu-hard-nigari"
+      ]
+    },
+    {
+      "photo_key": "dry-yeast",
+      "label_zh": "活性干酵母",
+      "wiki_en": "Baker's yeast",
+      "wiki_zh": "酵母",
+      "commons_query": "Baker's yeast food",
+      "food_count": 1,
+      "sample_ids": [
+        "bakers-yeast-dry"
+      ]
+    },
+    {
+      "photo_key": "duck-egg",
+      "label_zh": "鸭蛋",
+      "wiki_en": "Duck egg",
+      "wiki_zh": "鸭蛋",
+      "commons_query": "Duck egg food",
+      "food_count": 1,
+      "sample_ids": [
+        "egg-duck-raw"
+      ]
+    },
+    {
+      "photo_key": "duck-meat",
+      "label_zh": "鸭肉",
+      "wiki_en": "Duck as food",
+      "wiki_zh": "鸭肉",
+      "commons_query": "Duck as food food",
+      "food_count": 3,
+      "sample_ids": [
+        "duck-meat-raw",
+        "duck-skin-raw",
+        "duck-roasted-lean"
+      ]
+    },
+    {
+      "photo_key": "durian",
+      "label_zh": "榴莲",
+      "wiki_en": "Durian",
+      "wiki_zh": "榴莲",
+      "commons_query": "Durian food",
+      "food_count": 1,
+      "sample_ids": [
+        "durian-raw"
+      ]
+    },
+    {
+      "photo_key": "edamame",
+      "label_zh": "毛豆仁",
+      "wiki_en": "Edamame",
+      "wiki_zh": "毛豆",
+      "commons_query": "Edamame food",
+      "food_count": 2,
+      "sample_ids": [
+        "edamame-raw",
+        "edamame-cooked"
+      ]
+    },
+    {
+      "photo_key": "eel",
+      "label_zh": "鳗鱼",
+      "wiki_en": "Unagi",
+      "wiki_zh": "鳗鱼",
+      "commons_query": "Unagi food",
+      "food_count": 5,
+      "sample_ids": [
+        "eel-raw",
+        "eel-cooked",
+        "conger-eel-raw",
+        "conger-eel-steamed"
+      ]
+    },
+    {
+      "photo_key": "egg-powder",
+      "label_zh": "全蛋粉",
+      "wiki_en": "Powdered eggs",
+      "wiki_zh": "蛋粉",
+      "commons_query": "Powdered eggs food",
+      "food_count": 1,
+      "sample_ids": [
+        "egg-whole-dried"
+      ]
+    },
+    {
+      "photo_key": "egg-white",
+      "label_zh": "鸡蛋白",
+      "wiki_en": "Egg white",
+      "wiki_zh": "蛋清",
+      "commons_query": "Egg white food",
+      "food_count": 3,
+      "sample_ids": [
+        "egg-white-raw",
+        "egg-white-dried",
+        "egg-white-boiled-mext"
+      ]
+    },
+    {
+      "photo_key": "egg-yolk",
+      "label_zh": "鸡蛋黄",
+      "wiki_en": "Yolk",
+      "wiki_zh": "蛋黄",
+      "commons_query": "Yolk food",
+      "food_count": 3,
+      "sample_ids": [
+        "egg-yolk-raw",
+        "egg-yolk-dried",
+        "egg-yolk-boiled-mext"
+      ]
+    },
+    {
+      "photo_key": "eggplant",
+      "label_zh": "茄子",
+      "wiki_en": "Eggplant",
+      "wiki_zh": "茄子",
+      "commons_query": "Eggplant food",
+      "food_count": 3,
+      "sample_ids": [
+        "eggplant-raw",
+        "eggplant-cooked",
+        "eggplant-jp-raw"
+      ]
+    },
+    {
+      "photo_key": "elderberry",
+      "label_zh": "接骨木莓",
+      "wiki_en": "Sambucus",
+      "wiki_zh": "接骨木",
+      "commons_query": "Sambucus food",
+      "food_count": 1,
+      "sample_ids": [
+        "elderberry-raw"
+      ]
+    },
+    {
+      "photo_key": "endive",
+      "label_zh": "苦菊/菊苣",
+      "wiki_en": "Endive",
+      "wiki_zh": "苦菊",
+      "commons_query": "Endive food",
+      "food_count": 3,
+      "sample_ids": [
+        "endive-raw",
+        "chicory-greens-raw",
+        "witloof-chicory-raw"
+      ]
+    },
+    {
+      "photo_key": "enoki-mushroom",
+      "label_zh": "金针菇",
+      "wiki_en": "Enokitake",
+      "wiki_zh": "金针菇",
+      "commons_query": "Enokitake food",
+      "food_count": 2,
+      "sample_ids": [
+        "enoki-raw",
+        "enoki-cooked-mext"
+      ]
+    },
+    {
+      "photo_key": "fava-beans",
+      "label_zh": "蚕豆",
+      "wiki_en": "Vicia faba",
+      "wiki_zh": "蚕豆",
+      "commons_query": "Vicia faba food",
+      "food_count": 2,
+      "sample_ids": [
+        "fava-bean-raw",
+        "fava-bean-cooked"
+      ]
+    },
+    {
+      "photo_key": "feijoa",
+      "label_zh": "斐济果",
+      "wiki_en": "Feijoa sellowiana",
+      "wiki_zh": "斐济果",
+      "commons_query": "Feijoa sellowiana food",
+      "food_count": 1,
+      "sample_ids": [
+        "feijoa-raw"
+      ]
+    },
+    {
+      "photo_key": "fennel-bulb",
+      "label_zh": "茴香球茎",
+      "wiki_en": "Fennel",
+      "wiki_zh": "茴香",
+      "commons_query": "Fennel food",
+      "food_count": 1,
+      "sample_ids": [
+        "fennel-bulb-raw"
+      ]
+    },
+    {
+      "photo_key": "fennel-seeds",
+      "label_zh": "小茴香籽",
+      "wiki_en": "Fennel",
+      "wiki_zh": "小茴香",
+      "commons_query": "Fennel food",
+      "food_count": 1,
+      "sample_ids": [
+        "fennel-seed"
+      ]
+    },
+    {
+      "photo_key": "fermented-tofu",
+      "label_zh": "腐乳",
+      "wiki_en": "Fermented bean curd",
+      "wiki_zh": "腐乳",
+      "commons_query": "Fermented bean curd food",
+      "food_count": 2,
+      "sample_ids": [
+        "fuyu-fermented-tofu",
+        "tofu-fermented-mext"
+      ]
+    },
+    {
+      "photo_key": "fern-fiddlehead",
+      "label_zh": "蕨菜",
+      "wiki_en": "Fiddlehead",
+      "wiki_zh": "蕨菜",
+      "commons_query": "Fiddlehead food",
+      "food_count": 4,
+      "sample_ids": [
+        "fiddlehead-ferns-raw",
+        "bracken-fern-raw",
+        "bracken-fern-cooked",
+        "royal-fern-raw"
+      ]
+    },
+    {
+      "photo_key": "feta-cheese",
+      "label_zh": "菲达白奶酪",
+      "wiki_en": "Feta",
+      "wiki_zh": "菲达奶酪",
+      "commons_query": "Feta food",
+      "food_count": 2,
+      "sample_ids": [
+        "feta",
+        "cheese-queso-fresco"
+      ]
+    },
+    {
+      "photo_key": "fig",
+      "label_zh": "鲜无花果",
+      "wiki_en": "Fig",
+      "wiki_zh": "无花果",
+      "commons_query": "Fig food",
+      "food_count": 1,
+      "sample_ids": [
+        "fig-raw"
+      ]
+    },
+    {
+      "photo_key": "firm-tofu",
+      "label_zh": "北豆腐/老豆腐",
+      "wiki_en": "Tofu",
+      "wiki_zh": "豆腐",
+      "commons_query": "Tofu food",
+      "food_count": 3,
+      "sample_ids": [
+        "tofu-firm",
+        "tofu-extra-firm",
+        "tofu-regular-raw"
+      ]
+    },
+    {
+      "photo_key": "fish-oil",
+      "label_zh": "鱼油/鱼肝油",
+      "wiki_en": "Cod liver oil",
+      "wiki_zh": "鱼油",
+      "commons_query": "Cod liver oil food",
+      "food_count": 4,
+      "sample_ids": [
+        "fish-oil-cod-liver",
+        "fish-oil-salmon",
+        "fish-oil-sardine",
+        "fish-oil-herring"
+      ]
+    },
+    {
+      "photo_key": "fish-roe",
+      "label_zh": "鱼籽",
+      "wiki_en": "Roe",
+      "wiki_zh": "鱼籽",
+      "commons_query": "Roe food",
+      "food_count": 4,
+      "sample_ids": [
+        "fish-roe-raw",
+        "fish-roe-cooked",
+        "caviar-granular",
+        "salmon-roe-sujiko"
+      ]
+    },
+    {
+      "photo_key": "flaxseed-oil",
+      "label_zh": "亚麻籽油",
+      "wiki_en": "Linseed oil",
+      "wiki_zh": "亚麻籽油",
+      "commons_query": "Linseed oil food",
+      "food_count": 1,
+      "sample_ids": [
+        "oil-flaxseed"
+      ]
+    },
+    {
+      "photo_key": "flaxseeds",
+      "label_zh": "亚麻籽",
+      "wiki_en": "Flax",
+      "wiki_zh": "亚麻籽",
+      "commons_query": "Flax food",
+      "food_count": 2,
+      "sample_ids": [
+        "flaxseed-whole",
+        "flaxseed-ground"
+      ]
+    },
+    {
+      "photo_key": "fresh-cowpeas",
+      "label_zh": "鲜眉豆",
+      "wiki_en": "Cowpea",
+      "wiki_zh": "豇豆",
+      "commons_query": "Cowpea food",
+      "food_count": 2,
+      "sample_ids": [
+        "cowpea-immature-raw",
+        "cowpea-immature-cooked"
+      ]
+    },
+    {
+      "photo_key": "fresh-fava-beans",
+      "label_zh": "鲜蚕豆",
+      "wiki_en": "Vicia faba",
+      "wiki_zh": "蚕豆",
+      "commons_query": "Vicia faba food",
+      "food_count": 3,
+      "sample_ids": [
+        "broadbeans-fresh-raw",
+        "broadbeans-fresh-cooked",
+        "fava-green-raw-mext"
+      ]
+    },
+    {
+      "photo_key": "fresh-herbs",
+      "label_zh": "香草/罗勒/百里香",
+      "wiki_en": "Basil",
+      "wiki_zh": "香草",
+      "commons_query": "Basil food",
+      "food_count": 15,
+      "sample_ids": [
+        "basil-fresh",
+        "basil-dried",
+        "oregano-dried",
+        "thyme-fresh"
+      ]
+    },
+    {
+      "photo_key": "fresh-hyacinth-beans",
+      "label_zh": "鲜扁豆仁",
+      "wiki_en": "Lablab",
+      "wiki_zh": "扁豆",
+      "commons_query": "Lablab food",
+      "food_count": 1,
+      "sample_ids": [
+        "hyacinth-beans-fresh-raw"
+      ]
+    },
+    {
+      "photo_key": "fresh-jujube",
+      "label_zh": "冬枣/鲜枣",
+      "wiki_en": "Jujube",
+      "wiki_zh": "冬枣",
+      "commons_query": "Jujube food",
+      "food_count": 1,
+      "sample_ids": [
+        "jujube-raw"
+      ]
+    },
+    {
+      "photo_key": "fresh-lima-beans",
+      "label_zh": "鲜利马豆",
+      "wiki_en": "Lima bean",
+      "wiki_zh": "利马豆",
+      "commons_query": "Lima bean food",
+      "food_count": 2,
+      "sample_ids": [
+        "lima-beans-fresh-raw",
+        "lima-beans-fresh-cooked"
+      ]
+    },
+    {
+      "photo_key": "fresh-winged-beans",
+      "label_zh": "四棱豆",
+      "wiki_en": "Winged bean",
+      "wiki_zh": "四棱豆",
+      "commons_query": "Winged bean food",
+      "food_count": 1,
+      "sample_ids": [
+        "winged-bean-fresh-raw"
+      ]
+    },
+    {
+      "photo_key": "frog-legs",
+      "label_zh": "牛蛙",
+      "wiki_en": "Frog legs",
+      "wiki_zh": "牛蛙",
+      "commons_query": "Frog legs food",
+      "food_count": 1,
+      "sample_ids": [
+        "frog-legs-raw"
+      ]
+    },
+    {
+      "photo_key": "frozen-tofu",
+      "label_zh": "冻豆腐",
+      "wiki_en": "Koyadofu",
+      "wiki_zh": "冻豆腐",
+      "commons_query": "Koyadofu food",
+      "food_count": 2,
+      "sample_ids": [
+        "tofu-dried-frozen",
+        "koyadofu-boiled"
+      ]
+    },
+    {
+      "photo_key": "fuzhu-yuba",
+      "label_zh": "干腐竹",
+      "wiki_en": "Tofu skin",
+      "wiki_zh": "腐竹",
+      "commons_query": "Tofu skin food",
+      "food_count": 2,
+      "sample_ids": [
+        "fuzhu-yuba-dried",
+        "fuzhu-yuba-rehydrated"
+      ]
+    },
+    {
+      "photo_key": "game-red-meat",
+      "label_zh": "鹿肉/野牛/红肉",
+      "wiki_en": "Red meat",
+      "wiki_zh": "红肉",
+      "commons_query": "Red meat food",
+      "food_count": 15,
+      "sample_ids": [
+        "veal-loin-raw",
+        "veal-leg-raw",
+        "bison-raw",
+        "bison-ground-raw"
+      ]
+    },
+    {
+      "photo_key": "garden-cress",
+      "label_zh": "水芥/独行菜",
+      "wiki_en": "Garden Cress",
+      "wiki_zh": "水芥/独行菜",
+      "commons_query": "Garden Cress food",
+      "food_count": 1,
+      "sample_ids": [
+        "garden-cress-raw"
+      ]
+    },
+    {
+      "photo_key": "garland-chrysanthemum",
+      "label_zh": "茼蒿",
+      "wiki_en": "Glebionis coronaria",
+      "wiki_zh": "茼蒿",
+      "commons_query": "Glebionis coronaria food",
+      "food_count": 5,
+      "sample_ids": [
+        "garland-chrysanthemum-raw",
+        "garland-chrysanthemum-cooked",
+        "chrysanthemum-leaves-raw",
+        "edible-chrysanthemum-raw"
+      ]
+    },
+    {
+      "photo_key": "garlic",
+      "label_zh": "大蒜",
+      "wiki_en": "Garlic",
+      "wiki_zh": "大蒜",
+      "commons_query": "Garlic food",
+      "food_count": 1,
+      "sample_ids": [
+        "garlic-raw"
+      ]
+    },
+    {
+      "photo_key": "garlic-chives",
+      "label_zh": "韭菜/韭黄",
+      "wiki_en": "Allium tuberosum",
+      "wiki_zh": "韭菜",
+      "commons_query": "Allium tuberosum food",
+      "food_count": 4,
+      "sample_ids": [
+        "garlic-chives-raw",
+        "garlic-chives-cooked",
+        "chive-blossoms-raw",
+        "yellow-chives-raw"
+      ]
+    },
+    {
+      "photo_key": "garlic-powder",
+      "label_zh": "纯蒜粉/洋葱粉",
+      "wiki_en": "Garlic powder",
+      "wiki_zh": "蒜粉",
+      "commons_query": "Garlic powder food",
+      "food_count": 2,
+      "sample_ids": [
+        "garlic-powder",
+        "onion-powder"
+      ]
+    },
+    {
+      "photo_key": "garlic-scapes",
+      "label_zh": "蒜苔",
+      "wiki_en": "Garlic",
+      "wiki_zh": "蒜苔",
+      "commons_query": "Garlic food",
+      "food_count": 2,
+      "sample_ids": [
+        "garlic-scapes-raw",
+        "garlic-scapes-cooked"
+      ]
+    },
+    {
+      "photo_key": "ginger",
+      "label_zh": "生姜/姜粉",
+      "wiki_en": "Ginger",
+      "wiki_zh": "生姜",
+      "commons_query": "Ginger food",
+      "food_count": 2,
+      "sample_ids": [
+        "ginger-raw",
+        "ginger-ground"
+      ]
+    },
+    {
+      "photo_key": "ginkgo-nuts",
+      "label_zh": "白果",
+      "wiki_en": "Ginkgo biloba",
+      "wiki_zh": "白果",
+      "commons_query": "Ginkgo biloba food",
+      "food_count": 3,
+      "sample_ids": [
+        "ginkgo-raw",
+        "ginkgo-dried",
+        "ginkgo-boiled-mext"
+      ]
+    },
+    {
+      "photo_key": "glutinous-rice",
+      "label_zh": "糯米",
+      "wiki_en": "Glutinous rice",
+      "wiki_zh": "糯米",
+      "commons_query": "Glutinous rice food",
+      "food_count": 3,
+      "sample_ids": [
+        "rice-glutinous-raw",
+        "rice-glutinous-cooked",
+        "flour-rice-glutinous"
+      ]
+    },
+    {
+      "photo_key": "goji-berries",
+      "label_zh": "枸杞干",
+      "wiki_en": "Goji",
+      "wiki_zh": "枸杞",
+      "commons_query": "Goji food",
+      "food_count": 1,
+      "sample_ids": [
+        "goji-dried"
+      ]
+    },
+    {
+      "photo_key": "gold-kiwi",
+      "label_zh": "金奇异果",
+      "wiki_en": "Kiwifruit",
+      "wiki_zh": "奇异果",
+      "commons_query": "Kiwifruit food",
+      "food_count": 1,
+      "sample_ids": [
+        "kiwi-gold-raw"
+      ]
+    },
+    {
+      "photo_key": "golden-oyster-mushroom",
+      "label_zh": "榆黄蘑",
+      "wiki_en": "Pleurotus citrinopileatus",
+      "wiki_zh": "榆黄蘑",
+      "commons_query": "Pleurotus citrinopileatus food",
+      "food_count": 1,
+      "sample_ids": [
+        "golden-oyster-mushroom-raw"
+      ]
+    },
+    {
+      "photo_key": "goose-egg",
+      "label_zh": "鹅蛋",
+      "wiki_en": "Goose egg",
+      "wiki_zh": "鹅蛋",
+      "commons_query": "Goose egg food",
+      "food_count": 1,
+      "sample_ids": [
+        "egg-goose-raw"
+      ]
+    },
+    {
+      "photo_key": "goose-meat",
+      "label_zh": "鹅肉",
+      "wiki_en": "Goose as food",
+      "wiki_zh": "鹅肉",
+      "commons_query": "Goose as food food",
+      "food_count": 3,
+      "sample_ids": [
+        "goose-meat-raw",
+        "goose-meat-roasted",
+        "goose-roasted-skin"
+      ]
+    },
+    {
+      "photo_key": "grapefruit",
+      "label_zh": "西柚",
+      "wiki_en": "Grapefruit",
+      "wiki_zh": "葡萄柚",
+      "commons_query": "Grapefruit food",
+      "food_count": 2,
+      "sample_ids": [
+        "grapefruit-raw",
+        "grapefruit-white-raw"
+      ]
+    },
+    {
+      "photo_key": "greek-yogurt",
+      "label_zh": "希腊酸奶",
+      "wiki_en": "Strained yogurt",
+      "wiki_zh": "希腊酸奶",
+      "commons_query": "Strained yogurt food",
+      "food_count": 3,
+      "sample_ids": [
+        "yogurt-greek-whole",
+        "yogurt-greek-lowfat",
+        "yogurt-greek-nonfat"
+      ]
+    },
+    {
+      "photo_key": "green-apple",
+      "label_zh": "青苹果",
+      "wiki_en": "Granny Smith",
+      "wiki_zh": "苹果",
+      "commons_query": "Granny Smith food",
+      "food_count": 1,
+      "sample_ids": [
+        "apple-granny-smith-raw"
+      ]
+    },
+    {
+      "photo_key": "green-beans",
+      "label_zh": "四季豆",
+      "wiki_en": "Green bean",
+      "wiki_zh": "四季豆",
+      "commons_query": "Green bean food",
+      "food_count": 4,
+      "sample_ids": [
+        "snap-beans-raw",
+        "snap-beans-cooked",
+        "beans-snap-yellow-raw",
+        "beans-snap-yellow-cooked"
+      ]
+    },
+    {
+      "photo_key": "green-bell-pepper",
+      "label_zh": "青甜椒",
+      "wiki_en": "Bell pepper",
+      "wiki_zh": "青椒",
+      "commons_query": "Bell pepper food",
+      "food_count": 2,
+      "sample_ids": [
+        "bell-pepper-green-raw",
+        "bell-pepper-green-cooked"
+      ]
+    },
+    {
+      "photo_key": "green-cabbage",
+      "label_zh": "圆白菜",
+      "wiki_en": "Cabbage",
+      "wiki_zh": "卷心菜",
+      "commons_query": "Cabbage food",
+      "food_count": 2,
+      "sample_ids": [
+        "cabbage-green-raw",
+        "cabbage-green-cooked"
+      ]
+    },
+    {
+      "photo_key": "green-chili",
+      "label_zh": "青尖椒",
+      "wiki_en": "Jalapeño",
+      "wiki_zh": "辣椒",
+      "commons_query": "Jalapeño food",
+      "food_count": 3,
+      "sample_ids": [
+        "chili-green-raw",
+        "chili-jalapeno-raw",
+        "pepper-serrano-raw"
+      ]
+    },
+    {
+      "photo_key": "green-grape",
+      "label_zh": "青提",
+      "wiki_en": "Grape",
+      "wiki_zh": "葡萄",
+      "commons_query": "Grape food",
+      "food_count": 1,
+      "sample_ids": [
+        "grape-green-raw"
+      ]
+    },
+    {
+      "photo_key": "green-kiwi",
+      "label_zh": "绿心猕猴桃",
+      "wiki_en": "Kiwifruit",
+      "wiki_zh": "猕猴桃",
+      "commons_query": "Kiwifruit food",
+      "food_count": 1,
+      "sample_ids": [
+        "kiwi-green-raw"
+      ]
+    },
+    {
+      "photo_key": "green-lentils",
+      "label_zh": "小扁豆",
+      "wiki_en": "Lentil",
+      "wiki_zh": "小扁豆",
+      "commons_query": "Lentil food",
+      "food_count": 2,
+      "sample_ids": [
+        "lentils-raw",
+        "lentils-cooked"
+      ]
+    },
+    {
+      "photo_key": "green-onion",
+      "label_zh": "大葱",
+      "wiki_en": "Allium fistulosum",
+      "wiki_zh": "大葱",
+      "commons_query": "Allium fistulosum food",
+      "food_count": 1,
+      "sample_ids": [
+        "onion-welsh-raw"
+      ]
+    },
+    {
+      "photo_key": "green-peas",
+      "label_zh": "鲜豌豆",
+      "wiki_en": "Pea",
+      "wiki_zh": "豌豆",
+      "commons_query": "Pea food",
+      "food_count": 2,
+      "sample_ids": [
+        "green-peas-raw",
+        "green-peas-cooked"
+      ]
+    },
+    {
+      "photo_key": "green-tea-brewed",
+      "label_zh": "绿茶茶汤",
+      "wiki_en": "Green tea",
+      "wiki_zh": "绿茶",
+      "commons_query": "Green tea food",
+      "food_count": 1,
+      "sample_ids": [
+        "green-tea-brewed"
+      ]
+    },
+    {
+      "photo_key": "green-tea-leaves",
+      "label_zh": "绿茶干叶",
+      "wiki_en": "Green tea",
+      "wiki_zh": "绿茶",
+      "commons_query": "Green tea food",
+      "food_count": 2,
+      "sample_ids": [
+        "gyokuro-tea-leaves",
+        "sencha-tea-leaves"
+      ]
+    },
+    {
+      "photo_key": "green-tomato",
+      "label_zh": "青番茄",
+      "wiki_en": "Tomato",
+      "wiki_zh": "青番茄",
+      "commons_query": "Tomato food",
+      "food_count": 1,
+      "sample_ids": [
+        "tomato-green-raw"
+      ]
+    },
+    {
+      "photo_key": "grilled-tofu",
+      "label_zh": "烤豆腐",
+      "wiki_en": "Tofu",
+      "wiki_zh": "烤豆腐",
+      "commons_query": "Tofu food",
+      "food_count": 1,
+      "sample_ids": [
+        "yaki-tofu-grilled"
+      ]
+    },
+    {
+      "photo_key": "ground-beef",
+      "label_zh": "牛肉馅",
+      "wiki_en": "Ground beef",
+      "wiki_zh": "牛肉末",
+      "commons_query": "Ground beef food",
+      "food_count": 5,
+      "sample_ids": [
+        "beef-ground-95-raw",
+        "beef-ground-93-raw",
+        "beef-ground-90-raw",
+        "beef-ground-80-raw"
+      ]
+    },
+    {
+      "photo_key": "ground-lamb",
+      "label_zh": "羊肉馅",
+      "wiki_en": "Lamb and mutton",
+      "wiki_zh": "羊肉末",
+      "commons_query": "Lamb and mutton food",
+      "food_count": 1,
+      "sample_ids": [
+        "lamb-ground-raw"
+      ]
+    },
+    {
+      "photo_key": "ground-pork",
+      "label_zh": "猪肉馅",
+      "wiki_en": "Pork",
+      "wiki_zh": "肉末",
+      "commons_query": "Pork food",
+      "food_count": 1,
+      "sample_ids": [
+        "pork-ground-raw"
+      ]
+    },
+    {
+      "photo_key": "grouper",
+      "label_zh": "石斑鱼",
+      "wiki_en": "Grouper",
+      "wiki_zh": "石斑鱼",
+      "commons_query": "Grouper food",
+      "food_count": 2,
+      "sample_ids": [
+        "grouper-raw",
+        "grouper-cooked"
+      ]
+    },
+    {
+      "photo_key": "guava",
+      "label_zh": "番石榴",
+      "wiki_en": "Guava",
+      "wiki_zh": "番石榴",
+      "commons_query": "Guava food",
+      "food_count": 2,
+      "sample_ids": [
+        "guava-raw",
+        "guava-strawberry-raw"
+      ]
+    },
+    {
+      "photo_key": "hairtail-fish",
+      "label_zh": "带鱼",
+      "wiki_en": "Largehead hairtail",
+      "wiki_zh": "带鱼",
+      "commons_query": "Largehead hairtail food",
+      "food_count": 1,
+      "sample_ids": [
+        "hairtail-raw"
+      ]
+    },
+    {
+      "photo_key": "halibut",
+      "label_zh": "比目鱼/多宝鱼",
+      "wiki_en": "Halibut",
+      "wiki_zh": "比目鱼",
+      "commons_query": "Halibut food",
+      "food_count": 9,
+      "sample_ids": [
+        "halibut-raw",
+        "halibut-cooked",
+        "flatfish-raw",
+        "turbot-raw"
+      ]
+    },
+    {
+      "photo_key": "hazelnuts",
+      "label_zh": "榛子仁",
+      "wiki_en": "Hazelnut",
+      "wiki_zh": "榛子",
+      "commons_query": "Hazelnut food",
+      "food_count": 2,
+      "sample_ids": [
+        "hazelnuts-raw",
+        "hazelnuts-roasted"
+      ]
+    },
+    {
+      "photo_key": "hearts-of-palm",
+      "label_zh": "棕榈芯",
+      "wiki_en": "Heart of palm",
+      "wiki_zh": "棕榈芯",
+      "commons_query": "Heart of palm food",
+      "food_count": 1,
+      "sample_ids": [
+        "hearts-of-palm-raw"
+      ]
+    },
+    {
+      "photo_key": "heavy-cream",
+      "label_zh": "淡奶油/酸奶油",
+      "wiki_en": "Cream",
+      "wiki_zh": "淡奶油",
+      "commons_query": "Cream food",
+      "food_count": 3,
+      "sample_ids": [
+        "cream-heavy",
+        "sour-cream",
+        "cream-half-and-half"
+      ]
+    },
+    {
+      "photo_key": "hemp-seeds",
+      "label_zh": "火麻仁",
+      "wiki_en": "Hemp seed",
+      "wiki_zh": "火麻仁",
+      "commons_query": "Hemp seed food",
+      "food_count": 1,
+      "sample_ids": [
+        "hemp-seed"
+      ]
+    },
+    {
+      "photo_key": "herring",
+      "label_zh": "鲱鱼",
+      "wiki_en": "Herring",
+      "wiki_zh": "鲱鱼",
+      "commons_query": "Herring food",
+      "food_count": 3,
+      "sample_ids": [
+        "herring-atlantic-raw",
+        "herring-pacific-raw",
+        "herring-atlantic-cooked"
+      ]
+    },
+    {
+      "photo_key": "hibiscus-tea",
+      "label_zh": "洛神花茶",
+      "wiki_en": "Hibiscus tea",
+      "wiki_zh": "洛神花茶",
+      "commons_query": "Hibiscus tea food",
+      "food_count": 1,
+      "sample_ids": [
+        "hibiscus-tea-brewed"
+      ]
+    },
+    {
+      "photo_key": "hijiki",
+      "label_zh": "羊栖菜",
+      "wiki_en": "Hijiki",
+      "wiki_zh": "羊栖菜",
+      "commons_query": "Hijiki food",
+      "food_count": 2,
+      "sample_ids": [
+        "hijiki-dried",
+        "hijiki-boiled"
+      ]
+    },
+    {
+      "photo_key": "hojicha-brewed",
+      "label_zh": "焙茶茶汤",
+      "wiki_en": "Hojicha",
+      "wiki_zh": "焙茶",
+      "commons_query": "Hojicha food",
+      "food_count": 1,
+      "sample_ids": [
+        "hojicha-tea-brewed"
+      ]
+    },
+    {
+      "photo_key": "hojicha-leaves",
+      "label_zh": "焙茶干叶",
+      "wiki_en": "Hojicha",
+      "wiki_zh": "焙茶",
+      "commons_query": "Hojicha food",
+      "food_count": 1,
+      "sample_ids": [
+        "hojicha-tea-leaves"
+      ]
+    },
+    {
+      "photo_key": "honey",
+      "label_zh": "天然蜂蜜",
+      "wiki_en": "Honey",
+      "wiki_zh": "蜂蜜",
+      "commons_query": "Honey food",
+      "food_count": 1,
+      "sample_ids": [
+        "honey-pure"
+      ]
+    },
+    {
+      "photo_key": "honeydew",
+      "label_zh": "白兰瓜/蜜瓜",
+      "wiki_en": "Honeydew (melon)",
+      "wiki_zh": "甜瓜",
+      "commons_query": "Honeydew (melon) food",
+      "food_count": 2,
+      "sample_ids": [
+        "honeydew-raw",
+        "casaba-melon-raw"
+      ]
+    },
+    {
+      "photo_key": "horse-mackerel",
+      "label_zh": "竹荚鱼",
+      "wiki_en": "Japanese jack mackerel",
+      "wiki_zh": "竹荚鱼",
+      "commons_query": "Japanese jack mackerel food",
+      "food_count": 2,
+      "sample_ids": [
+        "horse-mackerel-raw",
+        "horse-mackerel-grilled"
+      ]
+    },
+    {
+      "photo_key": "hyacinth-beans",
+      "label_zh": "白扁豆",
+      "wiki_en": "Lablab",
+      "wiki_zh": "扁豆",
+      "commons_query": "Lablab food",
+      "food_count": 1,
+      "sample_ids": [
+        "hyacinth-bean-cooked"
+      ]
+    },
+    {
+      "photo_key": "iceberg-lettuce",
+      "label_zh": "结球生菜",
+      "wiki_en": "Iceberg lettuce",
+      "wiki_zh": "生菜",
+      "commons_query": "Iceberg lettuce food",
+      "food_count": 1,
+      "sample_ids": [
+        "lettuce-iceberg-raw"
+      ]
+    },
+    {
+      "photo_key": "irish-moss",
+      "label_zh": "爱尔兰海藻",
+      "wiki_en": "Chondrus crispus",
+      "wiki_zh": "角叉菜",
+      "commons_query": "Chondrus crispus food",
+      "food_count": 1,
+      "sample_ids": [
+        "irishmoss-raw"
+      ]
+    },
+    {
+      "photo_key": "jackfruit",
+      "label_zh": "菠萝蜜",
+      "wiki_en": "Jackfruit",
+      "wiki_zh": "菠萝蜜",
+      "commons_query": "Jackfruit food",
+      "food_count": 2,
+      "sample_ids": [
+        "jackfruit-raw",
+        "breadfruit-raw"
+      ]
+    },
+    {
+      "photo_key": "jellyfish",
+      "label_zh": "海蜇皮",
+      "wiki_en": "Jellyfish as food",
+      "wiki_zh": "海蜇",
+      "commons_query": "Jellyfish as food food",
+      "food_count": 1,
+      "sample_ids": [
+        "jellyfish-salted-dried"
+      ]
+    },
+    {
+      "photo_key": "jerusalem-artichoke",
+      "label_zh": "菊芋",
+      "wiki_en": "Jerusalem artichoke",
+      "wiki_zh": "菊芋",
+      "commons_query": "Jerusalem artichoke food",
+      "food_count": 2,
+      "sample_ids": [
+        "jerusalem-artichoke-raw",
+        "jerusalem-artichoke-boiled"
+      ]
+    },
+    {
+      "photo_key": "jicama",
+      "label_zh": "凉薯",
+      "wiki_en": "Pachyrhizus erosus",
+      "wiki_zh": "豆薯",
+      "commons_query": "Pachyrhizus erosus food",
+      "food_count": 2,
+      "sample_ids": [
+        "jicama-raw",
+        "jicama-cooked"
+      ]
+    },
+    {
+      "photo_key": "jobs-tears",
+      "label_zh": "薏米",
+      "wiki_en": "Job's tears",
+      "wiki_zh": "薏米",
+      "commons_query": "Job's tears food",
+      "food_count": 1,
+      "sample_ids": [
+        "jobs-tears-raw"
+      ]
+    },
+    {
+      "photo_key": "jute-leaves",
+      "label_zh": "黄麻叶",
+      "wiki_en": "Mulukhiyah",
+      "wiki_zh": "帝王菜",
+      "commons_query": "Mulukhiyah food",
+      "food_count": 2,
+      "sample_ids": [
+        "jute-potherb-raw",
+        "jute-potherb-cooked"
+      ]
+    },
+    {
+      "photo_key": "kabocha-squash",
+      "label_zh": "贝贝/栗子南瓜",
+      "wiki_en": "Kabocha",
+      "wiki_zh": "贝贝南瓜",
+      "commons_query": "Kabocha food",
+      "food_count": 3,
+      "sample_ids": [
+        "acorn-squash-raw",
+        "kabocha-squash-raw",
+        "kabocha-squash-cooked"
+      ]
+    },
+    {
+      "photo_key": "kale",
+      "label_zh": "羽衣甘蓝",
+      "wiki_en": "Kale",
+      "wiki_zh": "羽衣甘蓝",
+      "commons_query": "Kale food",
+      "food_count": 2,
+      "sample_ids": [
+        "kale-raw",
+        "kale-cooked"
+      ]
+    },
+    {
+      "photo_key": "kidney-beans",
+      "label_zh": "红腰豆",
+      "wiki_en": "Kidney bean",
+      "wiki_zh": "红腰豆",
+      "commons_query": "Kidney bean food",
+      "food_count": 2,
+      "sample_ids": [
+        "kidney-bean-raw",
+        "kidney-bean-cooked"
+      ]
+    },
+    {
+      "photo_key": "kinako-flour",
+      "label_zh": "熟黄豆粉",
+      "wiki_en": "Kinako",
+      "wiki_zh": "熟黄豆粉",
+      "commons_query": "Kinako food",
+      "food_count": 2,
+      "sample_ids": [
+        "kinako-soy-flour-roasted",
+        "kinako-green-soy-flour"
+      ]
+    },
+    {
+      "photo_key": "king-oyster-mushroom",
+      "label_zh": "杏鲍菇",
+      "wiki_en": "Pleurotus eryngii",
+      "wiki_zh": "杏鲍菇",
+      "commons_query": "Pleurotus eryngii food",
+      "food_count": 2,
+      "sample_ids": [
+        "king-oyster-raw",
+        "king-oyster-cooked-mext"
+      ]
+    },
+    {
+      "photo_key": "kohlrabi",
+      "label_zh": "苤蓝",
+      "wiki_en": "Kohlrabi",
+      "wiki_zh": "苤蓝",
+      "commons_query": "Kohlrabi food",
+      "food_count": 2,
+      "sample_ids": [
+        "kohlrabi-raw",
+        "kohlrabi-cooked"
+      ]
+    },
+    {
+      "photo_key": "kombu-kelp",
+      "label_zh": "海带/昆布",
+      "wiki_en": "Kombu",
+      "wiki_zh": "海带",
+      "commons_query": "Kombu food",
+      "food_count": 3,
+      "sample_ids": [
+        "kelp-raw",
+        "kombu-kelp-dried",
+        "kombu-kelp-boiled"
+      ]
+    },
+    {
+      "photo_key": "konjac-block",
+      "label_zh": "魔芋豆腐",
+      "wiki_en": "Konjac",
+      "wiki_zh": "魔芋",
+      "commons_query": "Konjac food",
+      "food_count": 3,
+      "sample_ids": [
+        "konjac-block",
+        "konjac-block-raw-taro",
+        "konjac-dried"
+      ]
+    },
+    {
+      "photo_key": "konjac-noodles",
+      "label_zh": "魔芋丝/魔芋结",
+      "wiki_en": "Shirataki noodles",
+      "wiki_zh": "魔芋丝",
+      "commons_query": "Shirataki noodles food",
+      "food_count": 1,
+      "sample_ids": [
+        "konjac-noodles"
+      ]
+    },
+    {
+      "photo_key": "konjac-powder",
+      "label_zh": "魔芋精粉",
+      "wiki_en": "Konjac",
+      "wiki_zh": "魔芋粉",
+      "commons_query": "Konjac food",
+      "food_count": 1,
+      "sample_ids": [
+        "konjac-powder"
+      ]
+    },
+    {
+      "photo_key": "kudzu-noodles",
+      "label_zh": "葛粉条",
+      "wiki_en": "Kuzukiri",
+      "wiki_zh": "葛粉条",
+      "commons_query": "Kuzukiri food",
+      "food_count": 1,
+      "sample_ids": [
+        "kudzu-noodles-dry"
+      ]
+    },
+    {
+      "photo_key": "kudzu-starch",
+      "label_zh": "葛根粉",
+      "wiki_en": "Kudzu",
+      "wiki_zh": "葛根粉",
+      "commons_query": "Kudzu food",
+      "food_count": 1,
+      "sample_ids": [
+        "kudzu-starch"
+      ]
+    },
+    {
+      "photo_key": "kumquat",
+      "label_zh": "金橘",
+      "wiki_en": "Kumquat",
+      "wiki_zh": "金橘",
+      "commons_query": "Kumquat food",
+      "food_count": 1,
+      "sample_ids": [
+        "kumquat-raw"
+      ]
+    },
+    {
+      "photo_key": "lamb-liver",
+      "label_zh": "羊肝",
+      "wiki_en": "Liver (food)",
+      "wiki_zh": "羊肝",
+      "commons_query": "Liver (food) food",
+      "food_count": 2,
+      "sample_ids": [
+        "lamb-liver-raw",
+        "lamb-liver-braised"
+      ]
+    },
+    {
+      "photo_key": "lamb-meat",
+      "label_zh": "羊肉",
+      "wiki_en": "Lamb and mutton",
+      "wiki_zh": "羊肉",
+      "commons_query": "Lamb and mutton food",
+      "food_count": 9,
+      "sample_ids": [
+        "lamb-loin-raw",
+        "lamb-leg-raw",
+        "lamb-leg-roasted",
+        "lamb-shoulder-raw"
+      ]
+    },
+    {
+      "photo_key": "lambsquarters",
+      "label_zh": "灰灰菜/藜叶",
+      "wiki_en": "Lambsquarters",
+      "wiki_zh": "灰灰菜/藜叶",
+      "commons_query": "Lambsquarters food",
+      "food_count": 1,
+      "sample_ids": [
+        "lambsquarters-raw"
+      ]
+    },
+    {
+      "photo_key": "lard-tallow",
+      "label_zh": "动物油脂",
+      "wiki_en": "Lard",
+      "wiki_zh": "猪油",
+      "commons_query": "Lard food",
+      "food_count": 5,
+      "sample_ids": [
+        "lard",
+        "beef-tallow",
+        "chicken-fat",
+        "goose-fat"
+      ]
+    },
+    {
+      "photo_key": "lean-beef",
+      "label_zh": "牛肉",
+      "wiki_en": "Beef",
+      "wiki_zh": "牛肉",
+      "commons_query": "Beef food",
+      "food_count": 10,
+      "sample_ids": [
+        "beef-flank-raw",
+        "beef-eye-of-round-raw",
+        "beef-top-round-raw",
+        "beef-brisket-raw"
+      ]
+    },
+    {
+      "photo_key": "lean-pork",
+      "label_zh": "猪瘦肉",
+      "wiki_en": "Pork",
+      "wiki_zh": "猪里脊",
+      "commons_query": "Pork food",
+      "food_count": 7,
+      "sample_ids": [
+        "pork-tenderloin-raw",
+        "pork-tenderloin-cooked",
+        "pork-loin-raw",
+        "pork-loin-cooked"
+      ]
+    },
+    {
+      "photo_key": "leeks",
+      "label_zh": "韭葱",
+      "wiki_en": "Leek",
+      "wiki_zh": "韭葱",
+      "commons_query": "Leek food",
+      "food_count": 2,
+      "sample_ids": [
+        "leeks-raw",
+        "leeks-cooked"
+      ]
+    },
+    {
+      "photo_key": "lemon",
+      "label_zh": "柠檬",
+      "wiki_en": "Lemon",
+      "wiki_zh": "柠檬",
+      "commons_query": "Lemon food",
+      "food_count": 3,
+      "sample_ids": [
+        "lemon-raw",
+        "lemon-peel-raw",
+        "lemon-juice-raw"
+      ]
+    },
+    {
+      "photo_key": "lemongrass",
+      "label_zh": "香茅",
+      "wiki_en": "Cymbopogon citratus",
+      "wiki_zh": "香茅",
+      "commons_query": "Cymbopogon citratus food",
+      "food_count": 1,
+      "sample_ids": [
+        "lemongrass-raw"
+      ]
+    },
+    {
+      "photo_key": "lentil-sprouts",
+      "label_zh": "小扁豆芽",
+      "wiki_en": "Lentil",
+      "wiki_zh": "扁豆芽",
+      "commons_query": "Lentil food",
+      "food_count": 1,
+      "sample_ids": [
+        "lentil-sprouts-raw"
+      ]
+    },
+    {
+      "photo_key": "lily-bulb",
+      "label_zh": "鲜百合",
+      "wiki_en": "Lilium",
+      "wiki_zh": "百合",
+      "commons_query": "Lilium food",
+      "food_count": 2,
+      "sample_ids": [
+        "lily-bulb-raw",
+        "lily-bulb-cooked"
+      ]
+    },
+    {
+      "photo_key": "lima-beans",
+      "label_zh": "利马豆",
+      "wiki_en": "Lima bean",
+      "wiki_zh": "利马豆",
+      "commons_query": "Lima bean food",
+      "food_count": 3,
+      "sample_ids": [
+        "lima-bean-raw",
+        "lima-bean-cooked",
+        "baby-lima-bean-cooked"
+      ]
+    },
+    {
+      "photo_key": "lime",
+      "label_zh": "青柠",
+      "wiki_en": "Lime (fruit)",
+      "wiki_zh": "青柠",
+      "commons_query": "Lime (fruit) food",
+      "food_count": 3,
+      "sample_ids": [
+        "lime-raw",
+        "lime-juice-raw",
+        "sudachi-juice-raw"
+      ]
+    },
+    {
+      "photo_key": "lions-mane-mushroom",
+      "label_zh": "猴头菇",
+      "wiki_en": "Hericium erinaceus",
+      "wiki_zh": "猴头菇",
+      "commons_query": "Hericium erinaceus food",
+      "food_count": 1,
+      "sample_ids": [
+        "lions-mane-raw"
+      ]
+    },
+    {
+      "photo_key": "lobster",
+      "label_zh": "龙虾",
+      "wiki_en": "Lobster",
+      "wiki_zh": "龙虾",
+      "commons_query": "Lobster food",
+      "food_count": 4,
+      "sample_ids": [
+        "spiny-lobster-raw",
+        "lobster-raw",
+        "lobster-cooked",
+        "spiny-lobster-cooked"
+      ]
+    },
+    {
+      "photo_key": "longan",
+      "label_zh": "龙眼",
+      "wiki_en": "Longan",
+      "wiki_zh": "龙眼",
+      "commons_query": "Longan food",
+      "food_count": 2,
+      "sample_ids": [
+        "longan-raw",
+        "longan-dried"
+      ]
+    },
+    {
+      "photo_key": "loofah",
+      "label_zh": "丝瓜",
+      "wiki_en": "Luffa",
+      "wiki_zh": "丝瓜",
+      "commons_query": "Luffa food",
+      "food_count": 3,
+      "sample_ids": [
+        "loofah-raw",
+        "loofah-cooked",
+        "loofah-raw-mext"
+      ]
+    },
+    {
+      "photo_key": "loquat",
+      "label_zh": "枇杷",
+      "wiki_en": "Loquat",
+      "wiki_zh": "枇杷",
+      "commons_query": "Loquat food",
+      "food_count": 1,
+      "sample_ids": [
+        "loquat-raw"
+      ]
+    },
+    {
+      "photo_key": "lotus-root",
+      "label_zh": "莲藕",
+      "wiki_en": "Nelumbo nucifera",
+      "wiki_zh": "莲藕",
+      "commons_query": "Nelumbo nucifera food",
+      "food_count": 3,
+      "sample_ids": [
+        "lotus-root-raw",
+        "lotus-root-cooked",
+        "lotus-root-raw-mext"
+      ]
+    },
+    {
+      "photo_key": "lotus-seeds",
+      "label_zh": "莲子",
+      "wiki_en": "Lotus seed",
+      "wiki_zh": "莲子",
+      "commons_query": "Lotus seed food",
+      "food_count": 2,
+      "sample_ids": [
+        "lotus-seeds-raw",
+        "lotus-seeds-dried"
+      ]
+    },
+    {
+      "photo_key": "lupin-beans",
+      "label_zh": "羽扇豆",
+      "wiki_en": "Lupin bean",
+      "wiki_zh": "羽扇豆",
+      "commons_query": "Lupin bean food",
+      "food_count": 1,
+      "sample_ids": [
+        "lupin-cooked"
+      ]
+    },
+    {
+      "photo_key": "lychee",
+      "label_zh": "荔枝",
+      "wiki_en": "Lychee",
+      "wiki_zh": "荔枝",
+      "commons_query": "Lychee food",
+      "food_count": 2,
+      "sample_ids": [
+        "lychee-raw",
+        "lychee-dried"
+      ]
+    },
+    {
+      "photo_key": "macadamia-nuts",
+      "label_zh": "夏威夷果",
+      "wiki_en": "Macadamia",
+      "wiki_zh": "夏威夷果",
+      "commons_query": "Macadamia food",
+      "food_count": 2,
+      "sample_ids": [
+        "macadamia-raw",
+        "macadamia-roasted"
+      ]
+    },
+    {
+      "photo_key": "mackerel",
+      "label_zh": "青花鱼/鲭鱼",
+      "wiki_en": "Mackerel",
+      "wiki_zh": "青花鱼",
+      "commons_query": "Mackerel food",
+      "food_count": 7,
+      "sample_ids": [
+        "mackerel-atlantic-raw",
+        "mackerel-atlantic-cooked",
+        "mackerel-pacific-raw",
+        "mackerel-king-raw"
+      ]
+    },
+    {
+      "photo_key": "maitake-mushroom",
+      "label_zh": "灰树花",
+      "wiki_en": "Grifola frondosa",
+      "wiki_zh": "灰树花",
+      "commons_query": "Grifola frondosa food",
+      "food_count": 2,
+      "sample_ids": [
+        "maitake-raw",
+        "maitake-dried"
+      ]
+    },
+    {
+      "photo_key": "malabar-spinach",
+      "label_zh": "木耳菜",
+      "wiki_en": "Basella alba",
+      "wiki_zh": "落葵",
+      "commons_query": "Basella alba food",
+      "food_count": 2,
+      "sample_ids": [
+        "basella-raw",
+        "basella-cooked-mext"
+      ]
+    },
+    {
+      "photo_key": "mandarin-orange",
+      "label_zh": "橘子/柑橘",
+      "wiki_en": "Mandarin orange",
+      "wiki_zh": "橘子",
+      "commons_query": "Mandarin orange food",
+      "food_count": 4,
+      "sample_ids": [
+        "tangerine-raw",
+        "clementine-raw",
+        "ponkan-mandarin-raw",
+        "iyokan-citrus-raw"
+      ]
+    },
+    {
+      "photo_key": "mango",
+      "label_zh": "芒果",
+      "wiki_en": "Mango",
+      "wiki_zh": "芒果",
+      "commons_query": "Mango food",
+      "food_count": 1,
+      "sample_ids": [
+        "mango-raw"
+      ]
+    },
+    {
+      "photo_key": "mangosteen",
+      "label_zh": "山竹",
+      "wiki_en": "Mangosteen",
+      "wiki_zh": "山竹",
+      "commons_query": "Mangosteen food",
+      "food_count": 1,
+      "sample_ids": [
+        "mangosteen-raw"
+      ]
+    },
+    {
+      "photo_key": "mantis-shrimp",
+      "label_zh": "皮皮虾",
+      "wiki_en": "Mantis shrimp",
+      "wiki_zh": "皮皮虾",
+      "commons_query": "Mantis shrimp food",
+      "food_count": 1,
+      "sample_ids": [
+        "mantis-shrimp-boiled"
+      ]
+    },
+    {
+      "photo_key": "maple-syrup",
+      "label_zh": "纯枫糖浆",
+      "wiki_en": "Maple syrup",
+      "wiki_zh": "枫糖浆",
+      "commons_query": "Maple syrup food",
+      "food_count": 1,
+      "sample_ids": [
+        "maple-syrup-pure"
+      ]
+    },
+    {
+      "photo_key": "matcha-powder",
+      "label_zh": "抹茶粉",
+      "wiki_en": "Matcha",
+      "wiki_zh": "抹茶",
+      "commons_query": "Matcha food",
+      "food_count": 1,
+      "sample_ids": [
+        "matcha-powder"
+      ]
+    },
+    {
+      "photo_key": "matsutake",
+      "label_zh": "松茸",
+      "wiki_en": "Matsutake",
+      "wiki_zh": "松茸",
+      "commons_query": "Matsutake food",
+      "food_count": 1,
+      "sample_ids": [
+        "matsutake-raw"
+      ]
+    },
+    {
+      "photo_key": "milk",
+      "label_zh": "纯牛奶",
+      "wiki_en": "Milk",
+      "wiki_zh": "牛奶",
+      "commons_query": "Milk food",
+      "food_count": 8,
+      "sample_ids": [
+        "milk-whole",
+        "milk-reduced-2pct",
+        "milk-lowfat-1pct",
+        "milk-skim"
+      ]
+    },
+    {
+      "photo_key": "milk-powder",
+      "label_zh": "纯奶粉",
+      "wiki_en": "Powdered milk",
+      "wiki_zh": "奶粉",
+      "commons_query": "Powdered milk food",
+      "food_count": 2,
+      "sample_ids": [
+        "milk-whole-dry",
+        "milk-nonfat-dry"
+      ]
+    },
+    {
+      "photo_key": "millet",
+      "label_zh": "小米/黄米",
+      "wiki_en": "Millet",
+      "wiki_zh": "小米",
+      "commons_query": "Millet food",
+      "food_count": 8,
+      "sample_ids": [
+        "millet-raw",
+        "millet-cooked",
+        "fonio-raw",
+        "teff-raw"
+      ]
+    },
+    {
+      "photo_key": "mint-leaves",
+      "label_zh": "薄荷叶",
+      "wiki_en": "Mint",
+      "wiki_zh": "薄荷",
+      "commons_query": "Mint food",
+      "food_count": 3,
+      "sample_ids": [
+        "peppermint-fresh",
+        "spearmint-fresh",
+        "spearmint-dried"
+      ]
+    },
+    {
+      "photo_key": "miso",
+      "label_zh": "味噌",
+      "wiki_en": "Miso",
+      "wiki_zh": "味噌",
+      "commons_query": "Miso food",
+      "food_count": 1,
+      "sample_ids": [
+        "miso"
+      ]
+    },
+    {
+      "photo_key": "mixed-seeds",
+      "label_zh": "坚果种子",
+      "wiki_en": "Nut (fruit)",
+      "wiki_zh": "坚果",
+      "commons_query": "Nut (fruit) food",
+      "food_count": 4,
+      "sample_ids": [
+        "acorns-dried",
+        "poppy-seed",
+        "beechnuts-dried",
+        "safflower-seed-dried"
+      ]
+    },
+    {
+      "photo_key": "mizuna",
+      "label_zh": "水菜",
+      "wiki_en": "Mizuna",
+      "wiki_zh": "水菜",
+      "commons_query": "Mizuna food",
+      "food_count": 2,
+      "sample_ids": [
+        "mizuna-raw",
+        "mizuna-cooked"
+      ]
+    },
+    {
+      "photo_key": "molasses",
+      "label_zh": "黑糖蜜",
+      "wiki_en": "Molasses",
+      "wiki_zh": "糖蜜",
+      "commons_query": "Molasses food",
+      "food_count": 1,
+      "sample_ids": [
+        "molasses-pure"
+      ]
+    },
+    {
+      "photo_key": "monkfish",
+      "label_zh": "安康鱼",
+      "wiki_en": "Monkfish",
+      "wiki_zh": "安康鱼",
+      "commons_query": "Monkfish food",
+      "food_count": 2,
+      "sample_ids": [
+        "monkfish-raw",
+        "monkfish-cooked"
+      ]
+    },
+    {
+      "photo_key": "morel-mushroom",
+      "label_zh": "羊肚菌",
+      "wiki_en": "Morchella",
+      "wiki_zh": "羊肚菌",
+      "commons_query": "Morchella food",
+      "food_count": 1,
+      "sample_ids": [
+        "morel-raw"
+      ]
+    },
+    {
+      "photo_key": "moringa",
+      "label_zh": "辣木叶/荚",
+      "wiki_en": "Moringa oleifera",
+      "wiki_zh": "辣木",
+      "commons_query": "Moringa oleifera food",
+      "food_count": 3,
+      "sample_ids": [
+        "moringa-leaves-raw",
+        "moringa-leaves-cooked",
+        "moringa-pods-raw"
+      ]
+    },
+    {
+      "photo_key": "moth-beans",
+      "label_zh": "蛾豆",
+      "wiki_en": "Vigna aconitifolia",
+      "wiki_zh": "蛾豆",
+      "commons_query": "Vigna aconitifolia food",
+      "food_count": 1,
+      "sample_ids": [
+        "mothbean-cooked"
+      ]
+    },
+    {
+      "photo_key": "mozuku",
+      "label_zh": "海蕴",
+      "wiki_en": "Mozuku",
+      "wiki_zh": "海蕴",
+      "commons_query": "Mozuku food",
+      "food_count": 1,
+      "sample_ids": [
+        "mozuku-seaweed"
+      ]
+    },
+    {
+      "photo_key": "mozzarella",
+      "label_zh": "马苏里拉奶酪",
+      "wiki_en": "Mozzarella",
+      "wiki_zh": "马苏里拉",
+      "commons_query": "Mozzarella food",
+      "food_count": 2,
+      "sample_ids": [
+        "mozzarella-part-skim",
+        "mozzarella-whole"
+      ]
+    },
+    {
+      "photo_key": "mugwort",
+      "label_zh": "艾草",
+      "wiki_en": "Artemisia argyi",
+      "wiki_zh": "艾草",
+      "commons_query": "Artemisia argyi food",
+      "food_count": 1,
+      "sample_ids": [
+        "mugwort-raw"
+      ]
+    },
+    {
+      "photo_key": "mulberry",
+      "label_zh": "桑葚",
+      "wiki_en": "Mulberry",
+      "wiki_zh": "桑葚",
+      "commons_query": "Mulberry food",
+      "food_count": 1,
+      "sample_ids": [
+        "mulberry-raw"
+      ]
+    },
+    {
+      "photo_key": "mullet",
+      "label_zh": "鲻鱼/乌头鱼",
+      "wiki_en": "Flathead grey mullet",
+      "wiki_zh": "鲻鱼",
+      "commons_query": "Flathead grey mullet food",
+      "food_count": 2,
+      "sample_ids": [
+        "mullet-raw",
+        "mullet-cooked"
+      ]
+    },
+    {
+      "photo_key": "mung-bean-sprouts",
+      "label_zh": "绿豆芽",
+      "wiki_en": "Mung bean sprout",
+      "wiki_zh": "绿豆芽",
+      "commons_query": "Mung bean sprout food",
+      "food_count": 2,
+      "sample_ids": [
+        "mung-bean-sprouts-raw",
+        "mung-bean-sprouts-cooked"
+      ]
+    },
+    {
+      "photo_key": "mung-beans",
+      "label_zh": "绿豆",
+      "wiki_en": "Mung bean",
+      "wiki_zh": "绿豆",
+      "commons_query": "Mung bean food",
+      "food_count": 2,
+      "sample_ids": [
+        "mung-bean-raw",
+        "mung-bean-cooked"
+      ]
+    },
+    {
+      "photo_key": "mung-glass-noodles",
+      "label_zh": "绿豆粉丝",
+      "wiki_en": "Cellophane noodles",
+      "wiki_zh": "粉丝",
+      "commons_query": "Cellophane noodles food",
+      "food_count": 2,
+      "sample_ids": [
+        "glass-noodles-dry",
+        "soy-vermicelli-dry"
+      ]
+    },
+    {
+      "photo_key": "mussel",
+      "label_zh": "贻贝/青口贝",
+      "wiki_en": "Mussel",
+      "wiki_zh": "贻贝",
+      "commons_query": "Mussel food",
+      "food_count": 1,
+      "sample_ids": [
+        "mussel-raw"
+      ]
+    },
+    {
+      "photo_key": "mustard-greens",
+      "label_zh": "芥菜",
+      "wiki_en": "Brassica juncea",
+      "wiki_zh": "芥菜",
+      "commons_query": "Brassica juncea food",
+      "food_count": 3,
+      "sample_ids": [
+        "mustard-greens-raw",
+        "mustard-greens-cooked",
+        "leaf-mustard-tall-raw"
+      ]
+    },
+    {
+      "photo_key": "mustard-seeds",
+      "label_zh": "芥末籽粉",
+      "wiki_en": "Mustard seed",
+      "wiki_zh": "芥末籽",
+      "commons_query": "Mustard seed food",
+      "food_count": 1,
+      "sample_ids": [
+        "mustard-seed"
+      ]
+    },
+    {
+      "photo_key": "myoga-ginger",
+      "label_zh": "茗荷",
+      "wiki_en": "Zingiber mioga",
+      "wiki_zh": "茗荷",
+      "commons_query": "Zingiber mioga food",
+      "food_count": 1,
+      "sample_ids": [
+        "myoga-ginger-raw"
+      ]
+    },
+    {
+      "photo_key": "nameko-mushroom",
+      "label_zh": "滑子菇",
+      "wiki_en": "Pholiota nameko",
+      "wiki_zh": "滑子菇",
+      "commons_query": "Pholiota nameko food",
+      "food_count": 2,
+      "sample_ids": [
+        "nameko-mushroom-raw",
+        "nameko-mushroom-cooked"
+      ]
+    },
+    {
+      "photo_key": "napa-cabbage",
+      "label_zh": "大白菜",
+      "wiki_en": "Napa cabbage",
+      "wiki_zh": "大白菜",
+      "commons_query": "Napa cabbage food",
+      "food_count": 2,
+      "sample_ids": [
+        "napa-cabbage-raw",
+        "napa-cabbage-cooked"
+      ]
+    },
+    {
+      "photo_key": "natto",
+      "label_zh": "纳豆",
+      "wiki_en": "Natto",
+      "wiki_zh": "纳豆",
+      "commons_query": "Natto food",
+      "food_count": 1,
+      "sample_ids": [
+        "natto"
+      ]
+    },
+    {
+      "photo_key": "nectarine",
+      "label_zh": "油桃",
+      "wiki_en": "Nectarine",
+      "wiki_zh": "油桃",
+      "commons_query": "Nectarine food",
+      "food_count": 1,
+      "sample_ids": [
+        "nectarine-raw"
+      ]
+    },
+    {
+      "photo_key": "nopales",
+      "label_zh": "食用仙人掌",
+      "wiki_en": "Nopal",
+      "wiki_zh": "仙人掌",
+      "commons_query": "Nopal food",
+      "food_count": 1,
+      "sample_ids": [
+        "nopales-raw"
+      ]
+    },
+    {
+      "photo_key": "nori-seaweed",
+      "label_zh": "紫菜/海苔",
+      "wiki_en": "Nori",
+      "wiki_zh": "紫菜",
+      "commons_query": "Nori food",
+      "food_count": 3,
+      "sample_ids": [
+        "laver-raw",
+        "nori-dried-sheet",
+        "nori-roasted-sheet"
+      ]
+    },
+    {
+      "photo_key": "oat-flour",
+      "label_zh": "全谷燕麦粉",
+      "wiki_en": "Oat flour",
+      "wiki_zh": "燕麦粉",
+      "commons_query": "Oat flour food",
+      "food_count": 1,
+      "sample_ids": [
+        "flour-oat"
+      ]
+    },
+    {
+      "photo_key": "oat-milk",
+      "label_zh": "无糖燕麦奶",
+      "wiki_en": "Oat milk",
+      "wiki_zh": "燕麦奶",
+      "commons_query": "Oat milk food",
+      "food_count": 1,
+      "sample_ids": [
+        "oat-milk-unsweetened"
+      ]
+    },
+    {
+      "photo_key": "oats",
+      "label_zh": "燕麦",
+      "wiki_en": "Rolled oats",
+      "wiki_zh": "燕麦",
+      "commons_query": "Rolled oats food",
+      "food_count": 4,
+      "sample_ids": [
+        "oats-rolled-dry",
+        "oats-steel-cut-dry",
+        "oat-bran-raw",
+        "oat-bran-cooked"
+      ]
+    },
+    {
+      "photo_key": "octopus",
+      "label_zh": "章鱼",
+      "wiki_en": "Octopus",
+      "wiki_zh": "章鱼",
+      "commons_query": "Octopus food",
+      "food_count": 2,
+      "sample_ids": [
+        "octopus-raw",
+        "octopus-cooked"
+      ]
+    },
+    {
+      "photo_key": "okara",
+      "label_zh": "豆渣",
+      "wiki_en": "Okara (food)",
+      "wiki_zh": "豆渣",
+      "commons_query": "Okara (food) food",
+      "food_count": 2,
+      "sample_ids": [
+        "okara",
+        "okara-dried"
+      ]
+    },
+    {
+      "photo_key": "okra",
+      "label_zh": "秋葵",
+      "wiki_en": "Okra",
+      "wiki_zh": "秋葵",
+      "commons_query": "Okra food",
+      "food_count": 2,
+      "sample_ids": [
+        "okra-raw",
+        "okra-cooked"
+      ]
+    },
+    {
+      "photo_key": "olive-oil",
+      "label_zh": "橄榄油",
+      "wiki_en": "Olive oil",
+      "wiki_zh": "橄榄油",
+      "commons_query": "Olive oil food",
+      "food_count": 1,
+      "sample_ids": [
+        "oil-olive-extra-virgin"
+      ]
+    },
+    {
+      "photo_key": "oolong-tea",
+      "label_zh": "乌龙茶",
+      "wiki_en": "Oolong",
+      "wiki_zh": "乌龙茶",
+      "commons_query": "Oolong food",
+      "food_count": 1,
+      "sample_ids": [
+        "oolong-tea-brewed"
+      ]
+    },
+    {
+      "photo_key": "orange",
+      "label_zh": "橙子",
+      "wiki_en": "Orange (fruit)",
+      "wiki_zh": "橙",
+      "commons_query": "Orange (fruit) food",
+      "food_count": 1,
+      "sample_ids": [
+        "orange-raw"
+      ]
+    },
+    {
+      "photo_key": "orange-peel",
+      "label_zh": "橙皮",
+      "wiki_en": "Zest (ingredient)",
+      "wiki_zh": "橙皮",
+      "commons_query": "Zest (ingredient) food",
+      "food_count": 1,
+      "sample_ids": [
+        "orange-peel-raw"
+      ]
+    },
+    {
+      "photo_key": "ostrich-meat",
+      "label_zh": "鸵鸟/鸸鹋肉",
+      "wiki_en": "Ostrich meat",
+      "wiki_zh": "鸵鸟肉",
+      "commons_query": "Ostrich meat food",
+      "food_count": 2,
+      "sample_ids": [
+        "ostrich-raw",
+        "emu-fan-raw"
+      ]
+    },
+    {
+      "photo_key": "oxtail",
+      "label_zh": "牛尾",
+      "wiki_en": "Oxtail",
+      "wiki_zh": "牛尾",
+      "commons_query": "Oxtail food",
+      "food_count": 1,
+      "sample_ids": [
+        "beef-oxtail-raw"
+      ]
+    },
+    {
+      "photo_key": "oyster",
+      "label_zh": "生蚝/牡蛎",
+      "wiki_en": "Oyster",
+      "wiki_zh": "牡蛎",
+      "commons_query": "Oyster food",
+      "food_count": 2,
+      "sample_ids": [
+        "oyster-pacific-raw",
+        "oyster-eastern-cooked"
+      ]
+    },
+    {
+      "photo_key": "oyster-mushroom",
+      "label_zh": "平菇",
+      "wiki_en": "Pleurotus ostreatus",
+      "wiki_zh": "平菇",
+      "commons_query": "Pleurotus ostreatus food",
+      "food_count": 2,
+      "sample_ids": [
+        "oyster-mushroom-raw",
+        "black-abalone-mushroom-raw"
+      ]
+    },
+    {
+      "photo_key": "pacific-saury",
+      "label_zh": "秋刀鱼",
+      "wiki_en": "Pacific saury",
+      "wiki_zh": "秋刀鱼",
+      "commons_query": "Pacific saury food",
+      "food_count": 2,
+      "sample_ids": [
+        "saury-raw",
+        "saury-grilled"
+      ]
+    },
+    {
+      "photo_key": "papaya",
+      "label_zh": "木瓜",
+      "wiki_en": "Papaya",
+      "wiki_zh": "木瓜",
+      "commons_query": "Papaya food",
+      "food_count": 1,
+      "sample_ids": [
+        "papaya-raw"
+      ]
+    },
+    {
+      "photo_key": "paprika",
+      "label_zh": "红甜椒/辣椒粉",
+      "wiki_en": "Paprika",
+      "wiki_zh": "辣椒粉",
+      "commons_query": "Paprika food",
+      "food_count": 2,
+      "sample_ids": [
+        "cayenne-pepper",
+        "paprika"
+      ]
+    },
+    {
+      "photo_key": "parmesan",
+      "label_zh": "帕玛森干酪",
+      "wiki_en": "Parmesan",
+      "wiki_zh": "帕玛森",
+      "commons_query": "Parmesan food",
+      "food_count": 2,
+      "sample_ids": [
+        "parmesan-hard",
+        "cheese-romano"
+      ]
+    },
+    {
+      "photo_key": "parsnip",
+      "label_zh": "欧防风",
+      "wiki_en": "Parsnip",
+      "wiki_zh": "欧防风",
+      "commons_query": "Parsnip food",
+      "food_count": 2,
+      "sample_ids": [
+        "parsnip-raw",
+        "parsnip-cooked"
+      ]
+    },
+    {
+      "photo_key": "passionfruit",
+      "label_zh": "百香果",
+      "wiki_en": "Passiflora edulis",
+      "wiki_zh": "百香果",
+      "commons_query": "Passiflora edulis food",
+      "food_count": 1,
+      "sample_ids": [
+        "passionfruit-raw"
+      ]
+    },
+    {
+      "photo_key": "pasta",
+      "label_zh": "意大利面",
+      "wiki_en": "Pasta",
+      "wiki_zh": "意大利面",
+      "commons_query": "Pasta food",
+      "food_count": 2,
+      "sample_ids": [
+        "pasta-dry",
+        "pasta-cooked"
+      ]
+    },
+    {
+      "photo_key": "pea-shoots",
+      "label_zh": "豌豆苗",
+      "wiki_en": "Pea",
+      "wiki_zh": "豌豆苗",
+      "commons_query": "Pea food",
+      "food_count": 2,
+      "sample_ids": [
+        "pea-sprouts-raw",
+        "pea-sprouts-cooked"
+      ]
+    },
+    {
+      "photo_key": "peach",
+      "label_zh": "黄桃",
+      "wiki_en": "Peach",
+      "wiki_zh": "桃",
+      "commons_query": "Peach food",
+      "food_count": 1,
+      "sample_ids": [
+        "peach-yellow-raw"
+      ]
+    },
+    {
+      "photo_key": "peanut-butter",
+      "label_zh": "纯花生酱",
+      "wiki_en": "Peanut butter",
+      "wiki_zh": "花生酱",
+      "commons_query": "Peanut butter food",
+      "food_count": 2,
+      "sample_ids": [
+        "peanut-butter-unsalted",
+        "peanut-butter-chunky-unsalted"
+      ]
+    },
+    {
+      "photo_key": "peanut-flour",
+      "label_zh": "脱脂花生粉",
+      "wiki_en": "Peanut",
+      "wiki_zh": "花生粉",
+      "commons_query": "Peanut food",
+      "food_count": 1,
+      "sample_ids": [
+        "peanut-flour-defatted"
+      ]
+    },
+    {
+      "photo_key": "peanut-oil",
+      "label_zh": "花生油",
+      "wiki_en": "Peanut oil",
+      "wiki_zh": "花生油",
+      "commons_query": "Peanut oil food",
+      "food_count": 1,
+      "sample_ids": [
+        "oil-peanut"
+      ]
+    },
+    {
+      "photo_key": "peanuts",
+      "label_zh": "花生仁",
+      "wiki_en": "Peanut",
+      "wiki_zh": "花生",
+      "commons_query": "Peanut food",
+      "food_count": 2,
+      "sample_ids": [
+        "peanut-raw",
+        "peanut-dry-roasted"
+      ]
+    },
+    {
+      "photo_key": "pear",
+      "label_zh": "梨",
+      "wiki_en": "Pear",
+      "wiki_zh": "梨",
+      "commons_query": "Pear food",
+      "food_count": 2,
+      "sample_ids": [
+        "pear-raw",
+        "pear-anjou-raw"
+      ]
+    },
+    {
+      "photo_key": "pecans",
+      "label_zh": "碧根果/山核桃",
+      "wiki_en": "Pecan",
+      "wiki_zh": "碧根果",
+      "commons_query": "Pecan food",
+      "food_count": 3,
+      "sample_ids": [
+        "pecans-raw",
+        "hickorynuts-dried",
+        "pecans-roasted"
+      ]
+    },
+    {
+      "photo_key": "perilla-leaves",
+      "label_zh": "紫苏叶/籽",
+      "wiki_en": "Perilla",
+      "wiki_zh": "紫苏",
+      "commons_query": "Perilla food",
+      "food_count": 2,
+      "sample_ids": [
+        "perilla-leaves-raw",
+        "perilla-seed-fresh"
+      ]
+    },
+    {
+      "photo_key": "perilla-oil",
+      "label_zh": "紫苏籽油",
+      "wiki_en": "Perilla oil",
+      "wiki_zh": "紫苏籽油",
+      "commons_query": "Perilla oil food",
+      "food_count": 1,
+      "sample_ids": [
+        "oil-perilla-cold-pressed"
+      ]
+    },
+    {
+      "photo_key": "perilla-seeds",
+      "label_zh": "紫苏籽",
+      "wiki_en": "Perilla",
+      "wiki_zh": "紫苏籽",
+      "commons_query": "Perilla food",
+      "food_count": 1,
+      "sample_ids": [
+        "perilla-seeds-dried"
+      ]
+    },
+    {
+      "photo_key": "persimmon",
+      "label_zh": "柿子",
+      "wiki_en": "Persimmon",
+      "wiki_zh": "柿子",
+      "commons_query": "Persimmon food",
+      "food_count": 2,
+      "sample_ids": [
+        "persimmon-raw",
+        "abiyuch-raw"
+      ]
+    },
+    {
+      "photo_key": "pheasant-meat",
+      "label_zh": "山鸡/野鸡肉",
+      "wiki_en": "Pheasant",
+      "wiki_zh": "雉鸡",
+      "commons_query": "Pheasant food",
+      "food_count": 2,
+      "sample_ids": [
+        "pheasant-raw",
+        "pheasant-cooked"
+      ]
+    },
+    {
+      "photo_key": "pigeon-peas",
+      "label_zh": "木豆",
+      "wiki_en": "Pigeon pea",
+      "wiki_zh": "木豆",
+      "commons_query": "Pigeon pea food",
+      "food_count": 1,
+      "sample_ids": [
+        "pigeon-pea-cooked"
+      ]
+    },
+    {
+      "photo_key": "pili-nuts",
+      "label_zh": "霹雳果",
+      "wiki_en": "Canarium ovatum",
+      "wiki_zh": "霹雳果",
+      "commons_query": "Canarium ovatum food",
+      "food_count": 1,
+      "sample_ids": [
+        "pilinuts-dried"
+      ]
+    },
+    {
+      "photo_key": "pine-nuts",
+      "label_zh": "松子仁",
+      "wiki_en": "Pine nut",
+      "wiki_zh": "松子",
+      "commons_query": "Pine nut food",
+      "food_count": 1,
+      "sample_ids": [
+        "pine-nuts-raw"
+      ]
+    },
+    {
+      "photo_key": "pineapple",
+      "label_zh": "菠萝",
+      "wiki_en": "Pineapple",
+      "wiki_zh": "菠萝",
+      "commons_query": "Pineapple food",
+      "food_count": 1,
+      "sample_ids": [
+        "pineapple-raw"
+      ]
+    },
+    {
+      "photo_key": "pinto-beans",
+      "label_zh": "花斑豆",
+      "wiki_en": "Pinto bean",
+      "wiki_zh": "花斑豆",
+      "commons_query": "Pinto bean food",
+      "food_count": 3,
+      "sample_ids": [
+        "pinto-bean-raw",
+        "pinto-bean-cooked",
+        "pink-bean-cooked"
+      ]
+    },
+    {
+      "photo_key": "pistachios",
+      "label_zh": "开心果",
+      "wiki_en": "Pistachio",
+      "wiki_zh": "开心果",
+      "commons_query": "Pistachio food",
+      "food_count": 2,
+      "sample_ids": [
+        "pistachios-raw",
+        "pistachios-roasted-unsalted"
+      ]
+    },
+    {
+      "photo_key": "plain-yogurt",
+      "label_zh": "原味酸奶",
+      "wiki_en": "Yogurt",
+      "wiki_zh": "酸奶",
+      "commons_query": "Yogurt food",
+      "food_count": 4,
+      "sample_ids": [
+        "yogurt-plain-whole",
+        "yogurt-plain-lowfat",
+        "yogurt-plain-nonfat",
+        "kefir-plain-lowfat"
+      ]
+    },
+    {
+      "photo_key": "plum",
+      "label_zh": "李子/青梅",
+      "wiki_en": "Plum",
+      "wiki_zh": "李子",
+      "commons_query": "Plum food",
+      "food_count": 2,
+      "sample_ids": [
+        "plum-raw",
+        "green-ume-plum-raw"
+      ]
+    },
+    {
+      "photo_key": "pomegranate",
+      "label_zh": "石榴",
+      "wiki_en": "Pomegranate",
+      "wiki_zh": "石榴",
+      "commons_query": "Pomegranate food",
+      "food_count": 2,
+      "sample_ids": [
+        "pomegranate-raw",
+        "pomegranate-juice-pure"
+      ]
+    },
+    {
+      "photo_key": "pomelo",
+      "label_zh": "柚子",
+      "wiki_en": "Pomelo",
+      "wiki_zh": "柚子",
+      "commons_query": "Pomelo food",
+      "food_count": 3,
+      "sample_ids": [
+        "pomelo-raw",
+        "yuzu-juice-raw",
+        "yuzu-peel-raw"
+      ]
+    },
+    {
+      "photo_key": "pomfret",
+      "label_zh": "金鲳鱼/鲳鱼",
+      "wiki_en": "Pomfret",
+      "wiki_zh": "鲳鱼",
+      "commons_query": "Pomfret food",
+      "food_count": 2,
+      "sample_ids": [
+        "pompano-raw",
+        "pompano-cooked"
+      ]
+    },
+    {
+      "photo_key": "pond-loach",
+      "label_zh": "泥鳅",
+      "wiki_en": "Misgurnus anguillicaudatus",
+      "wiki_zh": "泥鳅",
+      "commons_query": "Misgurnus anguillicaudatus food",
+      "food_count": 2,
+      "sample_ids": [
+        "loach-raw",
+        "loach-boiled"
+      ]
+    },
+    {
+      "photo_key": "pork-belly",
+      "label_zh": "五花肉",
+      "wiki_en": "Pork belly",
+      "wiki_zh": "五花肉",
+      "commons_query": "Pork belly food",
+      "food_count": 1,
+      "sample_ids": [
+        "pork-belly-raw"
+      ]
+    },
+    {
+      "photo_key": "pork-cartilage",
+      "label_zh": "猪软骨/月牙骨",
+      "wiki_en": "Pork ribs",
+      "wiki_zh": "猪软骨",
+      "commons_query": "Pork ribs food",
+      "food_count": 1,
+      "sample_ids": [
+        "pork-cartilage-boiled"
+      ]
+    },
+    {
+      "photo_key": "pork-ears",
+      "label_zh": "猪耳朵",
+      "wiki_en": "Pig's ear",
+      "wiki_zh": "猪耳",
+      "commons_query": "Pig's ear food",
+      "food_count": 1,
+      "sample_ids": [
+        "pork-ears-raw"
+      ]
+    },
+    {
+      "photo_key": "pork-feet",
+      "label_zh": "猪蹄",
+      "wiki_en": "Pig's trotter",
+      "wiki_zh": "猪蹄",
+      "commons_query": "Pig's trotter food",
+      "food_count": 2,
+      "sample_ids": [
+        "pork-feet-raw",
+        "pork-feet-boiled"
+      ]
+    },
+    {
+      "photo_key": "pork-heart",
+      "label_zh": "猪心",
+      "wiki_en": "Pig heart",
+      "wiki_zh": "猪心",
+      "commons_query": "Pig heart food",
+      "food_count": 2,
+      "sample_ids": [
+        "pork-heart-raw",
+        "pork-heart-braised"
+      ]
+    },
+    {
+      "photo_key": "pork-intestine",
+      "label_zh": "猪大肠/肥肠",
+      "wiki_en": "Chitterlings",
+      "wiki_zh": "肥肠",
+      "commons_query": "Chitterlings food",
+      "food_count": 2,
+      "sample_ids": [
+        "pork-chitterlings-raw",
+        "pork-large-intestine-boiled"
+      ]
+    },
+    {
+      "photo_key": "pork-kidney",
+      "label_zh": "猪腰子",
+      "wiki_en": "Pork kidney",
+      "wiki_zh": "猪腰",
+      "commons_query": "Pork kidney food",
+      "food_count": 2,
+      "sample_ids": [
+        "pork-kidney-raw",
+        "pork-kidney-braised"
+      ]
+    },
+    {
+      "photo_key": "pork-liver",
+      "label_zh": "猪肝",
+      "wiki_en": "Pork liver",
+      "wiki_zh": "猪肝",
+      "commons_query": "Pork liver food",
+      "food_count": 2,
+      "sample_ids": [
+        "pork-liver-raw",
+        "pork-liver-braised"
+      ]
+    },
+    {
+      "photo_key": "pork-offal",
+      "label_zh": "猪内脏",
+      "wiki_en": "Offal",
+      "wiki_zh": "猪杂",
+      "commons_query": "Offal food",
+      "food_count": 3,
+      "sample_ids": [
+        "pork-tail-cooked",
+        "pork-spleen-raw",
+        "pork-lungs-raw"
+      ]
+    },
+    {
+      "photo_key": "pork-ribs",
+      "label_zh": "猪排骨",
+      "wiki_en": "Pork ribs",
+      "wiki_zh": "排骨",
+      "commons_query": "Pork ribs food",
+      "food_count": 2,
+      "sample_ids": [
+        "pork-spareribs-raw",
+        "pork-backribs-raw"
+      ]
+    },
+    {
+      "photo_key": "pork-stomach",
+      "label_zh": "猪肚",
+      "wiki_en": "Pork stomach",
+      "wiki_zh": "猪肚",
+      "commons_query": "Pork stomach food",
+      "food_count": 2,
+      "sample_ids": [
+        "pork-stomach-raw",
+        "pork-stomach-boiled"
+      ]
+    },
+    {
+      "photo_key": "pork-tongue",
+      "label_zh": "猪舌",
+      "wiki_en": "Pork tongue",
+      "wiki_zh": "猪舌",
+      "commons_query": "Pork tongue food",
+      "food_count": 1,
+      "sample_ids": [
+        "pork-tongue-raw"
+      ]
+    },
+    {
+      "photo_key": "portobello-mushroom",
+      "label_zh": "波特贝拉菇",
+      "wiki_en": "Agaricus bisporus",
+      "wiki_zh": "波特贝拉菇",
+      "commons_query": "Agaricus bisporus food",
+      "food_count": 3,
+      "sample_ids": [
+        "portabella-raw",
+        "portabella-uv-raw",
+        "portabella-grilled"
+      ]
+    },
+    {
+      "photo_key": "potato",
+      "label_zh": "土豆",
+      "wiki_en": "Potato",
+      "wiki_zh": "马铃薯",
+      "commons_query": "Potato food",
+      "food_count": 6,
+      "sample_ids": [
+        "potato-russet-raw",
+        "potato-gold-raw",
+        "potato-boiled",
+        "potato-baked"
+      ]
+    },
+    {
+      "photo_key": "prickly-pear",
+      "label_zh": "仙人掌果",
+      "wiki_en": "Opuntia",
+      "wiki_zh": "仙人掌果",
+      "commons_query": "Opuntia food",
+      "food_count": 1,
+      "sample_ids": [
+        "prickly-pear-raw"
+      ]
+    },
+    {
+      "photo_key": "prunes",
+      "label_zh": "西梅干",
+      "wiki_en": "Prune",
+      "wiki_zh": "西梅干",
+      "commons_query": "Prune food",
+      "food_count": 1,
+      "sample_ids": [
+        "prunes-dried"
+      ]
+    },
+    {
+      "photo_key": "pumpkin",
+      "label_zh": "南瓜",
+      "wiki_en": "Pumpkin",
+      "wiki_zh": "南瓜",
+      "commons_query": "Pumpkin food",
+      "food_count": 4,
+      "sample_ids": [
+        "pumpkin-raw",
+        "pumpkin-cooked",
+        "squash-winter-hubbard-raw",
+        "western-pumpkin-roasted"
+      ]
+    },
+    {
+      "photo_key": "pumpkin-flowers",
+      "label_zh": "南瓜花",
+      "wiki_en": "Squash blossom",
+      "wiki_zh": "南瓜花",
+      "commons_query": "Squash blossom food",
+      "food_count": 1,
+      "sample_ids": [
+        "pumpkin-flowers-raw"
+      ]
+    },
+    {
+      "photo_key": "pumpkin-leaves",
+      "label_zh": "南瓜藤叶",
+      "wiki_en": "Pumpkin",
+      "wiki_zh": "南瓜叶",
+      "commons_query": "Pumpkin food",
+      "food_count": 2,
+      "sample_ids": [
+        "pumpkin-leaves-raw",
+        "pumpkin-leaves-cooked"
+      ]
+    },
+    {
+      "photo_key": "pumpkin-seeds",
+      "label_zh": "南瓜子仁",
+      "wiki_en": "Pepita",
+      "wiki_zh": "南瓜子",
+      "commons_query": "Pepita food",
+      "food_count": 3,
+      "sample_ids": [
+        "pumpkin-seeds-raw",
+        "pumpkin-seeds-roasted",
+        "pumpkin-seeds-whole-roasted"
+      ]
+    },
+    {
+      "photo_key": "purple-sweet-potato",
+      "label_zh": "紫薯",
+      "wiki_en": "Sweet potato",
+      "wiki_zh": "紫薯",
+      "commons_query": "Sweet potato food",
+      "food_count": 2,
+      "sample_ids": [
+        "purple-sweet-potato-raw",
+        "purple-sweet-potato-steamed"
+      ]
+    },
+    {
+      "photo_key": "purslane",
+      "label_zh": "马齿苋",
+      "wiki_en": "Portulaca oleracea",
+      "wiki_zh": "马齿苋",
+      "commons_query": "Portulaca oleracea food",
+      "food_count": 2,
+      "sample_ids": [
+        "purslane-raw",
+        "purslane-cooked"
+      ]
+    },
+    {
+      "photo_key": "quail-eggs",
+      "label_zh": "鹌鹑蛋",
+      "wiki_en": "Quail eggs",
+      "wiki_zh": "鹌鹑蛋",
+      "commons_query": "Quail eggs food",
+      "food_count": 2,
+      "sample_ids": [
+        "egg-quail-raw",
+        "quail-egg-boiled"
+      ]
+    },
+    {
+      "photo_key": "quail-meat",
+      "label_zh": "鹌鹑/乳鸽",
+      "wiki_en": "Quail as food",
+      "wiki_zh": "鹌鹑",
+      "commons_query": "Quail as food food",
+      "food_count": 2,
+      "sample_ids": [
+        "quail-raw",
+        "pigeon-raw"
+      ]
+    },
+    {
+      "photo_key": "quince",
+      "label_zh": "榅桲/海棠果",
+      "wiki_en": "Quince",
+      "wiki_zh": "榅桲",
+      "commons_query": "Quince food",
+      "food_count": 2,
+      "sample_ids": [
+        "quince-raw",
+        "crabapple-raw"
+      ]
+    },
+    {
+      "photo_key": "quinoa",
+      "label_zh": "藜麦",
+      "wiki_en": "Quinoa",
+      "wiki_zh": "藜麦",
+      "commons_query": "Quinoa food",
+      "food_count": 3,
+      "sample_ids": [
+        "quinoa-raw",
+        "quinoa-cooked",
+        "flour-quinoa"
+      ]
+    },
+    {
+      "photo_key": "rabbit-meat",
+      "label_zh": "兔肉",
+      "wiki_en": "Rabbit meat",
+      "wiki_zh": "兔肉",
+      "commons_query": "Rabbit meat food",
+      "food_count": 1,
+      "sample_ids": [
+        "rabbit-raw"
+      ]
+    },
+    {
+      "photo_key": "radicchio",
+      "label_zh": "紫菊苣",
+      "wiki_en": "Radicchio",
+      "wiki_zh": "菊苣",
+      "commons_query": "Radicchio food",
+      "food_count": 1,
+      "sample_ids": [
+        "radicchio-raw"
+      ]
+    },
+    {
+      "photo_key": "radish-sprouts",
+      "label_zh": "萝卜苗",
+      "wiki_en": "Kaiware daikon",
+      "wiki_zh": "萝卜苗",
+      "commons_query": "Kaiware daikon food",
+      "food_count": 2,
+      "sample_ids": [
+        "radish-sprouts-raw",
+        "kaiware-daikon-sprouts"
+      ]
+    },
+    {
+      "photo_key": "raisins",
+      "label_zh": "葡萄干",
+      "wiki_en": "Raisin",
+      "wiki_zh": "葡萄干",
+      "commons_query": "Raisin food",
+      "food_count": 2,
+      "sample_ids": [
+        "raisins-dark-dried",
+        "raisins-golden-dried"
+      ]
+    },
+    {
+      "photo_key": "raspberry",
+      "label_zh": "树莓",
+      "wiki_en": "Raspberry",
+      "wiki_zh": "树莓",
+      "commons_query": "Raspberry food",
+      "food_count": 1,
+      "sample_ids": [
+        "raspberry-raw"
+      ]
+    },
+    {
+      "photo_key": "red-apple",
+      "label_zh": "苹果",
+      "wiki_en": "Apple",
+      "wiki_zh": "苹果",
+      "commons_query": "Apple food",
+      "food_count": 5,
+      "sample_ids": [
+        "apple-raw-with-skin",
+        "apple-raw-peeled",
+        "apple-gala-raw",
+        "apple-honeycrisp-raw"
+      ]
+    },
+    {
+      "photo_key": "red-bell-pepper",
+      "label_zh": "红甜椒",
+      "wiki_en": "Bell pepper",
+      "wiki_zh": "甜椒",
+      "commons_query": "Bell pepper food",
+      "food_count": 2,
+      "sample_ids": [
+        "bell-pepper-red-raw",
+        "bell-pepper-red-cooked"
+      ]
+    },
+    {
+      "photo_key": "red-cabbage",
+      "label_zh": "紫甘蓝",
+      "wiki_en": "Red cabbage",
+      "wiki_zh": "紫甘蓝",
+      "commons_query": "Red cabbage food",
+      "food_count": 2,
+      "sample_ids": [
+        "cabbage-red-raw",
+        "cabbage-red-cooked"
+      ]
+    },
+    {
+      "photo_key": "red-chili",
+      "label_zh": "红尖椒",
+      "wiki_en": "Chili pepper",
+      "wiki_zh": "辣椒",
+      "commons_query": "Chili pepper food",
+      "food_count": 2,
+      "sample_ids": [
+        "chili-red-raw",
+        "pepper-banana-raw"
+      ]
+    },
+    {
+      "photo_key": "red-grape",
+      "label_zh": "红提",
+      "wiki_en": "Grape",
+      "wiki_zh": "葡萄",
+      "commons_query": "Grape food",
+      "food_count": 1,
+      "sample_ids": [
+        "grape-red-raw"
+      ]
+    },
+    {
+      "photo_key": "red-lentils",
+      "label_zh": "红扁豆",
+      "wiki_en": "Lentil",
+      "wiki_zh": "红扁豆",
+      "commons_query": "Lentil food",
+      "food_count": 1,
+      "sample_ids": [
+        "lentils-red-raw"
+      ]
+    },
+    {
+      "photo_key": "red-lettuce",
+      "label_zh": "红叶生菜",
+      "wiki_en": "Lettuce",
+      "wiki_zh": "生菜",
+      "commons_query": "Lettuce food",
+      "food_count": 1,
+      "sample_ids": [
+        "lettuce-red-leaf-raw"
+      ]
+    },
+    {
+      "photo_key": "red-onion",
+      "label_zh": "紫皮洋葱",
+      "wiki_en": "Red onion",
+      "wiki_zh": "洋葱",
+      "commons_query": "Red onion food",
+      "food_count": 1,
+      "sample_ids": [
+        "onion-red-raw"
+      ]
+    },
+    {
+      "photo_key": "red-potato",
+      "label_zh": "红皮土豆",
+      "wiki_en": "Potato",
+      "wiki_zh": "马铃薯",
+      "commons_query": "Potato food",
+      "food_count": 1,
+      "sample_ids": [
+        "potato-red-raw"
+      ]
+    },
+    {
+      "photo_key": "red-radish",
+      "label_zh": "樱桃萝卜",
+      "wiki_en": "Radish",
+      "wiki_zh": "萝卜",
+      "commons_query": "Radish food",
+      "food_count": 1,
+      "sample_ids": [
+        "radish-red-raw"
+      ]
+    },
+    {
+      "photo_key": "red-rice",
+      "label_zh": "红米",
+      "wiki_en": "Red rice",
+      "wiki_zh": "红米",
+      "commons_query": "Red rice food",
+      "food_count": 1,
+      "sample_ids": [
+        "rice-red-raw"
+      ]
+    },
+    {
+      "photo_key": "red-wine-vinegar",
+      "label_zh": "红酒醋",
+      "wiki_en": "Vinegar",
+      "wiki_zh": "红酒醋",
+      "commons_query": "Vinegar food",
+      "food_count": 1,
+      "sample_ids": [
+        "red-wine-vinegar"
+      ]
+    },
+    {
+      "photo_key": "rhubarb",
+      "label_zh": "大黄茎",
+      "wiki_en": "Rhubarb",
+      "wiki_zh": "大黄",
+      "commons_query": "Rhubarb food",
+      "food_count": 1,
+      "sample_ids": [
+        "rhubarb-raw"
+      ]
+    },
+    {
+      "photo_key": "rice-noodles",
+      "label_zh": "米粉/米线",
+      "wiki_en": "Rice noodles",
+      "wiki_zh": "米粉",
+      "commons_query": "Rice noodles food",
+      "food_count": 2,
+      "sample_ids": [
+        "rice-noodles-dry",
+        "rice-noodles-cooked"
+      ]
+    },
+    {
+      "photo_key": "rice-vinegar",
+      "label_zh": "米醋",
+      "wiki_en": "Rice vinegar",
+      "wiki_zh": "米醋",
+      "commons_query": "Rice vinegar food",
+      "food_count": 2,
+      "sample_ids": [
+        "rice-vinegar",
+        "grain-vinegar"
+      ]
+    },
+    {
+      "photo_key": "roasted-soybeans",
+      "label_zh": "炒黄豆",
+      "wiki_en": "Soybean",
+      "wiki_zh": "炒黄豆",
+      "commons_query": "Soybean food",
+      "food_count": 1,
+      "sample_ids": [
+        "soybean-roasted-unsalted"
+      ]
+    },
+    {
+      "photo_key": "romaine-lettuce",
+      "label_zh": "生菜",
+      "wiki_en": "Romaine lettuce",
+      "wiki_zh": "生菜",
+      "commons_query": "Romaine lettuce food",
+      "food_count": 3,
+      "sample_ids": [
+        "lettuce-romaine-raw",
+        "lettuce-green-leaf-raw",
+        "lettuce-butterhead-raw"
+      ]
+    },
+    {
+      "photo_key": "romanesco",
+      "label_zh": "宝塔菜花",
+      "wiki_en": "Romanesco broccoli",
+      "wiki_zh": "罗马花椰菜",
+      "commons_query": "Romanesco broccoli food",
+      "food_count": 1,
+      "sample_ids": [
+        "cauliflower-green-raw"
+      ]
+    },
+    {
+      "photo_key": "rose-apple",
+      "label_zh": "蒲桃",
+      "wiki_en": "Syzygium jambos",
+      "wiki_zh": "蒲桃",
+      "commons_query": "Syzygium jambos food",
+      "food_count": 2,
+      "sample_ids": [
+        "rose-apple-raw",
+        "jambolan-raw"
+      ]
+    },
+    {
+      "photo_key": "roselle-flower",
+      "label_zh": "洛神花萼",
+      "wiki_en": "Roselle (plant)",
+      "wiki_zh": "洛神花",
+      "commons_query": "Roselle (plant) food",
+      "food_count": 1,
+      "sample_ids": [
+        "roselle-raw"
+      ]
+    },
+    {
+      "photo_key": "rutabaga",
+      "label_zh": "芜菁甘蓝",
+      "wiki_en": "Rutabaga",
+      "wiki_zh": "芜菁甘蓝",
+      "commons_query": "Rutabaga food",
+      "food_count": 2,
+      "sample_ids": [
+        "rutabaga-raw",
+        "rutabaga-cooked"
+      ]
+    },
+    {
+      "photo_key": "rye-flour",
+      "label_zh": "黑麦粉",
+      "wiki_en": "Rye flour",
+      "wiki_zh": "黑麦粉",
+      "commons_query": "Rye flour food",
+      "food_count": 2,
+      "sample_ids": [
+        "flour-rye",
+        "rye-flour-light"
+      ]
+    },
+    {
+      "photo_key": "saffron",
+      "label_zh": "藏红花",
+      "wiki_en": "Saffron",
+      "wiki_zh": "藏红花",
+      "commons_query": "Saffron food",
+      "food_count": 1,
+      "sample_ids": [
+        "saffron"
+      ]
+    },
+    {
+      "photo_key": "sake-lees",
+      "label_zh": "酒糟",
+      "wiki_en": "Sake kasu",
+      "wiki_zh": "酒糟",
+      "commons_query": "Sake kasu food",
+      "food_count": 1,
+      "sample_ids": [
+        "sake-kasu-lees"
+      ]
+    },
+    {
+      "photo_key": "salmon",
+      "label_zh": "三文鱼",
+      "wiki_en": "Salmon",
+      "wiki_zh": "三文鱼",
+      "commons_query": "Salmon food",
+      "food_count": 13,
+      "sample_ids": [
+        "salmon-atlantic-farmed-raw",
+        "salmon-atlantic-farmed-cooked",
+        "salmon-atlantic-wild-raw",
+        "salmon-sockeye-raw"
+      ]
+    },
+    {
+      "photo_key": "salsify",
+      "label_zh": "婆罗门参",
+      "wiki_en": "Tragopogon porrifolius",
+      "wiki_zh": "婆罗门参",
+      "commons_query": "Tragopogon porrifolius food",
+      "food_count": 1,
+      "sample_ids": [
+        "salsify-raw"
+      ]
+    },
+    {
+      "photo_key": "sapodilla",
+      "label_zh": "人心果",
+      "wiki_en": "Manilkara zapota",
+      "wiki_zh": "人心果",
+      "commons_query": "Manilkara zapota food",
+      "food_count": 2,
+      "sample_ids": [
+        "sapodilla-raw",
+        "mamey-sapote-raw"
+      ]
+    },
+    {
+      "photo_key": "sardine",
+      "label_zh": "沙丁鱼",
+      "wiki_en": "Sardine",
+      "wiki_zh": "沙丁鱼",
+      "commons_query": "Sardine food",
+      "food_count": 4,
+      "sample_ids": [
+        "sardine-canned-oil",
+        "sardine-jp-raw",
+        "sardine-jp-boiled",
+        "sardine-jp-grilled"
+      ]
+    },
+    {
+      "photo_key": "savoy-cabbage",
+      "label_zh": "皱叶甘蓝",
+      "wiki_en": "Savoy cabbage",
+      "wiki_zh": "卷心菜",
+      "commons_query": "Savoy cabbage food",
+      "food_count": 2,
+      "sample_ids": [
+        "cabbage-savoy-raw",
+        "cabbage-savoy-cooked"
+      ]
+    },
+    {
+      "photo_key": "scallion",
+      "label_zh": "香葱",
+      "wiki_en": "Scallion",
+      "wiki_zh": "香葱",
+      "commons_query": "Scallion food",
+      "food_count": 2,
+      "sample_ids": [
+        "scallion-raw",
+        "chives-raw"
+      ]
+    },
+    {
+      "photo_key": "scallop",
+      "label_zh": "扇贝/带子",
+      "wiki_en": "Scallop",
+      "wiki_zh": "扇贝",
+      "commons_query": "Scallop food",
+      "food_count": 4,
+      "sample_ids": [
+        "scallop-raw",
+        "scallop-steamed",
+        "scallop-adductor-raw",
+        "scallop-adductor-dried"
+      ]
+    },
+    {
+      "photo_key": "sea-bass",
+      "label_zh": "鲈鱼",
+      "wiki_en": "Japanese sea bass",
+      "wiki_zh": "鲈鱼",
+      "commons_query": "Japanese sea bass food",
+      "food_count": 6,
+      "sample_ids": [
+        "sea-bass-raw",
+        "bass-freshwater-raw",
+        "sea-bass-cooked",
+        "bass-freshwater-cooked"
+      ]
+    },
+    {
+      "photo_key": "sea-bream",
+      "label_zh": "鲷鱼/真鲷",
+      "wiki_en": "Pagrus major",
+      "wiki_zh": "真鲷",
+      "commons_query": "Pagrus major food",
+      "food_count": 6,
+      "sample_ids": [
+        "snapper-raw",
+        "snapper-cooked",
+        "red-sea-bream-raw",
+        "black-sea-bream-raw"
+      ]
+    },
+    {
+      "photo_key": "sea-cucumber",
+      "label_zh": "海参",
+      "wiki_en": "Sea cucumber",
+      "wiki_zh": "海参",
+      "commons_query": "Sea cucumber food",
+      "food_count": 1,
+      "sample_ids": [
+        "sea-cucumber-raw"
+      ]
+    },
+    {
+      "photo_key": "sea-lettuce",
+      "label_zh": "浒苔/石莼",
+      "wiki_en": "Ulva lactuca",
+      "wiki_zh": "石莼",
+      "commons_query": "Ulva lactuca food",
+      "food_count": 2,
+      "sample_ids": [
+        "aonori-dried",
+        "aosa-sea-lettuce-dried"
+      ]
+    },
+    {
+      "photo_key": "sea-snail",
+      "label_zh": "海螺/螺肉",
+      "wiki_en": "Conch",
+      "wiki_zh": "海螺",
+      "commons_query": "Conch food",
+      "food_count": 4,
+      "sample_ids": [
+        "snail-raw",
+        "whelk-cooked",
+        "conch-cooked",
+        "turban-shell-raw"
+      ]
+    },
+    {
+      "photo_key": "sea-urchin",
+      "label_zh": "海胆",
+      "wiki_en": "Sea urchin",
+      "wiki_zh": "海胆",
+      "commons_query": "Sea urchin food",
+      "food_count": 1,
+      "sample_ids": [
+        "sea-urchin-raw"
+      ]
+    },
+    {
+      "photo_key": "sesame-oil",
+      "label_zh": "芝麻香油",
+      "wiki_en": "Sesame oil",
+      "wiki_zh": "香油",
+      "commons_query": "Sesame oil food",
+      "food_count": 1,
+      "sample_ids": [
+        "oil-sesame"
+      ]
+    },
+    {
+      "photo_key": "sesame-paste",
+      "label_zh": "纯芝麻酱",
+      "wiki_en": "Tahini",
+      "wiki_zh": "芝麻酱",
+      "commons_query": "Tahini food",
+      "food_count": 3,
+      "sample_ids": [
+        "tahini",
+        "tahini-raw",
+        "sesame-paste-pure-mext"
+      ]
+    },
+    {
+      "photo_key": "sesame-seeds",
+      "label_zh": "芝麻",
+      "wiki_en": "Sesame",
+      "wiki_zh": "芝麻",
+      "commons_query": "Sesame food",
+      "food_count": 4,
+      "sample_ids": [
+        "sesame-whole-dried",
+        "sesame-hulled-dried",
+        "sesame-roasted",
+        "sesame-kernels-roasted-unsalted"
+      ]
+    },
+    {
+      "photo_key": "shallots",
+      "label_zh": "红葱头",
+      "wiki_en": "Shallot",
+      "wiki_zh": "红葱头",
+      "commons_query": "Shallot food",
+      "food_count": 1,
+      "sample_ids": [
+        "shallots-raw"
+      ]
+    },
+    {
+      "photo_key": "shepherds-purse",
+      "label_zh": "荠菜",
+      "wiki_en": "Capsella bursa-pastoris",
+      "wiki_zh": "荠菜",
+      "commons_query": "Capsella bursa-pastoris food",
+      "food_count": 1,
+      "sample_ids": [
+        "shepherds-purse-raw"
+      ]
+    },
+    {
+      "photo_key": "shiitake",
+      "label_zh": "香菇",
+      "wiki_en": "Shiitake",
+      "wiki_zh": "香菇",
+      "commons_query": "Shiitake food",
+      "food_count": 4,
+      "sample_ids": [
+        "shiitake-raw",
+        "shiitake-cooked",
+        "shiitake-dried",
+        "shiitake-dried-rehydrated"
+      ]
+    },
+    {
+      "photo_key": "shimeji-mushroom",
+      "label_zh": "蟹味菇",
+      "wiki_en": "Hypsizygus tessellatus",
+      "wiki_zh": "蟹味菇",
+      "commons_query": "Hypsizygus tessellatus food",
+      "food_count": 4,
+      "sample_ids": [
+        "beech-mushroom-raw",
+        "shimeji-bunashimeji-raw",
+        "shimeji-bunashimeji-cooked",
+        "hon-shimeji-raw"
+      ]
+    },
+    {
+      "photo_key": "shrimp",
+      "label_zh": "鲜虾仁/对虾",
+      "wiki_en": "Shrimp",
+      "wiki_zh": "虾",
+      "commons_query": "Shrimp food",
+      "food_count": 2,
+      "sample_ids": [
+        "shrimp-raw",
+        "shrimp-cooked"
+      ]
+    },
+    {
+      "photo_key": "sichuan-peppercorn",
+      "label_zh": "花椒",
+      "wiki_en": "Sichuan pepper",
+      "wiki_zh": "花椒",
+      "commons_query": "Sichuan pepper food",
+      "food_count": 1,
+      "sample_ids": [
+        "sichuan-peppercorn-powder"
+      ]
+    },
+    {
+      "photo_key": "silken-tofu",
+      "label_zh": "嫩豆腐/内酯豆腐",
+      "wiki_en": "Tofu",
+      "wiki_zh": "嫩豆腐",
+      "commons_query": "Tofu food",
+      "food_count": 2,
+      "sample_ids": [
+        "tofu-soft",
+        "lactone-silken-tofu"
+      ]
+    },
+    {
+      "photo_key": "snow-peas",
+      "label_zh": "荷兰豆",
+      "wiki_en": "Snow pea",
+      "wiki_zh": "荷兰豆",
+      "commons_query": "Snow pea food",
+      "food_count": 2,
+      "sample_ids": [
+        "snow-peas-raw",
+        "snow-peas-cooked"
+      ]
+    },
+    {
+      "photo_key": "soba-noodles",
+      "label_zh": "荞麦面",
+      "wiki_en": "Soba",
+      "wiki_zh": "荞麦面",
+      "commons_query": "Soba food",
+      "food_count": 2,
+      "sample_ids": [
+        "soba-noodles-dry",
+        "soba-noodles-cooked"
+      ]
+    },
+    {
+      "photo_key": "soft-shell-turtle",
+      "label_zh": "甲鱼",
+      "wiki_en": "Chinese softshell turtle",
+      "wiki_zh": "甲鱼",
+      "commons_query": "Chinese softshell turtle food",
+      "food_count": 1,
+      "sample_ids": [
+        "soft-shell-turtle-raw"
+      ]
+    },
+    {
+      "photo_key": "somen-noodles",
+      "label_zh": "细挂面/素面",
+      "wiki_en": "Sōmen",
+      "wiki_zh": "挂面",
+      "commons_query": "Sōmen food",
+      "food_count": 2,
+      "sample_ids": [
+        "somen-noodles-dry",
+        "somen-noodles-cooked"
+      ]
+    },
+    {
+      "photo_key": "sorghum",
+      "label_zh": "高粱米",
+      "wiki_en": "Sorghum",
+      "wiki_zh": "高粱",
+      "commons_query": "Sorghum food",
+      "food_count": 2,
+      "sample_ids": [
+        "sorghum-raw",
+        "sorghum-flour-whole"
+      ]
+    },
+    {
+      "photo_key": "soy-flour",
+      "label_zh": "大豆粉",
+      "wiki_en": "Soy flour",
+      "wiki_zh": "大豆粉",
+      "commons_query": "Soy flour food",
+      "food_count": 2,
+      "sample_ids": [
+        "flour-soy-defatted",
+        "flour-soy-fullfat"
+      ]
+    },
+    {
+      "photo_key": "soy-milk",
+      "label_zh": "无糖纯豆浆",
+      "wiki_en": "Soy milk",
+      "wiki_zh": "豆浆",
+      "commons_query": "Soy milk food",
+      "food_count": 1,
+      "sample_ids": [
+        "soymilk-unsweetened"
+      ]
+    },
+    {
+      "photo_key": "soy-protein-powder",
+      "label_zh": "大豆蛋白粉",
+      "wiki_en": "Soy protein",
+      "wiki_zh": "大豆蛋白",
+      "commons_query": "Soy protein food",
+      "food_count": 1,
+      "sample_ids": [
+        "soy-protein-isolate"
+      ]
+    },
+    {
+      "photo_key": "soybean-oil",
+      "label_zh": "大豆油",
+      "wiki_en": "Soybean oil",
+      "wiki_zh": "大豆油",
+      "commons_query": "Soybean oil food",
+      "food_count": 1,
+      "sample_ids": [
+        "oil-soybean"
+      ]
+    },
+    {
+      "photo_key": "soybean-sprouts",
+      "label_zh": "黄豆芽",
+      "wiki_en": "Soybean sprout",
+      "wiki_zh": "黄豆芽",
+      "commons_query": "Soybean sprout food",
+      "food_count": 2,
+      "sample_ids": [
+        "soybean-sprouts-raw",
+        "soybean-sprouts-cooked"
+      ]
+    },
+    {
+      "photo_key": "spaghetti-squash",
+      "label_zh": "金丝瓜",
+      "wiki_en": "Spaghetti squash",
+      "wiki_zh": "金丝瓜",
+      "commons_query": "Spaghetti squash food",
+      "food_count": 1,
+      "sample_ids": [
+        "spaghetti-squash-raw"
+      ]
+    },
+    {
+      "photo_key": "spanish-mackerel",
+      "label_zh": "鲅鱼/马鲛鱼",
+      "wiki_en": "Japanese Spanish mackerel",
+      "wiki_zh": "马鲛鱼",
+      "commons_query": "Japanese Spanish mackerel food",
+      "food_count": 2,
+      "sample_ids": [
+        "mackerel-spanish-raw",
+        "mackerel-spanish-cooked"
+      ]
+    },
+    {
+      "photo_key": "spinach",
+      "label_zh": "菠菜",
+      "wiki_en": "Spinach",
+      "wiki_zh": "菠菜",
+      "commons_query": "Spinach food",
+      "food_count": 4,
+      "sample_ids": [
+        "spinach-raw",
+        "spinach-baby-raw",
+        "spinach-cooked",
+        "malabar-spinach"
+      ]
+    },
+    {
+      "photo_key": "spirulina",
+      "label_zh": "螺旋藻",
+      "wiki_en": "Spirulina (dietary supplement)",
+      "wiki_zh": "螺旋藻",
+      "commons_query": "Spirulina (dietary supplement) food",
+      "food_count": 2,
+      "sample_ids": [
+        "spirulina-dried",
+        "spirulina-raw"
+      ]
+    },
+    {
+      "photo_key": "split-peas",
+      "label_zh": "干青豌豆",
+      "wiki_en": "Split pea",
+      "wiki_zh": "豌豆",
+      "commons_query": "Split pea food",
+      "food_count": 3,
+      "sample_ids": [
+        "split-pea-raw",
+        "split-pea-cooked",
+        "pea-red-boiled-mext"
+      ]
+    },
+    {
+      "photo_key": "squid",
+      "label_zh": "鱿鱼",
+      "wiki_en": "Squid",
+      "wiki_zh": "鱿鱼",
+      "commons_query": "Squid food",
+      "food_count": 1,
+      "sample_ids": [
+        "squid-raw"
+      ]
+    },
+    {
+      "photo_key": "starfruit",
+      "label_zh": "杨桃",
+      "wiki_en": "Carambola",
+      "wiki_zh": "杨桃",
+      "commons_query": "Carambola food",
+      "food_count": 1,
+      "sample_ids": [
+        "starfruit-raw"
+      ]
+    },
+    {
+      "photo_key": "straw-mushroom",
+      "label_zh": "草菇",
+      "wiki_en": "Volvariella volvacea",
+      "wiki_zh": "草菇",
+      "commons_query": "Volvariella volvacea food",
+      "food_count": 1,
+      "sample_ids": [
+        "straw-mushroom-canned"
+      ]
+    },
+    {
+      "photo_key": "strawberry",
+      "label_zh": "草莓",
+      "wiki_en": "Strawberry",
+      "wiki_zh": "草莓",
+      "commons_query": "Strawberry food",
+      "food_count": 1,
+      "sample_ids": [
+        "strawberry-raw"
+      ]
+    },
+    {
+      "photo_key": "sugar-apple",
+      "label_zh": "番荔枝/释迦",
+      "wiki_en": "Sugar-apple",
+      "wiki_zh": "番荔枝",
+      "commons_query": "Sugar-apple food",
+      "food_count": 4,
+      "sample_ids": [
+        "cherimoya-raw",
+        "soursop-raw",
+        "sugar-apple-raw",
+        "custard-apple-raw"
+      ]
+    },
+    {
+      "photo_key": "sun-dried-tomato",
+      "label_zh": "番茄干",
+      "wiki_en": "Sun-dried tomato",
+      "wiki_zh": "番茄干",
+      "commons_query": "Sun-dried tomato food",
+      "food_count": 1,
+      "sample_ids": [
+        "tomato-sun-dried"
+      ]
+    },
+    {
+      "photo_key": "sunflower-butter",
+      "label_zh": "葵花籽酱",
+      "wiki_en": "Sunflower butter",
+      "wiki_zh": "葵花籽酱",
+      "commons_query": "Sunflower butter food",
+      "food_count": 1,
+      "sample_ids": [
+        "sunflower-butter"
+      ]
+    },
+    {
+      "photo_key": "sunflower-oil",
+      "label_zh": "葵花籽油",
+      "wiki_en": "Sunflower oil",
+      "wiki_zh": "葵花籽油",
+      "commons_query": "Sunflower oil food",
+      "food_count": 2,
+      "sample_ids": [
+        "oil-sunflower",
+        "oil-sunflower-high-oleic"
+      ]
+    },
+    {
+      "photo_key": "sunflower-seeds",
+      "label_zh": "葵花籽仁",
+      "wiki_en": "Sunflower seed",
+      "wiki_zh": "葵花籽",
+      "commons_query": "Sunflower seed food",
+      "food_count": 2,
+      "sample_ids": [
+        "sunflower-seeds-raw",
+        "sunflower-seeds-roasted"
+      ]
+    },
+    {
+      "photo_key": "surf-clam",
+      "label_zh": "北极贝",
+      "wiki_en": "Spisula sachalinensis",
+      "wiki_zh": "北极贝",
+      "commons_query": "Spisula sachalinensis food",
+      "food_count": 1,
+      "sample_ids": [
+        "surf-clam-raw"
+      ]
+    },
+    {
+      "photo_key": "sweet-corn",
+      "label_zh": "甜玉米",
+      "wiki_en": "Sweet corn",
+      "wiki_zh": "玉米",
+      "commons_query": "Sweet corn food",
+      "food_count": 4,
+      "sample_ids": [
+        "sweet-corn-yellow-raw",
+        "sweet-corn-yellow-cooked",
+        "sweet-corn-white-cooked",
+        "corn-sweet-white-raw"
+      ]
+    },
+    {
+      "photo_key": "sweet-potato",
+      "label_zh": "红薯",
+      "wiki_en": "Sweet potato",
+      "wiki_zh": "番薯",
+      "commons_query": "Sweet potato food",
+      "food_count": 4,
+      "sample_ids": [
+        "sweet-potato-raw",
+        "sweet-potato-boiled",
+        "sweet-potato-baked",
+        "sweet-potato-with-skin-steamed"
+      ]
+    },
+    {
+      "photo_key": "sweet-potato-leaves",
+      "label_zh": "红薯叶",
+      "wiki_en": "Sweet potato",
+      "wiki_zh": "红薯叶",
+      "commons_query": "Sweet potato food",
+      "food_count": 2,
+      "sample_ids": [
+        "sweet-potato-leaves-raw",
+        "sweet-potato-leaves-cooked"
+      ]
+    },
+    {
+      "photo_key": "sweet-shrimp",
+      "label_zh": "北极甜虾/红虾",
+      "wiki_en": "Pandalus borealis",
+      "wiki_zh": "北极甜虾",
+      "commons_query": "Pandalus borealis food",
+      "food_count": 3,
+      "sample_ids": [
+        "sweet-shrimp-raw",
+        "argentine-red-shrimp-raw",
+        "argentine-red-shrimp-boiled"
+      ]
+    },
+    {
+      "photo_key": "swiss-chard",
+      "label_zh": "瑞士甜菜",
+      "wiki_en": "Chard",
+      "wiki_zh": "甜菜",
+      "commons_query": "Chard food",
+      "food_count": 2,
+      "sample_ids": [
+        "swiss-chard-raw",
+        "swiss-chard-cooked"
+      ]
+    },
+    {
+      "photo_key": "swordfish",
+      "label_zh": "剑鱼",
+      "wiki_en": "Swordfish",
+      "wiki_zh": "剑鱼",
+      "commons_query": "Swordfish food",
+      "food_count": 2,
+      "sample_ids": [
+        "swordfish-raw",
+        "swordfish-cooked"
+      ]
+    },
+    {
+      "photo_key": "tamarind",
+      "label_zh": "酸角",
+      "wiki_en": "Tamarind",
+      "wiki_zh": "罗望子",
+      "commons_query": "Tamarind food",
+      "food_count": 1,
+      "sample_ids": [
+        "tamarind-raw"
+      ]
+    },
+    {
+      "photo_key": "tapioca-pearls",
+      "label_zh": "西米",
+      "wiki_en": "Tapioca",
+      "wiki_zh": "西米",
+      "commons_query": "Tapioca food",
+      "food_count": 1,
+      "sample_ids": [
+        "tapioca-pearl-dry"
+      ]
+    },
+    {
+      "photo_key": "taro",
+      "label_zh": "芋头",
+      "wiki_en": "Taro",
+      "wiki_zh": "芋",
+      "commons_query": "Taro food",
+      "food_count": 4,
+      "sample_ids": [
+        "taro-raw",
+        "taro-cooked",
+        "yautia-raw",
+        "taro-boiled-mext"
+      ]
+    },
+    {
+      "photo_key": "taro-leaves",
+      "label_zh": "芋头叶",
+      "wiki_en": "Taro",
+      "wiki_zh": "芋",
+      "commons_query": "Taro food",
+      "food_count": 3,
+      "sample_ids": [
+        "taro-leaves-raw",
+        "taro-leaves-cooked",
+        "taro-shoots-raw"
+      ]
+    },
+    {
+      "photo_key": "tempeh",
+      "label_zh": "天贝",
+      "wiki_en": "Tempeh",
+      "wiki_zh": "天贝",
+      "commons_query": "Tempeh food",
+      "food_count": 2,
+      "sample_ids": [
+        "tempeh-raw",
+        "tempeh-cooked"
+      ]
+    },
+    {
+      "photo_key": "tilapia",
+      "label_zh": "罗非鱼",
+      "wiki_en": "Tilapia",
+      "wiki_zh": "罗非鱼",
+      "commons_query": "Tilapia food",
+      "food_count": 2,
+      "sample_ids": [
+        "tilapia-raw",
+        "tilapia-cooked"
+      ]
+    },
+    {
+      "photo_key": "tofu-skin",
+      "label_zh": "鲜豆皮/千张",
+      "wiki_en": "Tofu skin",
+      "wiki_zh": "豆腐皮",
+      "commons_query": "Tofu skin food",
+      "food_count": 1,
+      "sample_ids": [
+        "fuzhu-yuba-fresh"
+      ]
+    },
+    {
+      "photo_key": "tomatillo",
+      "label_zh": "酸浆果番茄",
+      "wiki_en": "Tomatillo",
+      "wiki_zh": "酸浆",
+      "commons_query": "Tomatillo food",
+      "food_count": 1,
+      "sample_ids": [
+        "tomatillo-raw"
+      ]
+    },
+    {
+      "photo_key": "tomato",
+      "label_zh": "西红柿",
+      "wiki_en": "Tomato",
+      "wiki_zh": "番茄",
+      "commons_query": "Tomato food",
+      "food_count": 1,
+      "sample_ids": [
+        "tomato-raw"
+      ]
+    },
+    {
+      "photo_key": "tomato-paste",
+      "label_zh": "浓缩番茄膏",
+      "wiki_en": "Tomato paste",
+      "wiki_zh": "番茄酱",
+      "commons_query": "Tomato paste food",
+      "food_count": 1,
+      "sample_ids": [
+        "tomato-paste-unsalted"
+      ]
+    },
+    {
+      "photo_key": "tremella-fungus",
+      "label_zh": "银耳",
+      "wiki_en": "Tremella fuciformis",
+      "wiki_zh": "银耳",
+      "commons_query": "Tremella fuciformis food",
+      "food_count": 2,
+      "sample_ids": [
+        "tremella-dried",
+        "tremella-rehydrated"
+      ]
+    },
+    {
+      "photo_key": "trout",
+      "label_zh": "鳟鱼/小银鱼",
+      "wiki_en": "Rainbow trout",
+      "wiki_zh": "虹鳟",
+      "commons_query": "Rainbow trout food",
+      "food_count": 13,
+      "sample_ids": [
+        "trout-rainbow-farmed-raw",
+        "trout-rainbow-cooked",
+        "smelt-raw",
+        "trout-rainbow-wild-raw"
+      ]
+    },
+    {
+      "photo_key": "tuna",
+      "label_zh": "金枪鱼",
+      "wiki_en": "Tuna",
+      "wiki_zh": "金枪鱼",
+      "commons_query": "Tuna food",
+      "food_count": 9,
+      "sample_ids": [
+        "tuna-yellowfin-raw",
+        "tuna-yellowfin-cooked",
+        "tuna-bluefin-raw",
+        "tuna-skipjack-raw"
+      ]
+    },
+    {
+      "photo_key": "turkey-meat",
+      "label_zh": "火鸡肉",
+      "wiki_en": "Turkey as food",
+      "wiki_zh": "火鸡肉",
+      "commons_query": "Turkey as food food",
+      "food_count": 5,
+      "sample_ids": [
+        "turkey-breast-raw",
+        "turkey-ground-93-raw",
+        "turkey-ground-93-cooked",
+        "turkey-thigh-raw"
+      ]
+    },
+    {
+      "photo_key": "turmeric",
+      "label_zh": "姜黄粉",
+      "wiki_en": "Turmeric",
+      "wiki_zh": "姜黄",
+      "commons_query": "Turmeric food",
+      "food_count": 1,
+      "sample_ids": [
+        "turmeric-ground"
+      ]
+    },
+    {
+      "photo_key": "turnip",
+      "label_zh": "芜菁",
+      "wiki_en": "Turnip",
+      "wiki_zh": "芜菁",
+      "commons_query": "Turnip food",
+      "food_count": 3,
+      "sample_ids": [
+        "turnip-raw",
+        "turnip-cooked",
+        "turnip-root-boiled"
+      ]
+    },
+    {
+      "photo_key": "turnip-greens",
+      "label_zh": "芜菁叶",
+      "wiki_en": "Turnip",
+      "wiki_zh": "芜菁",
+      "commons_query": "Turnip food",
+      "food_count": 3,
+      "sample_ids": [
+        "turnip-greens-raw",
+        "turnip-greens-cooked",
+        "turnip-greens-raw-mext"
+      ]
+    },
+    {
+      "photo_key": "udo-stem",
+      "label_zh": "土当归嫩茎/独活",
+      "wiki_en": "Udo Stem",
+      "wiki_zh": "土当归嫩茎/独活",
+      "commons_query": "Udo Stem food",
+      "food_count": 1,
+      "sample_ids": [
+        "udo-stem-raw"
+      ]
+    },
+    {
+      "photo_key": "urad-beans",
+      "label_zh": "黑绿豆",
+      "wiki_en": "Vigna mungo",
+      "wiki_zh": "黑绿豆",
+      "commons_query": "Vigna mungo food",
+      "food_count": 2,
+      "sample_ids": [
+        "mungo-bean-raw",
+        "mungo-bean-cooked"
+      ]
+    },
+    {
+      "photo_key": "vegetable-oil",
+      "label_zh": "植物食用油",
+      "wiki_en": "Vegetable oil",
+      "wiki_zh": "植物油",
+      "commons_query": "Vegetable oil food",
+      "food_count": 11,
+      "sample_ids": [
+        "oil-safflower",
+        "oil-grapeseed",
+        "oil-rice-bran",
+        "oil-almond"
+      ]
+    },
+    {
+      "photo_key": "wakame",
+      "label_zh": "裙带菜",
+      "wiki_en": "Wakame",
+      "wiki_zh": "裙带菜",
+      "commons_query": "Wakame food",
+      "food_count": 5,
+      "sample_ids": [
+        "wakame-raw",
+        "wakame-dried",
+        "wakame-rehydrated",
+        "wakame-stem"
+      ]
+    },
+    {
+      "photo_key": "walnut-oil",
+      "label_zh": "核桃油",
+      "wiki_en": "Walnut oil",
+      "wiki_zh": "核桃油",
+      "commons_query": "Walnut oil food",
+      "food_count": 1,
+      "sample_ids": [
+        "oil-walnut"
+      ]
+    },
+    {
+      "photo_key": "walnuts",
+      "label_zh": "核桃仁",
+      "wiki_en": "Walnut",
+      "wiki_zh": "核桃",
+      "commons_query": "Walnut food",
+      "food_count": 3,
+      "sample_ids": [
+        "walnuts-raw",
+        "black-walnuts-raw",
+        "butternuts-dried"
+      ]
+    },
+    {
+      "photo_key": "warm-spices",
+      "label_zh": "丁香/肉豆蔻",
+      "wiki_en": "Clove",
+      "wiki_zh": "丁香",
+      "commons_query": "Clove food",
+      "food_count": 4,
+      "sample_ids": [
+        "mace-ground",
+        "cloves-ground",
+        "nutmeg-ground",
+        "cardamom"
+      ]
+    },
+    {
+      "photo_key": "wasabi",
+      "label_zh": "山葵/辣根",
+      "wiki_en": "Wasabi",
+      "wiki_zh": "山葵",
+      "commons_query": "Wasabi food",
+      "food_count": 2,
+      "sample_ids": [
+        "wasabi-root-raw",
+        "horseradish-prepared"
+      ]
+    },
+    {
+      "photo_key": "water-bamboo",
+      "label_zh": "茭白",
+      "wiki_en": "Zizania latifolia",
+      "wiki_zh": "茭白",
+      "commons_query": "Zizania latifolia food",
+      "food_count": 1,
+      "sample_ids": [
+        "water-bamboo-raw"
+      ]
+    },
+    {
+      "photo_key": "water-celery",
+      "label_zh": "水芹",
+      "wiki_en": "Oenanthe javanica",
+      "wiki_zh": "水芹",
+      "commons_query": "Oenanthe javanica food",
+      "food_count": 3,
+      "sample_ids": [
+        "mitsuba-raw",
+        "water-dropwort-raw",
+        "water-dropwort-cooked"
+      ]
+    },
+    {
+      "photo_key": "water-chestnut",
+      "label_zh": "荸荠/马蹄",
+      "wiki_en": "Eleocharis dulcis",
+      "wiki_zh": "荸荠",
+      "commons_query": "Eleocharis dulcis food",
+      "food_count": 1,
+      "sample_ids": [
+        "water-chestnut-raw"
+      ]
+    },
+    {
+      "photo_key": "water-spinach",
+      "label_zh": "空心菜",
+      "wiki_en": "Ipomoea aquatica",
+      "wiki_zh": "空心菜",
+      "commons_query": "Ipomoea aquatica food",
+      "food_count": 1,
+      "sample_ids": [
+        "water-convolvulus-cooked"
+      ]
+    },
+    {
+      "photo_key": "watercress",
+      "label_zh": "西洋菜",
+      "wiki_en": "Watercress",
+      "wiki_zh": "西洋菜",
+      "commons_query": "Watercress food",
+      "food_count": 1,
+      "sample_ids": [
+        "watercress-raw"
+      ]
+    },
+    {
+      "photo_key": "watermelon",
+      "label_zh": "西瓜",
+      "wiki_en": "Watermelon",
+      "wiki_zh": "西瓜",
+      "commons_query": "Watermelon food",
+      "food_count": 1,
+      "sample_ids": [
+        "watermelon-raw"
+      ]
+    },
+    {
+      "photo_key": "watermelon-rind",
+      "label_zh": "西瓜皮",
+      "wiki_en": "Watermelon",
+      "wiki_zh": "西瓜皮",
+      "commons_query": "Watermelon food",
+      "food_count": 1,
+      "sample_ids": [
+        "watermelon-rind-raw"
+      ]
+    },
+    {
+      "photo_key": "watermelon-seeds",
+      "label_zh": "西瓜子仁",
+      "wiki_en": "Watermelon",
+      "wiki_zh": "西瓜子",
+      "commons_query": "Watermelon food",
+      "food_count": 1,
+      "sample_ids": [
+        "watermelon-seed-dried"
+      ]
+    },
+    {
+      "photo_key": "wheat-bran",
+      "label_zh": "小麦麸皮",
+      "wiki_en": "Bran",
+      "wiki_zh": "麦麸",
+      "commons_query": "Bran food",
+      "food_count": 1,
+      "sample_ids": [
+        "wheat-bran-raw"
+      ]
+    },
+    {
+      "photo_key": "wheat-flour",
+      "label_zh": "面粉/谷粉",
+      "wiki_en": "Flour",
+      "wiki_zh": "面粉",
+      "commons_query": "Flour food",
+      "food_count": 4,
+      "sample_ids": [
+        "flour-whole-wheat",
+        "flour-wheat-white",
+        "flour-spelt",
+        "soba-flour-whole"
+      ]
+    },
+    {
+      "photo_key": "wheat-germ",
+      "label_zh": "小麦胚芽",
+      "wiki_en": "Wheat germ",
+      "wiki_zh": "小麦胚芽",
+      "commons_query": "Wheat germ food",
+      "food_count": 1,
+      "sample_ids": [
+        "wheat-germ-raw"
+      ]
+    },
+    {
+      "photo_key": "wheat-gluten",
+      "label_zh": "谷朊粉",
+      "wiki_en": "Wheat gluten",
+      "wiki_zh": "面筋粉",
+      "commons_query": "Wheat gluten food",
+      "food_count": 1,
+      "sample_ids": [
+        "vital-wheat-gluten"
+      ]
+    },
+    {
+      "photo_key": "whey-powder",
+      "label_zh": "甜乳清粉",
+      "wiki_en": "Whey",
+      "wiki_zh": "乳清粉",
+      "commons_query": "Whey food",
+      "food_count": 1,
+      "sample_ids": [
+        "whey-sweet-dried"
+      ]
+    },
+    {
+      "photo_key": "whey-protein-powder",
+      "label_zh": "分离乳清蛋白粉",
+      "wiki_en": "Whey protein",
+      "wiki_zh": "乳清蛋白粉",
+      "commons_query": "Whey protein food",
+      "food_count": 1,
+      "sample_ids": [
+        "whey-protein-isolate"
+      ]
+    },
+    {
+      "photo_key": "white-beans",
+      "label_zh": "白芸豆",
+      "wiki_en": "Navy bean",
+      "wiki_zh": "白芸豆",
+      "commons_query": "Navy bean food",
+      "food_count": 7,
+      "sample_ids": [
+        "navy-bean-raw",
+        "navy-bean-cooked",
+        "cannellini-bean-raw",
+        "white-bean-cooked"
+      ]
+    },
+    {
+      "photo_key": "white-button-mushroom",
+      "label_zh": "白口蘑",
+      "wiki_en": "Agaricus bisporus",
+      "wiki_zh": "口蘑",
+      "commons_query": "Agaricus bisporus food",
+      "food_count": 4,
+      "sample_ids": [
+        "white-button-raw",
+        "white-button-uv-raw",
+        "white-button-cooked",
+        "mushroom-straw-raw"
+      ]
+    },
+    {
+      "photo_key": "white-fish",
+      "label_zh": "海鱼/淡水鱼",
+      "wiki_en": "Fish as food",
+      "wiki_zh": "鲈鱼",
+      "commons_query": "Fish as food food",
+      "food_count": 15,
+      "sample_ids": [
+        "mahimahi-raw",
+        "croaker-raw",
+        "milkfish-raw",
+        "sturgeon-raw"
+      ]
+    },
+    {
+      "photo_key": "white-onion",
+      "label_zh": "白皮洋葱",
+      "wiki_en": "White onion",
+      "wiki_zh": "洋葱",
+      "commons_query": "White onion food",
+      "food_count": 1,
+      "sample_ids": [
+        "onion-white-raw"
+      ]
+    },
+    {
+      "photo_key": "white-rice",
+      "label_zh": "大米/白米饭",
+      "wiki_en": "Rice",
+      "wiki_zh": "白米饭",
+      "commons_query": "Rice food",
+      "food_count": 5,
+      "sample_ids": [
+        "rice-white-raw",
+        "rice-white-cooked",
+        "rice-white-short-raw",
+        "rice-white-short-cooked"
+      ]
+    },
+    {
+      "photo_key": "whole-wheat-grain",
+      "label_zh": "全谷小麦/黑麦",
+      "wiki_en": "Wheat",
+      "wiki_zh": "小麦",
+      "commons_query": "Wheat food",
+      "food_count": 13,
+      "sample_ids": [
+        "bulgur-dry",
+        "bulgur-cooked",
+        "rye-grain-raw",
+        "spelt-raw"
+      ]
+    },
+    {
+      "photo_key": "whole-wheat-pasta",
+      "label_zh": "全麦意面",
+      "wiki_en": "Pasta",
+      "wiki_zh": "意大利面",
+      "commons_query": "Pasta food",
+      "food_count": 2,
+      "sample_ids": [
+        "whole-wheat-pasta-dry",
+        "whole-wheat-pasta-cooked"
+      ]
+    },
+    {
+      "photo_key": "wild-rice",
+      "label_zh": "野米",
+      "wiki_en": "Wild rice",
+      "wiki_zh": "野米",
+      "commons_query": "Wild rice food",
+      "food_count": 2,
+      "sample_ids": [
+        "rice-wild-raw",
+        "rice-wild-cooked"
+      ]
+    },
+    {
+      "photo_key": "winged-beans",
+      "label_zh": "四棱豆籽",
+      "wiki_en": "Winged bean",
+      "wiki_zh": "四棱豆",
+      "commons_query": "Winged bean food",
+      "food_count": 2,
+      "sample_ids": [
+        "winged-bean-seed-raw",
+        "winged-bean-seed-cooked"
+      ]
+    },
+    {
+      "photo_key": "winter-melon",
+      "label_zh": "冬瓜",
+      "wiki_en": "Winter melon",
+      "wiki_zh": "冬瓜",
+      "commons_query": "Winter melon food",
+      "food_count": 4,
+      "sample_ids": [
+        "wax-gourd-raw",
+        "wax-gourd-cooked",
+        "oriental-pickling-melon-raw",
+        "fuyu-gourd-raw-mext"
+      ]
+    },
+    {
+      "photo_key": "wood-ear-mushroom",
+      "label_zh": "黑木耳",
+      "wiki_en": "Auricularia heimuer",
+      "wiki_zh": "黑木耳",
+      "commons_query": "Auricularia heimuer food",
+      "food_count": 5,
+      "sample_ids": [
+        "wood-ear-dried",
+        "jews-ear-raw",
+        "wood-ear-boiled",
+        "hairy-wood-ear-raw"
+      ]
+    },
+    {
+      "photo_key": "yardlong-beans",
+      "label_zh": "长豇豆",
+      "wiki_en": "Asparagus bean",
+      "wiki_zh": "豇豆",
+      "commons_query": "Asparagus bean food",
+      "food_count": 2,
+      "sample_ids": [
+        "yardlong-bean-raw",
+        "yardlong-bean-cooked"
+      ]
+    },
+    {
+      "photo_key": "yellow-beans",
+      "label_zh": "黄芸豆",
+      "wiki_en": "Phaseolus vulgaris",
+      "wiki_zh": "黄芸豆",
+      "commons_query": "Phaseolus vulgaris food",
+      "food_count": 1,
+      "sample_ids": [
+        "yellow-bean-cooked"
+      ]
+    },
+    {
+      "photo_key": "yellow-bell-pepper",
+      "label_zh": "黄甜椒",
+      "wiki_en": "Bell pepper",
+      "wiki_zh": "甜椒",
+      "commons_query": "Bell pepper food",
+      "food_count": 2,
+      "sample_ids": [
+        "bell-pepper-yellow-raw",
+        "bell-pepper-orange-raw"
+      ]
+    },
+    {
+      "photo_key": "yellow-onion",
+      "label_zh": "洋葱",
+      "wiki_en": "Onion",
+      "wiki_zh": "洋葱",
+      "commons_query": "Onion food",
+      "food_count": 3,
+      "sample_ids": [
+        "onion-yellow-raw",
+        "onion-cooked",
+        "onion-sweet-raw"
+      ]
+    },
+    {
+      "photo_key": "yellow-soybeans",
+      "label_zh": "黄豆",
+      "wiki_en": "Soybean",
+      "wiki_zh": "黄豆",
+      "commons_query": "Soybean food",
+      "food_count": 2,
+      "sample_ids": [
+        "soybean-raw",
+        "soybean-cooked"
+      ]
+    },
+    {
+      "photo_key": "yellow-squash",
+      "label_zh": "黄西葫芦",
+      "wiki_en": "Summer squash",
+      "wiki_zh": "西葫芦",
+      "commons_query": "Summer squash food",
+      "food_count": 2,
+      "sample_ids": [
+        "yellow-squash-raw",
+        "squash-summer-crookneck-cooked"
+      ]
+    },
+    {
+      "photo_key": "yellow-tomato",
+      "label_zh": "黄番茄",
+      "wiki_en": "Tomato",
+      "wiki_zh": "黄番茄",
+      "commons_query": "Tomato food",
+      "food_count": 2,
+      "sample_ids": [
+        "tomato-yellow-raw",
+        "tomato-orange-raw"
+      ]
+    },
+    {
+      "photo_key": "zucchini",
+      "label_zh": "西葫芦",
+      "wiki_en": "Zucchini",
+      "wiki_zh": "西葫芦",
+      "commons_query": "Zucchini food",
+      "food_count": 2,
+      "sample_ids": [
+        "zucchini-raw",
+        "zucchini-cooked"
+      ]
+    }
+  ]
+}

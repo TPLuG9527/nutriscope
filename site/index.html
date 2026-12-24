@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#1E563B" />
-  <meta name="description" content="透食镜 · NutriScope — 100% 免费开源的自然原型食物全营养数据库、去噱头循证专题库与 Personal Agent MCP 工具。查看 776 种天然食材的宏量与 37 项微量营养素，对标中国 DRIs 2023。" />
+  <meta name="description" content="透食镜 · NutriScope — 100% 免费开源的自然原型食物全营养数据库、去噱头循证专题库与 Personal Agent MCP 工具。查看 1,253 种天然食材的宏量与 37 项微量营养素，对标中国 DRIs 2023。" />
   <title>透食镜 · NutriScope — 开源天然食物全营养透视与循证库</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23E7F0EB' stroke='%231E563B' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='14' fill='none' stroke='%231E563B' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%231E563B'/%3E%3Cline x1='32' y1='10' x2='32' y2='54' stroke='%231E563B' stroke-width='2' stroke-opacity='.4'/%3E%3Cline x1='10' y1='32' x2='54' y2='32' stroke='%231E563B' stroke-width='2' stroke-opacity='.4'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="./styles.css" />
@@ -52,7 +52,7 @@
           </p>
 
           <div class="hero__stats num-tabular">
-            <span class="stat-pill"><strong>776</strong> 种天然原型食材</span>
+            <span class="stat-pill"><strong>1,253</strong> 种天然原型食材</span>
             <span class="stat-pill"><strong>37</strong> 项营养素 · 0 VIP 墙</span>
             <span class="stat-pill"><strong>10</strong> 篇循证专题 · <strong>42</strong> 篇核验文献</span>
           </div>
@@ -68,7 +68,7 @@
         <aside class="specimen-board" aria-label="自然原型食材标本预览">
           <div class="specimen-board__head">
             <span class="mono">SPECIMEN PREVIEW // PER 100G</span>
-            <span class="specimen-board__tag">USDA CC0</span>
+            <span class="specimen-board__tag">USDA · MEXT</span>
           </div>
 
           <div class="specimen-list">
@@ -169,7 +169,7 @@
               复合外卖与餐厅菜品因油盐糖波动巨大，几乎无法给出可靠的微量营养数据。本库严格只收录生鲜、简单烹调或干制的天然单食材，显式标注<strong>生/熟/干</strong>、<strong>可食部比例</strong>与<strong>中国家常份量</strong>。
             </p>
             <div class="vs-row">
-              数据失真菜谱库：估算误差大 &nbsp;→&nbsp; <strong>透食镜：USDA 实测单食材 + 拆解合算</strong>
+              数据失真菜谱库：估算误差大 &nbsp;→&nbsp; <strong>透食镜：USDA &amp; MEXT 实测单食材 + 拆解合算</strong>
             </div>
           </article>
 
@@ -246,7 +246,7 @@
               不用猜“补镁该吃什么”。内置 <strong>9 大场景预设</strong>（高蛋白低脂、低钠高钾、高镁、高膳食纤维、富含 Omega-3、高铁、高钙、高叶酸、富含维 C），支持自选任意 37 项营养素；显式提供<strong>植物 / 动物 / 菌藻</strong>分流与默认<strong>排除干香辛料</strong>开关，每行同屏折算家常一份的实际摄入量。
             </p>
             <div class="badge-row">
-              <span class="tag tag--accent">USDA FDC CC0 溯源条</span>
+              <span class="tag tag--accent">USDA &amp; MEXT 溯源条</span>
               <span class="tag tag--accent">动态 DRIs 2023 基准</span>
               <span class="tag">可展开口径说明 ⓘ</span>
             </div>
@@ -306,7 +306,7 @@
         <span class="coord">SECTION // 04 · PERSONAL AGENT &amp; MCP SERVER</span>
         <h2 class="sec-title">原生接入你的 Personal Agent</h2>
         <p class="sec-lead">
-          内置标准 stdio MCP 服务 <code class="mono">nutriscope-mcp</code>，让 Claude Desktop、Cursor、OpenClaw 或任意兼容 Agent 直接查询本地 776 种天然食材与 10 篇循证专题，不再胡编热量和微量元素。
+          内置标准 stdio MCP 服务 <code class="mono">nutriscope-mcp</code>，让 Cursor、Antigravity、OpenClaw 或任意兼容 Agent 直接查询本地 1,253 种天然食材与 10 篇循证专题，不再胡编热量和微量元素。
         </p>
 
         <div class="mcp-grid">
@@ -370,19 +370,19 @@
 
         <div class="bento-4">
           <div class="card arch-card">
-            <div class="arch-card__tag">DATA · CC0-1.0</div>
-            <h3 class="arch-card__title">USDA + 中国 DRIs 2023</h3>
-            <p class="arch-card__desc">Foundation Foods (2026-10-29) 与 SR Legacy (2018-04) 清洗去重，可复现 Python 管线与 JSON Schema 校验。</p>
+            <div class="arch-card__tag">DATA · CC0 + CC-BY-4.0</div>
+            <h3 class="arch-card__title">USDA + MEXT 八订 + DRIs</h3>
+            <p class="arch-card__desc">融合 USDA FDC (2026-10 &amp; SR, CC0) 与日本文部科学省八订 2023 增补版 (CC-BY-4.0)，覆盖 14 大类 1,253 种天然食材与可复现校验管线。</p>
           </div>
           <div class="card arch-card">
-            <div class="arch-card__tag">ENGINE · MIT</div>
+            <div class="arch-card__tag">ENGINE · MITNC-1.0</div>
             <h3 class="arch-card__title">@wholefood/core</h3>
             <p class="arch-card__desc">零 Node 依赖的同构 TypeScript 引擎，一份数学逻辑同时服务 H5、小程序与 MCP Server。</p>
           </div>
           <div class="card arch-card">
             <div class="arch-card__tag">CLIENT · TARO 4</div>
             <h3 class="arch-card__title">微信小程序 &amp; H5/PWA</h3>
-            <p class="arch-card__desc">全离线打包 776 种食材 + 27 张棚拍标本图 + 10 篇专题，微信主包仅 1.85 MB（低于 2 MB 上限）。</p>
+            <p class="arch-card__desc">紧凑打包 1,253 种食材（601 KB）+ 10 篇专题，520 张实拍图零占主包，微信主包仅 1.53 MB（低于 2 MB 上限）。</p>
           </div>
           <div class="card arch-card">
             <div class="arch-card__tag">DESIGN · ELYX</div>
@@ -408,11 +408,11 @@
   <footer class="footer">
     <div class="wrap">
       <div class="footer__disclaimer">
-        <strong>健康与医学免责声明：</strong>本项目营养数据基于美国农业部 FoodData Central（CC0-1.0 公共领域），百分比参考值对标《中国居民膳食营养素参考摄入量（DRIs 2023）》18–49 岁轻体力成人基准。所有内容与循证专题仅供健康科普与日常饮食参考，不构成医疗诊断或处方；慢性病患者、孕产妇及特殊人群请遵从临床医生或注册营养师指导。
+        <strong>健康与医学免责声明：</strong>本项目营养数据源自美国农业部 FoodData Central（CC0-1.0 公共领域）及日本文部科学省《食品标准成分表（八订）》2023 增补版（CC-BY-4.0），百分比参考值对标《中国居民膳食营养素参考摄入量（DRIs 2023）》18–49 岁轻体力成人基准。所有内容与循证专题仅供健康科普与日常饮食参考，不构成医疗诊断或处方；慢性病患者、孕产妇及特殊人群请遵从临床医生或注册营养师指导。
       </div>
       <div class="footer__meta">
         <span>© 2026 透食镜 · NutriScope Contributors</span>
-        <span>Code: MIT License · USDA-Derived Food Data: CC0-1.0</span>
+        <span>Code: MITNC-1.0 (LicenseRef-MITNC-1.0) · USDA Data: CC0-1.0 · MEXT 2023 8th Rev.: CC-BY-4.0</span>
       </div>
     </div>
   </footer>

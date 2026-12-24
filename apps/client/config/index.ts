@@ -1,7 +1,17 @@
+import fs from 'node:fs';
 import path from 'node:path';
 import { defineConfig } from '@tarojs/cli';
 
 export default defineConfig<'webpack5'>(async (merge) => {
+  const realFoodsDir = path.resolve(__dirname, '..', 'public', 'real-foods');
+  const hasRealFoods =
+    fs.existsSync(realFoodsDir) &&
+    fs.readdirSync(realFoodsDir).some((f) => /\.(jpe?g|png|webp)$/i.test(f));
+  const coreCompileInclude = [
+    path.resolve(__dirname, '../../../packages/core'),
+    (filename: string) => /@wholefood[\\/]core/.test(filename),
+  ];
+
   const baseConfig = {
     projectName: 'nutriscope',
     date: '2026-12-20',
@@ -26,6 +36,9 @@ export default defineConfig<'webpack5'>(async (merge) => {
           ? [
               { from: 'public/manifest.json', to: 'dist/h5/manifest.json' },
               { from: 'public/icon.svg', to: 'dist/h5/icon.svg' },
+              ...(hasRealFoods
+                ? [{ from: 'public/real-foods', to: 'dist/h5/real-foods' }]
+                : []),
             ]
           : [],
       options: {},
@@ -44,6 +57,9 @@ export default defineConfig<'webpack5'>(async (merge) => {
       enable: false,
     },
     mini: {
+      compile: {
+        include: coreCompileInclude,
+      },
       postcss: {
         pxtransform: {
           enable: true,
@@ -68,6 +84,9 @@ export default defineConfig<'webpack5'>(async (merge) => {
       },
     },
     h5: {
+      compile: {
+        include: coreCompileInclude,
+      },
       publicPath: './',
       staticDirectory: 'static',
       router: {

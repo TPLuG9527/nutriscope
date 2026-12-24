@@ -1,0 +1,145 @@
+{
+  "generated_at": "2026-12-20T13:51:21Z",
+  "gap_count": 0,
+  "fallback_studio_count": 23,
+  "items": [
+    {
+      "photo_key": "alfalfa-sprouts",
+      "label_zh": "苜蓿芽",
+      "food_count": 1,
+      "status": "fallback_studio"
+    },
+    {
+      "photo_key": "beet-greens",
+      "label_zh": "甜菜叶",
+      "food_count": 2,
+      "status": "fallback_studio"
+    },
+    {
+      "photo_key": "bitter-gourd-leaves",
+      "label_zh": "苦瓜叶",
+      "food_count": 2,
+      "status": "fallback_studio"
+    },
+    {
+      "photo_key": "daikon-greens",
+      "label_zh": "白萝卜缨",
+      "food_count": 2,
+      "status": "fallback_studio"
+    },
+    {
+      "photo_key": "dandelion-greens",
+      "label_zh": "蒲公英叶",
+      "food_count": 2,
+      "status": "fallback_studio"
+    },
+    {
+      "photo_key": "dry-yeast",
+      "label_zh": "活性干酵母",
+      "food_count": 1,
+      "status": "fallback_studio"
+    },
+    {
+      "photo_key": "konjac-powder",
+      "label_zh": "魔芋精粉",
+      "food_count": 1,
+      "status": "fallback_studio"
+    },
+    {
+      "photo_key": "lentil-sprouts",
+      "label_zh": "小扁豆芽",
+      "food_count": 1,
+      "status": "fallback_studio"
+    },
+    {
+      "photo_key": "moringa",
+      "label_zh": "辣木叶/荚",
+      "food_count": 3,
+      "status": "fallback_studio"
+    },
+    {
+      "photo_key": "parsnip",
+      "label_zh": "欧防风",
+      "food_count": 2,
+      "status": "fallback_studio"
+    },
+    {
+      "photo_key": "pheasant-meat",
+      "label_zh": "山鸡/野鸡肉",
+      "food_count": 2,
+      "status": "fallback_studio"
+    },
+    {
+      "photo_key": "pumpkin-leaves",
+      "label_zh": "南瓜藤叶",
+      "food_count": 2,
+      "status": "fallback_studio"
+    },
+    {
+      "photo_key": "quince",
+      "label_zh": "榅桲/海棠果",
+      "food_count": 2,
+      "status": "fallback_studio"
+    },
+    {
+      "photo_key": "rabbit-meat",
+      "label_zh": "兔肉",
+      "food_count": 1,
+      "status": "fallback_studio"
+    },
+    {
+      "photo_key": "radish-sprouts",
+      "label_zh": "萝卜苗",
+      "food_count": 2,
+      "status": "fallback_studio"
+    },
+    {
+      "photo_key": "roasted-soybeans",
+      "label_zh": "炒黄豆",
+      "food_count": 1,
+      "status": "fallback_studio"
+    },
+    {
+      "photo_key": "rose-apple",
+      "label_zh": "蒲桃",
+      "food_count": 2,
+      "status": "fallback_studio"
+    },
+    {
+      "photo_key": "soft-shell-turtle",
+      "label_zh": "甲鱼",
+      "food_count": 1,
+      "status": "fallback_studio"
+    },
+    {
+      "photo_key": "soy-flour",
+      "label_zh": "大豆粉",
+      "food_count": 2,
+      "status": "fallback_studio"
+    },
+    {
+      "photo_key": "taro-leaves",
+      "label_zh": "芋头叶",
+      "food_count": 3,
+      "status": "fallback_studio"
+    },
+    {
+      "photo_key": "turnip-greens",
+      "label_zh": "芜菁叶",
+      "food_count": 3,
+      "status": "fallback_studio"
+    },
+    {
+      "photo_key": "watermelon-rind",
+      "label_zh": "西瓜皮",
+      "food_count": 1,
+      "status": "fallback_studio"
+    },
+    {
+      "photo_key": "watermelon-seeds",
+      "label_zh": "西瓜子仁",
+      "food_count": 1,
+      "status": "fallback_studio"
+    }
+  ]
+}

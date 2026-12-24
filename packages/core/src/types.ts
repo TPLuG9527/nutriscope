@@ -1,65 +1,15 @@
 export const NUTRIENT_KEYS = [
-  // Macros & general (9)
-  'kcal',
-  'kj',
-  'protein_g',
-  'fat_g',
-  'carbs_g',
-  'fiber_g',
-  'net_carbs_g',
-  'sugar_g',
-  'water_g',
-  // Fatty acids & sterols (6)
-  'saturated_fat_g',
-  'monounsaturated_fat_g',
-  'polyunsaturated_fat_g',
-  'omega3_g',
-  'omega6_g',
-  'cholesterol_mg',
-  // Vitamins (12)
-  'vit_a_ug',
-  'vit_b1_mg',
-  'vit_b2_mg',
-  'vit_b3_mg',
-  'vit_b5_mg',
-  'vit_b6_mg',
-  'folate_ug',
-  'vit_b12_ug',
-  'vit_c_mg',
-  'vit_d_ug',
-  'vit_e_mg',
-  'vit_k_ug',
-  // Minerals (10)
-  'calcium_mg',
-  'iron_mg',
-  'zinc_mg',
-  'magnesium_mg',
-  'potassium_mg',
-  'sodium_mg',
-  'selenium_ug',
-  'phosphorus_mg',
-  'copper_mg',
-  'manganese_mg',
+  'kcal', 'kj', 'protein_g', 'fat_g', 'carbs_g', 'fiber_g', 'net_carbs_g', 'sugar_g', 'water_g',
+  'saturated_fat_g', 'monounsaturated_fat_g', 'polyunsaturated_fat_g', 'omega3_g', 'omega6_g', 'cholesterol_mg',
+  'vit_a_ug', 'vit_b1_mg', 'vit_b2_mg', 'vit_b3_mg', 'vit_b5_mg', 'vit_b6_mg', 'folate_ug', 'vit_b12_ug', 'vit_c_mg', 'vit_d_ug', 'vit_e_mg', 'vit_k_ug',
+  'calcium_mg', 'iron_mg', 'zinc_mg', 'magnesium_mg', 'potassium_mg', 'sodium_mg', 'selenium_ug', 'phosphorus_mg', 'copper_mg', 'manganese_mg',
 ] as const;
-
 export type NutrientKey = (typeof NUTRIENT_KEYS)[number];
 
 export const FOOD_CATEGORIES = [
-  'vegetables',
-  'fruits',
-  'grains',
-  'legumes',
-  'tubers',
-  'meat',
-  'poultry',
-  'seafood',
-  'eggs_dairy',
-  'nuts_seeds',
-  'oils_fats',
-  'fungi_algae',
-  'herbs_spices',
+  'vegetables', 'fruits', 'grains', 'legumes', 'tubers', 'meat', 'poultry',
+  'seafood', 'eggs_dairy', 'nuts_seeds', 'oils_fats', 'fungi_algae', 'herbs_spices', 'natural_powders',
 ] as const;
-
 export type FoodCategory = (typeof FOOD_CATEGORIES)[number];
 
 export const FOOD_ORIGINS = ['plant', 'animal', 'fungi', 'mixed'] as const;
@@ -72,68 +22,28 @@ export type NutrientGroup = 'macro' | 'fatty_acid' | 'vitamin' | 'mineral' | 'ot
 export type DriRefType = 'RNI' | 'AI' | 'PI_NCD' | 'AMDR' | 'CAP';
 export type NutrientDirection = 'higher_better' | 'limit' | 'neutral';
 
-export const TARGET_AUDIENCES = [
-  'fitness',
-  'chronic_risk',
-  'longevity_pa',
-  'pregnancy_family',
-  'plant_lowcarb',
-] as const;
+export const TARGET_AUDIENCES = ['fitness', 'chronic_risk', 'longevity_pa', 'pregnancy_family', 'plant_lowcarb'] as const;
 export type TargetAudience = (typeof TARGET_AUDIENCES)[number];
 
 export const EVIDENCE_CERTAINTIES = ['high', 'moderate', 'evolving'] as const;
 export type EvidenceCertainty = (typeof EVIDENCE_CERTAINTIES)[number];
-
-export type EvidenceLevel =
-  | 'Meta-analysis'
-  | 'Systematic Review'
-  | 'RCT'
-  | 'Guideline'
-  | 'Cohort';
+export type EvidenceLevel = 'Meta-analysis' | 'Systematic Review' | 'RCT' | 'Guideline' | 'Cohort';
 
 export const RANKING_PRESET_IDS = [
-  'high_protein_lean',
-  'high_magnesium',
-  'low_sodium_high_potassium',
-  'high_fiber',
-  'high_omega3',
-  'high_iron',
-  'high_calcium',
-  'high_folate',
-  'high_vit_c',
+  'high_protein_lean', 'high_magnesium', 'low_sodium_high_potassium', 'high_fiber',
+  'high_omega3', 'high_iron', 'high_calcium', 'high_folate', 'high_vit_c',
 ] as const;
-
 export type RankingPresetId = (typeof RANKING_PRESET_IDS)[number];
 
-export interface DataSourceInfo {
-  id: string;
-  name: string;
-  release: string;
-  license: string;
-}
-
-export interface FoodPortion {
-  label_zh: string;
-  label_en: string;
-  grams: number;
-  note_zh: string;
-}
-
-export interface MacroEnergyPct {
-  carbs: number;
-  protein: number;
-  fat: number;
-}
-
-export interface FoodDerived {
-  protein_per_100kcal: number | null;
-  macro_energy_pct: MacroEnergyPct;
-}
+export interface DataSourceInfo { id: string; name: string; release: string; license: string; }
+export interface FoodPortion { label_zh: string; label_en: string; grams: number; note_zh: string; }
+export interface MacroEnergyPct { carbs: number; protein: number; fat: number; }
+export interface FoodDerived { protein_per_100kcal: number | null; macro_energy_pct: MacroEnergyPct; }
 
 export interface FoodItem {
   id: string;
   fdc_id: number;
-  source: 'usda_foundation' | 'usda_sr_legacy' | string;
+  source: 'usda_foundation' | 'usda_sr_legacy' | 'mext_2020' | 'cn_fct_public' | string;
   name_zh: string;
   name_en: string;
   aliases_zh: string[];
@@ -148,6 +58,7 @@ export interface FoodItem {
   portions: FoodPortion[];
   tags: string[];
   cautions: string[];
+  photo_key?: string;
 }
 
 export interface FoodsDataset {
@@ -168,22 +79,10 @@ export interface DriEntry {
   ul: number | null;
   direction: NutrientDirection;
 }
-
 export type DriDataset = Record<NutrientKey, DriEntry>;
 
-export interface EvidenceCharterPrinciple {
-  id: string;
-  title_zh: string;
-  detail_zh: string;
-}
-
-export interface EvidencePyramidTier {
-  tier: number;
-  level: string;
-  label_zh: string;
-  note_zh: string;
-}
-
+export interface EvidenceCharterPrinciple { id: string; title_zh: string; detail_zh: string; }
+export interface EvidencePyramidTier { tier: number; level: string; label_zh: string; note_zh: string; }
 export interface EvidenceCharter {
   schema_version: string;
   updated_at: string;
@@ -216,26 +115,10 @@ export interface EvidenceIndex {
   topics: EvidenceTopicSummary[];
 }
 
-export interface EvidenceMechanism {
-  heading: string;
-  body: string;
-}
-
-export interface EvidencePracticalTip {
-  action: string;
-  detail: string;
-}
-
-export interface EvidenceMyth {
-  myth: string;
-  reality: string;
-}
-
-export interface EvidenceFoodExample {
-  name_zh: string;
-  why: string;
-}
-
+export interface EvidenceMechanism { heading: string; body: string; }
+export interface EvidencePracticalTip { action: string; detail: string; }
+export interface EvidenceMyth { myth: string; reality: string; }
+export interface EvidenceFoodExample { name_zh: string; why: string; }
 export interface EvidenceReference {
   id: string;
   authors: string;
@@ -271,27 +154,10 @@ export interface SearchFilters {
 }
 
 export type SearchMatchField =
-  | 'id'
-  | 'name_zh'
-  | 'alias_zh'
-  | 'name_en'
-  | 'pinyin'
-  | 'pinyin_initials'
-  | 'multi_token'
-  | 'browse';
+  | 'id' | 'name_zh' | 'alias_zh' | 'name_en' | 'pinyin' | 'pinyin_initials' | 'multi_token' | 'browse';
 
-export interface SearchFoodHit {
-  food: FoodItem;
-  score: number;
-  matched_field: SearchMatchField;
-}
-
-export interface SearchFoodsResult {
-  query: string;
-  total: number;
-  count: number;
-  results: SearchFoodHit[];
-}
+export interface SearchFoodHit { food: FoodItem; score: number; matched_field: SearchMatchField; }
+export interface SearchFoodsResult { query: string; total: number; count: number; results: SearchFoodHit[]; }
 
 export interface NutrientDetail {
   key: NutrientKey;
@@ -320,11 +186,7 @@ export interface PortionUsed {
   note_zh?: string;
 }
 
-export interface GetFoodDetailOptions {
-  grams?: number;
-  portionIndex?: number;
-  count?: number;
-}
+export interface GetFoodDetailOptions { grams?: number; portionIndex?: number; count?: number; }
 
 export interface FoodDetailResult {
   match_type: 'exact_id' | 'exact_name' | 'exact_alias' | 'exact_en' | 'fuzzy';
@@ -409,12 +271,7 @@ export interface RankFoodsResult {
   results: RankFoodHit[];
 }
 
-export interface MealItemInput {
-  foodId: string;
-  grams?: number;
-  portionIndex?: number;
-  count?: number;
-}
+export interface MealItemInput { foodId: string; grams?: number; portionIndex?: number; count?: number; }
 
 export interface MealItemBreakdown {
   food_id: string;
@@ -472,18 +329,8 @@ export interface MealEstimateResult {
   };
 }
 
-export interface EvidenceFilter {
-  audience?: TargetAudience;
-  nutrient?: NutrientKey;
-  category?: FoodCategory;
-  keyword?: string;
-}
-
-export interface EvidenceSearchHit {
-  topic: EvidenceTopicSummary;
-  score: number;
-}
-
+export interface EvidenceFilter { audience?: TargetAudience; nutrient?: NutrientKey; category?: FoodCategory; keyword?: string; }
+export interface EvidenceSearchHit { topic: EvidenceTopicSummary; score: number; }
 export interface DatasetStats {
   total_foods: number;
   by_category: Record<string, number>;

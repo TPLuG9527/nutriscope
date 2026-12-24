@@ -13,13 +13,16 @@ __pycache__/
 *.pyc
 
 # Auto-generated client sync copies (rebuilt via prebuild:*/predev:* from canonical data/)
-# NOTE: Canonical committed assets under apps/client/src/assets/foods/*.png
-# and apps/client/src/assets/tabbar/*.png are intentionally NOT ignored.
+# NOTE: Canonical committed assets under apps/client/src/assets/foods/*.png,
+# apps/client/src/assets/tabbar/*.png, and apps/client/public/real-foods/*.jpg
+# are intentionally NOT ignored.
 apps/client/src/data/
 
-# WeChat Mini Program upload keys & secrets
+# WeChat Mini Program upload keys, private overrides & secrets
 *.key
 private.*.key
+project.private.config.json
+**/project.private.config.json
 
 # Logs & temp preview artifacts
 *.log
@@ -44,3 +47,6 @@ data/raw/*.zip
 data/raw/*.csv
 data/raw/*.json
 !data/raw/README.md
+
+# Local launch promo videos, raw WAV/MP4 renders & social cards (~615 MB)
+marketing/

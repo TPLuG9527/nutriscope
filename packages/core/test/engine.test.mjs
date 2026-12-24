@@ -8,9 +8,10 @@ import {
   NutritionEngine,
   RANKING_PRESET_IDS,
   calcMacroEnergyPct,
+  inflateCompactFoodsDataset,
   scalePer100g,
 } from '../dist/index.js';
-import { createEngineFromDataDir } from '../dist/node.js';
+import { createEngineFromDataDir, loadDataFromDir } from '../dist/node.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const realDataDir = resolve(__dirname, '..', '..', '..', 'data');
@@ -353,6 +354,57 @@ describe('@wholefood/core NutritionEngine', () => {
     assert.equal(charter.principles.length, 1);
   });
 
+  it('inflates compact positional foods dataset while strictly preserving null vs 0', () => {
+    const arr = NUTRIENT_KEYS.map((k) => (k === 'kcal' ? 300 : k === 'fiber_g' ? 0 : null));
+    const inflated = inflateCompactFoodsDataset({
+      schema_version: '1.1.0',
+      generated_at: '2026-12-20T00:00:00Z',
+      sources: [{ id: 'mext_2020', name: 'MEXT 2020', release: '8th', license: 'CC-BY-4.0' }],
+      count: 1,
+      nutrient_keys: NUTRIENT_KEYS,
+      categories: ['natural_powders'],
+      origins: ['plant'],
+      states: ['dried'],
+      source_ids: ['mext_2020'],
+      foods: [
+        [
+          'matcha-powder',
+          900001,
+          0,
+          '抹茶粉',
+          'Matcha powder',
+          ['抹茶'],
+          'mo cha fen',
+          'mcf',
+          0,
+          0,
+          0,
+          100,
+          arr,
+          [9.9, 20, 40, 40],
+          [['1 茶匙', '1 tsp', 2, '冲饮']],
+          ['高膳食纤维'],
+          [],
+          'matcha-powder',
+        ],
+      ],
+    });
+    assert.equal(inflated.count, 1);
+    const f = inflated.foods[0];
+    assert.equal(f.id, 'matcha-powder');
+    assert.equal(f.source, 'mext_2020');
+    assert.equal(f.category, 'natural_powders');
+    assert.equal(f.photo_key, 'matcha-powder');
+    assert.equal(f.per_100g.kcal, 300);
+    assert.equal(f.per_100g.fiber_g, 0);
+    assert.equal(f.per_100g.vit_d_ug, null);
+    assert.deepEqual(f.portions[0], { label_zh: '1 茶匙', label_en: '1 tsp', grams: 2, note_zh: '冲饮' });
+    assert.deepEqual(f.derived, {
+      protein_per_100kcal: 9.9,
+      macro_energy_pct: { carbs: 20, protein: 40, fat: 40 },
+    });
+  });
+
   it('keeps scalePer100g null-safe and calcMacroEnergyPct zero-safe', () => {
     const scaled = scalePer100g(makeNutrients({ protein_g: 10 }), 50);
     assert.equal(scaled.protein_g, 5);
@@ -395,6 +447,38 @@ describe('@wholefood/core real-data search ranking regressions', () => {
           `Unexpected #1 for "${query}": ${top.food.name_zh} [${top.food.category}|${top.food.state}] (score=${top.score})`,
         );
       }
+
+      // Expanded Step 1 dataset checks (1,251 foods, MEXT 2020, natural_powders, distinct photo_keys)
+      const expandedExpectations = [
+        ['抹茶', (f) => f.category === 'natural_powders' && f.name_zh.includes('抹茶粉')],
+        ['可可', (f) => f.category === 'natural_powders' && f.name_zh.includes('可可粉')],
+        ['魔芋', (f) => f.category === 'natural_powders' && f.name_zh.includes('魔芋')],
+        ['黄豆芽', (f) => f.photo_key === 'soybean-sprouts'],
+        ['绿豆芽', (f) => f.photo_key === 'mung-bean-sprouts'],
+        ['天贝', (f) => f.photo_key === 'tempeh'],
+        ['纳豆', (f) => f.photo_key === 'natto'],
+        ['毛豆', (f) => f.photo_key === 'edamame'],
+        ['内酯豆腐', (f) => f.photo_key === 'silken-tofu'],
+        ['腐竹', (f) => f.photo_key === 'fuzhu-yuba'],
+        ['紫薯', (f) => f.category === 'tubers' && f.name_zh.includes('紫薯')],
+        ['火龙果', (f) => f.category === 'fruits' && f.name_zh.includes('火龙果')],
+        ['银耳', (f) => f.category === 'fungi_algae' && f.name_zh.includes('银耳')],
+        ['秋刀鱼', (f) => f.category === 'seafood' && f.name_zh.includes('秋刀鱼')],
+      ];
+      for (const [query, check] of expandedExpectations) {
+        const top = realEngine.searchFoods(query, { limit: 1 }).results[0];
+        assert.ok(top, `Expected a search hit for "${query}"`);
+        assert.equal(
+          check(top.food),
+          true,
+          `Unexpected #1 for "${query}": ${top.food.name_zh} [${top.food.category}|${top.food.source}|${top.food.photo_key}] (score=${top.score})`,
+        );
+      }
+
+      const full = loadDataFromDir(realDataDir);
+      const compact = loadDataFromDir(realDataDir, { useCompact: true });
+      assert.equal(compact.foodsData.count, full.foodsData.count);
+      assert.deepStrictEqual(compact.foodsData.foods, full.foodsData.foods);
     },
   );
 });
